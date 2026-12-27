@@ -1,0 +1,61 @@
+{
+ "file": "vsh/shell/telephony_plugin.rco",
+ "crc32": "92b3d11d",
+ "strings": [
+  {
+   "id": "18ced72c",
+   "otisk": "98aa9efe",
+   "cs": "Přejít na web operátora"
+  },
+  {
+   "id": "12690fe6",
+   "otisk": "6ec1a266",
+   "cs": "K síti se nepodařilo připojit.\nPokud si zřídíte službu mobilní sítě, můžete se připojit i tam, kde není přístupový bod Wi-Fi. Informace o dostupných tarifech najdete na webu operátora v aplikaci [Mobilní operátor]."
+  },
+  {
+   "id": "1a5f02e9",
+   "otisk": "f0019204",
+   "cs": "Došlo k potížím s funkcí mobilní sítě.\nObraťte se na technickou podporu."
+  },
+  {
+   "id": "74a07c67",
+   "otisk": "f5d8053d",
+   "cs": "Připojení k mobilní síti bylo ukončeno.\nInformace o svém tarifu najdete na webu operátora v aplikaci [Mobilní operátor]."
+  },
+  {
+   "id": "4313d568",
+   "otisk": "e885aba7",
+   "cs": "Karta SIM byla vyjmuta.\nPřed vložením nebo vyjmutím karty SIM musíte tento systém vypnout.\n\nChcete-li používat mobilní síť, vypněte tento systém, vložte kartu SIM a systém znovu zapněte."
+  },
+  {
+   "id": "fd3f5273",
+   "otisk": "0d966c85",
+   "cs": "Systém je zahřátý. [Mobilní síť] byla vypnuta."
+  },
+  {
+   "id": "383c9b4d",
+   "otisk": "5e17c206",
+   "cs": "Máte nové zprávy."
+  },
+  {
+   "id": "f2584271",
+   "otisk": "05c366fa",
+   "cs": "Sdělení operátora"
+  },
+  {
+   "id": "66be45ec",
+   "otisk": "fdb6c27c",
+   "cs": "Karta SIM byla vložena.\nPřed vložením nebo vyjmutím karty SIM musíte tento systém vypnout.\n\nTento systém se restartuje."
+  },
+  {
+   "id": "6f034f29",
+   "otisk": "ffb7cde5",
+   "cs": "Spustit [Mobilní operátor]"
+  },
+  {
+   "id": "28ea9350",
+   "otisk": "fb3c9818",
+   "cs": "Musíte aktualizovat firmware mobilní sítě."
+  }
+ ]
+}

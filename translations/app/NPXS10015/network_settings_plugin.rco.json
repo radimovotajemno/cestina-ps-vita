@@ -1,0 +1,36 @@
+{
+ "file": "app/NPXS10015/network_settings_plugin.rco",
+ "crc32": "cdd9b0ef",
+ "strings": [
+  {
+   "id": "c86ac085",
+   "otisk": "6c06520d",
+   "cs": "Nastavení připojení k internetu"
+  },
+  {
+   "id": "e858331e",
+   "otisk": "3a9dee94",
+   "cs": "Stav připojení k internetu"
+  },
+  {
+   "id": "e2d7c50e",
+   "otisk": "179b6eb6",
+   "cs": "Test připojení k internetu"
+  },
+  {
+   "id": "bf3527eb",
+   "otisk": "4e0e270e",
+   "cs": "Nastavení mobilní sítě"
+  },
+  {
+   "id": "5d9993a2",
+   "otisk": "491f58a3",
+   "cs": "Síť"
+  },
+  {
+   "id": "f5d2e340",
+   "otisk": "8dc6f89c",
+   "cs": "Nastavení Wi-Fi"
+  }
+ ]
+}

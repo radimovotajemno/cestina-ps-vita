@@ -1,0 +1,121 @@
+{
+ "file": "app/NPXS10015/sound_settings_plugin.rco",
+ "crc32": "aa82f0c8",
+ "strings": [
+  {
+   "id": "190a08ac",
+   "otisk": "1ae2af58",
+   "cs": "Po %1 min"
+  },
+  {
+   "id": "90eb777f",
+   "otisk": "a8c3d5b8",
+   "cs": "Automaticky"
+  },
+  {
+   "id": "bb609205",
+   "otisk": "77ffb5c4",
+   "cs": "Automaticky (doporučeno)"
+  },
+  {
+   "id": "f163f0a1",
+   "otisk": "b16aa8e6",
+   "cs": "Omezuje maximální hlasitost sluchátek. Může snížit hluk unikající ze sluchátek i riziko, že neuslyšíte, co se děje kolem vás."
+  },
+  {
+   "id": "081156be",
+   "otisk": "49641b92",
+   "cs": "[AVLS] se vypne.\nAbyste předešli možnému poškození sluchu, neposlouchejte dlouho při vysoké hlasitosti. Počet hodin přehrávání zvuku, po kterém se [AVLS] automaticky zapne: %1."
+  },
+  {
+   "id": "722bab78",
+   "otisk": "497eb154",
+   "cs": "Jas"
+  },
+  {
+   "id": "d9c87bdd",
+   "otisk": "974c8107",
+   "cs": "Aby se změny nastavení projevily, systém ukončí všechny spuštěné aplikace.\nChcete pokračovat?"
+  },
+  {
+   "id": "36f81e5c",
+   "otisk": "a8923825",
+   "cs": "Nastavení oblasti zobrazení"
+  },
+  {
+   "id": "937cf59d",
+   "otisk": "23b1b092",
+   "cs": "Obraz z tohoto systému se zobrazí v orámované oblasti.\n\nUpravte oblast tak, aby odpovídala obrazovce televizoru."
+  },
+  {
+   "id": "b7f752b8",
+   "otisk": "017a0e4d",
+   "cs": "Potvrdit"
+  },
+  {
+   "id": "b92f2ff5",
+   "otisk": "f7ad8cbe",
+   "cs": "Plný"
+  },
+  {
+   "id": "1deb4460",
+   "otisk": "18965771",
+   "cs": "Omezený"
+  },
+  {
+   "id": "f12433d5",
+   "otisk": "82b7b979",
+   "cs": "Automaticky ztlumit"
+  },
+  {
+   "id": "bbbbfd13",
+   "otisk": "74ddc627",
+   "cs": "Ztlumí zvuk z reproduktorů tohoto systému, když odpojíte sluchátka. Zvuk znovu zapnete stisknutím tlačítka VOL."
+  },
+  {
+   "id": "3d5e5125",
+   "otisk": "fc4343ca",
+   "cs": "Vypnuto"
+  },
+  {
+   "id": "750df758",
+   "otisk": "1646c8eb",
+   "cs": "Rozlišení"
+  },
+  {
+   "id": "7ada8198",
+   "otisk": "26438a0d",
+   "cs": "Rozsah RGB"
+  },
+  {
+   "id": "eb30e0b3",
+   "otisk": "f3012a23",
+   "cs": "Nastaví rozsah RGB. Měňte jen v případě, že používáte zařízení HDMI, které informace o rozsahu RGB neposílá správně."
+  },
+  {
+   "id": "ebc1859b",
+   "otisk": "05efa810",
+   "cs": "Zmenšit"
+  },
+  {
+   "id": "496e7d63",
+   "otisk": "130b5efb",
+   "cs": "Zvětšit"
+  },
+  {
+   "id": "e5ae58b8",
+   "otisk": "84409d32",
+   "cs": "Zvuk a displej"
+  },
+  {
+   "id": "9f269616",
+   "otisk": "da0388ba",
+   "cs": "Spustit spořič obrazovky"
+  },
+  {
+   "id": "80b1b047",
+   "otisk": "f7193809",
+   "cs": "Hudba systému"
+  }
+ ]
+}

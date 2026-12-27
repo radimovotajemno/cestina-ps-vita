@@ -1,0 +1,106 @@
+{
+ "file": "app/NPXS10015/theme_settings_plugin.rco",
+ "crc32": "ea4df955",
+ "strings": [
+  {
+   "id": "e7a0e5b6",
+   "otisk": "6baef461",
+   "cs": "Informace o ochraně autorských práv nejsou platné."
+  },
+  {
+   "id": "a84e4f78",
+   "otisk": "d27cb70e",
+   "cs": "Výchozí"
+  },
+  {
+   "id": "408eb2f5",
+   "otisk": "22106062",
+   "cs": "Přejít do režimu úprav"
+  },
+  {
+   "id": "72d8731d",
+   "otisk": "d1c24fc2",
+   "cs": "Tento obsah nelze použít.\nJeho vlastníkem je jiný hráč."
+  },
+  {
+   "id": "07e31811",
+   "otisk": "ea023f89",
+   "cs": "Dochází systémová paměť."
+  },
+  {
+   "id": "37b4d36a",
+   "otisk": "d533430b",
+   "cs": "Tento soubor není s tímto systémem kompatibilní."
+  },
+  {
+   "id": "41ca3ab3",
+   "otisk": "0778ff5b",
+   "cs": "Pozadí domovské obrazovky"
+  },
+  {
+   "id": "c6ed3f28",
+   "otisk": "4709ed5a",
+   "cs": "Pozadí jednotlivých stránek změníte v režimu úprav na domovské obrazovce."
+  },
+  {
+   "id": "87a898a2",
+   "otisk": "98fff1b9",
+   "cs": "Informace"
+  },
+  {
+   "id": "c0c88a6d",
+   "otisk": "3d3c0618",
+   "cs": "Najít v PlayStation®Store"
+  },
+  {
+   "id": "0bb94aca",
+   "otisk": "3085b3e2",
+   "cs": "Název"
+  },
+  {
+   "id": "ab85e13c",
+   "otisk": "91bd8ff4",
+   "cs": "Poskytovatel"
+  },
+  {
+   "id": "bd1e674b",
+   "otisk": "931ea5f2",
+   "cs": "Obrázek"
+  },
+  {
+   "id": "29c686ec",
+   "otisk": "6c4d1020",
+   "cs": "Velikost"
+  },
+  {
+   "id": "bc1b74e9",
+   "otisk": "aaa181a9",
+   "cs": "Úvodní obrazovka"
+  },
+  {
+   "id": "6c87629e",
+   "otisk": "588a617c",
+   "cs": "Motiv"
+  },
+  {
+   "id": "05996bc8",
+   "otisk": "a3f4628c",
+   "cs": "Motiv a pozadí"
+  },
+  {
+   "id": "f45047e9",
+   "otisk": "0536e7e0",
+   "cs": "Tento motiv bude odstraněn."
+  },
+  {
+   "id": "bcd53a45",
+   "otisk": "0b793740",
+   "cs": "Aktualizováno"
+  },
+  {
+   "id": "2a6326f2",
+   "otisk": "8e2bf89f",
+   "cs": "Verze"
+  }
+ ]
+}

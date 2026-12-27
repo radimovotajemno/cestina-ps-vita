@@ -1,0 +1,121 @@
+{
+ "file": "vsh/shell/impose_net_plugin.rco",
+ "crc32": "4c58dd5c",
+ "strings": [
+  {
+   "id": "8c361518",
+   "otisk": "6fd20db7",
+   "cs": "Zadejte heslo přístupového bodu."
+  },
+  {
+   "id": "c42f213a",
+   "otisk": "3573e7f1",
+   "cs": "Připojením k internetu se ukončí připojení v režimu ad hoc.\nChcete pokračovat?"
+  },
+  {
+   "id": "25d12c74",
+   "otisk": "a9145c16",
+   "cs": "Připojte k tomuto systému kabel LAN."
+  },
+  {
+   "id": "500e7607",
+   "otisk": "f9000070",
+   "cs": "Připojování... (%1)"
+  },
+  {
+   "id": "b653a742",
+   "otisk": "f4742226",
+   "cs": "K přístupovému bodu se nepodařilo připojit.\nZpůsob zabezpečení možná není správný."
+  },
+  {
+   "id": "27e1bf18",
+   "otisk": "f1b39e2f",
+   "cs": "K přístupovému bodu se nepodařilo připojit v časovém limitu."
+  },
+  {
+   "id": "5d325893",
+   "otisk": "bc5ef21a",
+   "cs": "K přístupovému bodu se nepodařilo připojit.\nSignál přístupového bodu je možná slabý."
+  },
+  {
+   "id": "52d3cd67",
+   "otisk": "35d91ced",
+   "cs": "K přístupovému bodu se nepodařilo připojit.\nHeslo WPA možná není správné."
+  },
+  {
+   "id": "86672a8d",
+   "otisk": "db355c44",
+   "cs": "Maximální počet přístupových bodů uložených v tomto systému: %1."
+  },
+  {
+   "id": "52fbea92",
+   "otisk": "60de4893",
+   "cs": "Se serverem DHCP se nepodařilo komunikovat."
+  },
+  {
+   "id": "eb96f41c",
+   "otisk": "b14de423",
+   "cs": "Zadaný údaj není správný.\nHeslo musí mít 10 nebo 26 šestnáctkových číslic (0-9, a-f a A-F), nebo 5 či 13 znaků ASCII (písmena, číslice a symboly)."
+  },
+  {
+   "id": "c3e0306a",
+   "otisk": "6c873bf3",
+   "cs": "Zadaný údaj není správný.\nHeslo musí mít 64 šestnáctkových číslic (0-9, a-f a A-F), nebo 8 až 63 znaků ASCII (písmena, číslice a symboly)."
+  },
+  {
+   "id": "d25537e8",
+   "otisk": "568ec124",
+   "cs": "Zadali jste neplatný znak."
+  },
+  {
+   "id": "10f96f60",
+   "otisk": "02eb02ea",
+   "cs": "Přístupový bod se nepodařilo najít.\nSignál je možná slabý nebo SSID není správné."
+  },
+  {
+   "id": "50c42e45",
+   "otisk": "52392d66",
+   "cs": "Se serverem PPPoE se nepodařilo komunikovat."
+  },
+  {
+   "id": "97b84973",
+   "otisk": "038b680f",
+   "cs": "SSID obsahuje neplatné znaky."
+  },
+  {
+   "id": "3b7051cd",
+   "otisk": "b697048d",
+   "cs": "Uživatelské jméno nebo heslo PPPoE není správné."
+  },
+  {
+   "id": "1db70f05",
+   "otisk": "afc7bf1a",
+   "cs": "Skrýt heslo"
+  },
+  {
+   "id": "aa4c3f7e",
+   "otisk": "64164747",
+   "cs": "Kabel LAN"
+  },
+  {
+   "id": "8bb27dd5",
+   "otisk": "6b3a6f0b",
+   "cs": "Uložit přístupový bod ručně"
+  },
+  {
+   "id": "0b265da0",
+   "otisk": "6d88cc76",
+   "cs": "Způsob zabezpečení:"
+  },
+  {
+   "id": "db05b3a9",
+   "otisk": "43b1d432",
+   "cs": "Chcete zapnout [Wi-Fi], abyste mohli používat síťové funkce?"
+  },
+  {
+   "id": "f5d2e340",
+   "otisk": "8dc6f89c",
+   "cs": "Nastavení Wi-Fi"
+  }
+ ]
+}

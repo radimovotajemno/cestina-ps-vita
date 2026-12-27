@@ -1,0 +1,126 @@
+{
+ "file": "vsh/shell/download_plugin.rco",
+ "crc32": "daa47fc1",
+ "strings": [
+  {
+   "id": "2f994f56",
+   "otisk": "faa42dc7",
+   "cs": "Chcete stahování zrušit?"
+  },
+  {
+   "id": "8973c036",
+   "otisk": "b2716079",
+   "cs": "Chcete toto stahování zrušit?"
+  },
+  {
+   "id": "dbd996d0",
+   "otisk": "59b043e9",
+   "cs": "Následující aplikace se ukončí."
+  },
+  {
+   "id": "7f4a477f",
+   "otisk": "ebab4c93",
+   "cs": "Chcete-li stahovat, přejděte do [Download List]."
+  },
+  {
+   "id": "79ffd62e",
+   "otisk": "d32ee333",
+   "cs": "Ke stažení tohoto obsahu je nutné připojení Wi-Fi."
+  },
+  {
+   "id": "02139f28",
+   "otisk": "6a81abaf",
+   "cs": "Stahování..."
+  },
+  {
+   "id": "d738cdb1",
+   "otisk": "0594b2bf",
+   "cs": "Stahování...\nNevyjímejte kartu PS Vita."
+  },
+  {
+   "id": "c5a15d9d",
+   "otisk": "23e1ed6c",
+   "cs": "Stažení se nezdařilo.\nVložte kartu PS Vita a zkuste to znovu."
+  },
+  {
+   "id": "d09e6f9d",
+   "otisk": "1cd29b07",
+   "cs": "Stažení se nezdařilo.\nKe stažení tohoto obsahu je nutné připojení Wi-Fi."
+  },
+  {
+   "id": "77f396a2",
+   "otisk": "4c2da8ce",
+   "cs": "Instalace se nezdařila."
+  },
+  {
+   "id": "bd7dc5c6",
+   "otisk": "7dac9e58",
+   "cs": "Instalace se nezdařila.\nAplikaci pro tato doplňková data se nepodařilo najít."
+  },
+  {
+   "id": "a07d67ef",
+   "otisk": "9c197979",
+   "cs": "Instalace se nezdařila.\nVložte kartu PS Vita a zkuste stažení znovu."
+  },
+  {
+   "id": "b80e5dbe",
+   "otisk": "dabb84ff",
+   "cs": "Na domovské obrazovce vyberte [Nastavení] > [PlayStation™Network] > [Aktivace systému], aktivujte tento systém a poté aplikaci aktualizujte. Aktualizujete ji pomocí ikony aktualizace na obrazovce LiveArea™."
+  },
+  {
+   "id": "351ac947",
+   "otisk": "8a4a7891",
+   "cs": "Aplikaci se nepodařilo najít."
+  },
+  {
+   "id": "1e313db7",
+   "otisk": "2ffd1162",
+   "cs": "Spustí se následující aplikace a doplňková data se nainstalují.\nChcete pokračovat?"
+  },
+  {
+   "id": "8548139a",
+   "otisk": "8b294a99",
+   "cs": "* Nainstalovaná doplňková data budou dostupná i dalším aplikacím, které je používají."
+  },
+  {
+   "id": "2a862367",
+   "otisk": "6484bc9a",
+   "cs": "Instalace..."
+  },
+  {
+   "id": "1f2827c8",
+   "otisk": "19f4c437",
+   "cs": "Zbývá %1 min"
+  },
+  {
+   "id": "c398a7a7",
+   "otisk": "40e878c5",
+   "cs": "Balíček PSM Runtime"
+  },
+  {
+   "id": "95954687",
+   "otisk": "ba0fbc91",
+   "cs": "Zbývá %1 s"
+  },
+  {
+   "id": "6c570743",
+   "otisk": "e12b9a3b",
+   "cs": "Stáhněte doplňková data znovu."
+  },
+  {
+   "id": "6fc5bc4a",
+   "otisk": "72e847bb",
+   "cs": "Chcete-li tato doplňková data nainstalovat, otevřete obrazovku LiveArea™ této aplikace a aplikaci spusťte."
+  },
+  {
+   "id": "7f8f9dbc",
+   "otisk": "d6ceb681",
+   "cs": "Aktualizace systému"
+  },
+  {
+   "id": "7e5bfa07",
+   "otisk": "f281741a",
+   "cs": "Chcete aplikaci ukončit a provést aktualizaci?"
+  }
+ ]
+}

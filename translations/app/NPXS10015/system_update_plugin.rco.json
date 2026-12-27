@@ -1,0 +1,306 @@
+{
+ "file": "app/NPXS10015/system_update_plugin.rco",
+ "crc32": "ec8042c0",
+ "strings": [
+  {
+   "id": "ac29b742",
+   "otisk": "9be24155",
+   "cs": "Přijmout"
+  },
+  {
+   "id": "92d8479c",
+   "otisk": "095bf745",
+   "cs": "Je k dispozici nová verze aplikace."
+  },
+  {
+   "id": "aa2c6d2a",
+   "otisk": "ac3a8b6e",
+   "cs": "Zpět"
+  },
+  {
+   "id": "341316a3",
+   "otisk": "da89b63e",
+   "cs": "Baterie je téměř vybitá.\nPřipojte napájecí adaptér a počkejte, až se baterie nabije.\n\nAktualizace se spustí automaticky, jakmile bude baterie dostatečně nabitá."
+  },
+  {
+   "id": "2e27efad",
+   "otisk": "8f16e86b",
+   "cs": "Chcete aktualizaci zrušit?"
+  },
+  {
+   "id": "cbde9351",
+   "otisk": "89aaf5fe",
+   "cs": "Chcete aktualizaci zrušit?\nPokud ji zrušíte, stahování bude při příští aktualizaci pokračovat od tohoto místa."
+  },
+  {
+   "id": "38728b58",
+   "otisk": "7c2dafb0",
+   "cs": "Systém ukončí všechny spuštěné aplikace.\nChcete pokračovat?"
+  },
+  {
+   "id": "599658e5",
+   "otisk": "e1870226",
+   "cs": "Připojte počítač k internetu."
+  },
+  {
+   "id": "bbbb4c20",
+   "otisk": "0d491e81",
+   "cs": "Připojte systém PS3™ k internetu."
+  },
+  {
+   "id": "f596dfbc",
+   "otisk": "299b56ed",
+   "cs": "Připojte tento systém k počítači kabelem USB."
+  },
+  {
+   "id": "8d1aff06",
+   "otisk": "065709aa",
+   "cs": "Připojte tento systém k systému PS3™ kabelem USB."
+  },
+  {
+   "id": "c3906886",
+   "otisk": "650ba500",
+   "cs": "Tento systém je připojen přes mobilní síť.\nKe stahování velkého obsahu doporučujeme použít Wi-Fi."
+  },
+  {
+   "id": "837105f3",
+   "otisk": "d33d4126",
+   "cs": "Kopírování...\nPo dokončení kopírování se tento systém automaticky restartuje a nainstaluje nový systémový software."
+  },
+  {
+   "id": "570e870b",
+   "otisk": "41da576c",
+   "cs": "Podrobnosti najdete na webu společnosti Sony Interactive Entertainment pro vaši oblast."
+  },
+  {
+   "id": "bdb92a3b",
+   "otisk": "9798d7d0",
+   "cs": "Stahování...\nPo dokončení stahování se tento systém automaticky restartuje a nainstaluje nový systémový software."
+  },
+  {
+   "id": "c7e36c83",
+   "otisk": "b077ac3a",
+   "cs": "Baterie je téměř vybitá.\nPřed aktualizací je nutné připojit napájecí adaptér a baterii nabít."
+  },
+  {
+   "id": "33045a31",
+   "otisk": "dce87bbe",
+   "cs": "Soubor na kartě PS Vita je poškozen."
+  },
+  {
+   "id": "97f5c722",
+   "otisk": "fc00143a",
+   "cs": "Ke kartě PS Vita nelze získat přístup."
+  },
+  {
+   "id": "f1032abe",
+   "otisk": "dfba5102",
+   "cs": "Karta PS Vita není vložena správně.\nVložte ji znovu."
+  },
+  {
+   "id": "45cef25c",
+   "otisk": "1f104673",
+   "cs": "Není vložena žádná karta PS Vita."
+  },
+  {
+   "id": "acc0ccc8",
+   "otisk": "aee0c5db",
+   "cs": "Nainstalujte do počítače následující aplikaci."
+  },
+  {
+   "id": "cc058fd1",
+   "otisk": "de7522f6",
+   "cs": "Aktualizaci se nepodařilo dokončit."
+  },
+  {
+   "id": "e5058f4e",
+   "otisk": "3995c663",
+   "cs": "Aktualizaci se nepodařilo dokončit.\nTento systém se automaticky restartuje a pokusí se o aktualizaci znovu."
+  },
+  {
+   "id": "5e4b250a",
+   "otisk": "d19f1077",
+   "cs": "Tento systémový software nelze v tomto systému použít."
+  },
+  {
+   "id": "d5ad2bba",
+   "otisk": "b898aa05",
+   "cs": "Aktualizace firmwaru"
+  },
+  {
+   "id": "96f41016",
+   "otisk": "9c45888b",
+   "cs": "Karta PS Vita byla vyjmuta."
+  },
+  {
+   "id": "1f2827c8",
+   "otisk": "19f4c437",
+   "cs": "Zbývá %1 min"
+  },
+  {
+   "id": "1b35862a",
+   "otisk": "56406e24",
+   "cs": "Pokud uživatelskou smlouvu nepřijmete, nelze aktualizaci provést.\nChcete aktualizaci zrušit?"
+  },
+  {
+   "id": "3e0c53ec",
+   "otisk": "65dec365",
+   "cs": "Je k dispozici nová verze systémového softwaru."
+  },
+  {
+   "id": "1efc6cbe",
+   "otisk": "c9a6113a",
+   "cs": "Další"
+  },
+  {
+   "id": "12d272f8",
+   "otisk": "4aee8ceb",
+   "cs": "Nepřijmout"
+  },
+  {
+   "id": "39497b68",
+   "otisk": "72f8f77a",
+   "cs": "Je potřeba karta PS Vita, která obsahuje aktualizaci verze %1 nebo novější."
+  },
+  {
+   "id": "95954687",
+   "otisk": "ba0fbc91",
+   "cs": "Zbývá %1 s"
+  },
+  {
+   "id": "7f8f9dbc",
+   "otisk": "d6ceb681",
+   "cs": "Aktualizace systému"
+  },
+  {
+   "id": "435b898b",
+   "otisk": "13663be0",
+   "cs": "Soubor nelze najít."
+  },
+  {
+   "id": "cbcc509c",
+   "otisk": "79f52007",
+   "cs": "Jedno nebo více nastavení není platných."
+  },
+  {
+   "id": "8c0a9557",
+   "otisk": "fd1abe67",
+   "cs": "Vyberte [Development Mode] v nabídce [Release Check Mode]."
+  },
+  {
+   "id": "552afdaf",
+   "otisk": "0772dcb9",
+   "cs": "Aktualizovat přes internet"
+  },
+  {
+   "id": "edac21b0",
+   "otisk": "fd33b10b",
+   "cs": "Aktualizovat přes MTP"
+  },
+  {
+   "id": "ebdd4f68",
+   "otisk": "491857a7",
+   "cs": "Aktualizovat z úložného média"
+  },
+  {
+   "id": "e6408db1",
+   "otisk": "99721a05",
+   "cs": "Chcete aktualizovat systémový software?\n\nBěhem instalace nevypínejte systém. Mohlo by dojít k jeho poškození.\nPo zahájení instalace se nelze vrátit k předchozí verzi systémového softwaru."
+  },
+  {
+   "id": "bfb77573",
+   "otisk": "ec25f48f",
+   "cs": "Aktualizovat z karty PS Vita"
+  },
+  {
+   "id": "b9d7ebb1",
+   "otisk": "277ed878",
+   "cs": "Je již nainstalována novější verze systémového softwaru."
+  },
+  {
+   "id": "dcd66b66",
+   "otisk": "47df01f5",
+   "cs": "Je již nainstalována nejnovější verze systémového softwaru."
+  },
+  {
+   "id": "f68f828d",
+   "otisk": "98bb881a",
+   "cs": "Chcete aktualizovat firmware mobilní sítě?"
+  },
+  {
+   "id": "22ce828a",
+   "otisk": "6196ad13",
+   "cs": "Stahování...\nPo dokončení stahování se tento systém automaticky restartuje a nainstaluje nový firmware."
+  },
+  {
+   "id": "55d08432",
+   "otisk": "dbec6477",
+   "cs": "Novinky ve verzi %1"
+  },
+  {
+   "id": "0e42d6de",
+   "otisk": "84273460",
+   "cs": "Aktualizovat připojením k počítači"
+  },
+  {
+   "id": "96577a53",
+   "otisk": "3246f008",
+   "cs": "Aktualizace přes internet: připojte tento systém k počítači kabelem USB a použijte síťové připojení počítače.\n\nNejprve je nutné do počítače nainstalovat následující aplikaci.\nContent Manager Assistant"
+  },
+  {
+   "id": "c936a321",
+   "otisk": "381074bb",
+   "cs": "Aktualizovat připojením k systému PS3™"
+  },
+  {
+   "id": "21370d9d",
+   "otisk": "c852743a",
+   "cs": "Aktualizace přes internet: připojte tento systém k systému PS3™ kabelem USB a použijte síťovou funkci systému PS3™."
+  },
+  {
+   "id": "c82cecb2",
+   "otisk": "f29df290",
+   "cs": "Instalace systémového softwaru...\nBěhem instalace tento systém nevypínejte.\nPo dokončení instalace se tento systém automaticky restartuje a dokončí aktualizaci."
+  },
+  {
+   "id": "c7a9ef77",
+   "otisk": "a6501524",
+   "cs": "Aktualizovat"
+  },
+  {
+   "id": "852d6c0d",
+   "otisk": "701738d6",
+   "cs": "Aktualizovat přes Wi-Fi"
+  },
+  {
+   "id": "a9cfa486",
+   "otisk": "e03c9b38",
+   "cs": "Aktualizace přes internet pomocí síťové funkce tohoto systému (Wi-Fi)."
+  },
+  {
+   "id": "e35433e5",
+   "otisk": "472c6891",
+   "cs": "Aktualizace přes internet pomocí síťové funkce tohoto systému (Wi-Fi/mobilní síť)."
+  },
+  {
+   "id": "5f5974fa",
+   "otisk": "d5150e77",
+   "cs": "Aktualizovat přes Wi-Fi/mobilní síť"
+  },
+  {
+   "id": "1f1a3c4e",
+   "otisk": "670703c4",
+   "cs": "Byl stažen následující soubor aktualizace.\nChcete pomocí něj aktualizovat systémový software?"
+  },
+  {
+   "id": "ec28b1fe",
+   "otisk": "0c544fab",
+   "cs": "Verze %1"
+  },
+  {
+   "id": "db05b3a9",
+   "otisk": "43b1d432",
+   "cs": "Chcete zapnout [Wi-Fi], abyste mohli používat síťové funkce?"
+  }
+ ]
+}

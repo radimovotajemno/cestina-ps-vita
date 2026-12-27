@@ -1,0 +1,246 @@
+{
+ "file": "app/NPXS10072/email_settings_plugin.rco",
+ "crc32": "106eeb56",
+ "strings": [
+  {
+   "id": "396fb1f0",
+   "otisk": "d4453f91",
+   "cs": "Přidat e-mailový účet"
+  },
+  {
+   "id": "7eaf63e1",
+   "otisk": "dd67008a",
+   "cs": "Přidávat mou adresu do skryté kopie"
+  },
+  {
+   "id": "9e08779c",
+   "otisk": "75c839b6",
+   "cs": "Pokročilá nastavení"
+  },
+  {
+   "id": "e6e21578",
+   "otisk": "f640c431",
+   "cs": "Přiřadit složky"
+  },
+  {
+   "id": "585f18f7",
+   "otisk": "9d01fdf5",
+   "cs": "Ověřování"
+  },
+  {
+   "id": "0b81414d",
+   "otisk": "aa95ca67",
+   "cs": "Chcete-li tuto funkci používat, přejděte do [Nastavení] > [Systém] > [Nastavení automatického spuštění] a zapněte nastavení pro tuto aplikaci."
+  },
+  {
+   "id": "aa2c6d2a",
+   "otisk": "ac3a8b6e",
+   "cs": "Zpět"
+  },
+  {
+   "id": "5e258065",
+   "otisk": "c19d463d",
+   "cs": "Kontrola..."
+  },
+  {
+   "id": "c2ff2112",
+   "otisk": "f26f4bd5",
+   "cs": "Pokud tento e-mailový účet odstraníte, odstraní se z paměťové karty i všechny zprávy, které k němu patří.\nChcete pokračovat?"
+  },
+  {
+   "id": "8a4dceeb",
+   "otisk": "6430d95b",
+   "cs": "Při odstranění ze složky [Koš] odstranit i ze serveru"
+  },
+  {
+   "id": "b46d9bcb",
+   "otisk": "4847b9bf",
+   "cs": "Odstranit tento e-mailový účet"
+  },
+  {
+   "id": "57761897",
+   "otisk": "64ce26f9",
+   "cs": "Pokud složku na serveru přiřadíte, zprávy uložené na paměťové kartě pro [%1] se odstraní.\nChcete pokračovat?"
+  },
+  {
+   "id": "7c3d6c48",
+   "otisk": "4da21f96",
+   "cs": "Odstraňování...\nNevyjímejte paměťovou kartu ani nevypínejte systém."
+  },
+  {
+   "id": "ed096c8b",
+   "otisk": "a934e035",
+   "cs": "E-mailový účet je přidán.\n\nChcete synchronizovat kontakty se serverem tohoto účtu?\nToto nastavení můžete kdykoli změnit v seznamu kontaktů v části [Nastavení CardDAV]."
+  },
+  {
+   "id": "4a0f5e4a",
+   "otisk": "855f752f",
+   "cs": "E-mailová adresa"
+  },
+  {
+   "id": "a7b8883b",
+   "otisk": "7f3f16fe",
+   "cs": "Další e-mailové účty již nelze přidat."
+  },
+  {
+   "id": "2c0753da",
+   "otisk": "87d06bd0",
+   "cs": "Zadaný údaj není správný.\nZkontrolujte, zda jste zadali správnou e-mailovou adresu."
+  },
+  {
+   "id": "8d0987e9",
+   "otisk": "929e08a5",
+   "cs": "Zadané údaje nejsou správné."
+  },
+  {
+   "id": "a80498c0",
+   "otisk": "3ad800b3",
+   "cs": "Tento účet CardDAV již byl přidán."
+  },
+  {
+   "id": "cda1c00c",
+   "otisk": "1a2c4930",
+   "cs": "Tento e-mailový účet již byl přidán."
+  },
+  {
+   "id": "fc8aa5cb",
+   "otisk": "fde22ad0",
+   "cs": "Každou hodinu"
+  },
+  {
+   "id": "b0de179d",
+   "otisk": "1fb07359",
+   "cs": "Každých %1 min"
+  },
+  {
+   "id": "80e88f53",
+   "otisk": "b4fb2715",
+   "cs": "Formátovat databázi e-mailové aplikace"
+  },
+  {
+   "id": "b0649dac",
+   "otisk": "8fd661c0",
+   "cs": "Pokud databázi e-mailové aplikace naformátujete, odstraní se všechny e-mailové účty a zprávy.\nOpravdu chcete pokračovat?"
+  },
+  {
+   "id": "aca69981",
+   "otisk": "9f0f38a2",
+   "cs": "Název hostitele"
+  },
+  {
+   "id": "5796e8bd",
+   "otisk": "d6b34823",
+   "cs": "IMAP před SMTP"
+  },
+  {
+   "id": "bf8f98fb",
+   "otisk": "a8cf2b57",
+   "cs": "Nastavení příchozí pošty"
+  },
+  {
+   "id": "0838241d",
+   "otisk": "5b5bee7b",
+   "cs": "Koncepty"
+  },
+  {
+   "id": "33c6585f",
+   "otisk": "18aac431",
+   "cs": "Odesláno"
+  },
+  {
+   "id": "e1cad422",
+   "otisk": "ebb62370",
+   "cs": "Paměťová karta"
+  },
+  {
+   "id": "1f2827c8",
+   "otisk": "19f4c437",
+   "cs": "Zbývá %1 min"
+  },
+  {
+   "id": "0bb94aca",
+   "otisk": "3085b3e2",
+   "cs": "Název"
+  },
+  {
+   "id": "c89add37",
+   "otisk": "ff687683",
+   "cs": "Vaše jméno, jak ho uvidí příjemci"
+  },
+  {
+   "id": "2083e868",
+   "otisk": "e5789f0a",
+   "cs": "S tímto e-mailovým účtem nelze posílat ani přijímat zprávy.\nChcete tento e-mailový účet přidat?"
+  },
+  {
+   "id": "3d5e5125",
+   "otisk": "fc4343ca",
+   "cs": "Vypnuto"
+  },
+  {
+   "id": "f274f688",
+   "otisk": "4d897d71",
+   "cs": "Ostatní"
+  },
+  {
+   "id": "aa1b1665",
+   "otisk": "2923867f",
+   "cs": "Nastavení odchozí pošty"
+  },
+  {
+   "id": "83e52fb4",
+   "otisk": "78c6d449",
+   "cs": "POP před SMTP"
+  },
+  {
+   "id": "7da96e6f",
+   "otisk": "8130210c",
+   "cs": "Hlavní e-mailový účet"
+  },
+  {
+   "id": "ec200490",
+   "otisk": "4e24762b",
+   "cs": "Protokol"
+  },
+  {
+   "id": "716cdcfa",
+   "otisk": "9f5d972b",
+   "cs": "Přijímat automaticky"
+  },
+  {
+   "id": "95954687",
+   "otisk": "ba0fbc91",
+   "cs": "Zbývá %1 s"
+  },
+  {
+   "id": "ed3441bf",
+   "otisk": "a9a2df40",
+   "cs": "Nastavení"
+  },
+  {
+   "id": "7f55fffa",
+   "otisk": "606c6fb1",
+   "cs": "Podpis"
+  },
+  {
+   "id": "9416f876",
+   "otisk": "aae19bf6",
+   "cs": "Synchronizace se serverem se nezdařila."
+  },
+  {
+   "id": "829e1871",
+   "otisk": "0ed90801",
+   "cs": "Synchronizace kontaktů se serverem..."
+  },
+  {
+   "id": "729a2777",
+   "otisk": "5ec264cb",
+   "cs": "Chcete upravit pokročilá nastavení tohoto e-mailového účtu?"
+  },
+  {
+   "id": "d16b1cfd",
+   "otisk": "0b9c41a9",
+   "cs": "Koš"
+  }
+ ]
+}

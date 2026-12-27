@@ -1,0 +1,61 @@
+{
+ "file": "data/external/cdlg/pocketstation_dialog_plugin.rco",
+ "crc32": "6d120861",
+ "strings": [
+  {
+   "id": "c42e7497",
+   "otisk": "5cc2ea7b",
+   "cs": "Změnit"
+  },
+  {
+   "id": "c1dd3600",
+   "otisk": "0a54baba",
+   "cs": "K paměťové kartě nelze získat přístup."
+  },
+  {
+   "id": "138bcf83",
+   "otisk": "f7ad8cbe",
+   "cs": "Plný"
+  },
+  {
+   "id": "667dd236",
+   "otisk": "b0eedda6",
+   "cs": "Tip"
+  },
+  {
+   "id": "ce595929",
+   "otisk": "8d3a16f6",
+   "cs": "Normální"
+  },
+  {
+   "id": "f8d7e8cf",
+   "otisk": "f86cefb7",
+   "cs": "Nepřipojeno"
+  },
+  {
+   "id": "a797d183",
+   "otisk": "52089903",
+   "cs": "Chcete tento snímek obrazovky uložit na paměťovou kartu?"
+  },
+  {
+   "id": "626b14ca",
+   "otisk": "7cce92c6",
+   "cs": "Ukládání...\nČekejte prosím."
+  },
+  {
+   "id": "74fcf758",
+   "otisk": "f257c002",
+   "cs": "Režim obrazovky"
+  },
+  {
+   "id": "7189b694",
+   "otisk": "5b10d649",
+   "cs": "Snímek obrazovky"
+  },
+  {
+   "id": "ed3441bf",
+   "otisk": "a9a2df40",
+   "cs": "Nastavení"
+  }
+ ]
+}

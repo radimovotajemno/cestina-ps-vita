@@ -1,0 +1,116 @@
+{
+ "file": "data/external/cdlg/web_ui_plugin.rco",
+ "crc32": "7d15f4b2",
+ "strings": [
+  {
+   "id": "5f8f2e48",
+   "otisk": "7940b717",
+   "cs": "Aplikace"
+  },
+  {
+   "id": "c3906886",
+   "otisk": "650ba500",
+   "cs": "Tento systém je připojen přes mobilní síť.\nKe stahování velkého obsahu doporučujeme použít Wi-Fi."
+  },
+  {
+   "id": "f6f43670",
+   "otisk": "868f3d62",
+   "cs": "Průběh stahování zkontrolujete, když stisknete tlačítko PS a klepnete na indikátor oznámení v pravém horním rohu obrazovky."
+  },
+  {
+   "id": "a3c8ea77",
+   "otisk": "a35eb0d1",
+   "cs": "Stáhnout"
+  },
+  {
+   "id": "02139f28",
+   "otisk": "6a81abaf",
+   "cs": "Stahování..."
+  },
+  {
+   "id": "162e8f16",
+   "otisk": "07108f3f",
+   "cs": "Stažení se nezdařilo.\nNyní nelze stahovat nic dalšího. Chvíli počkejte a zkuste to znovu."
+  },
+  {
+   "id": "14cae26f",
+   "otisk": "22118e3c",
+   "cs": "Stažení se nezdařilo.\nNa paměťové kartě není dost volného místa. Uvolněte na ní alespoň %1 a zkuste to znovu."
+  },
+  {
+   "id": "d86752e2",
+   "otisk": "77242e0c",
+   "cs": "Stažení se nezdařilo.\nVložte paměťovou kartu a zkuste to znovu."
+  },
+  {
+   "id": "d09e6f9d",
+   "otisk": "1cd29b07",
+   "cs": "Stažení se nezdařilo.\nKe stažení tohoto obsahu je nutné připojení Wi-Fi."
+  },
+  {
+   "id": "07e31811",
+   "otisk": "ea023f89",
+   "cs": "Dochází systémová paměť."
+  },
+  {
+   "id": "e5ea6cfc",
+   "otisk": "a93b9589",
+   "cs": "Do [%1] nelze uložit další položky obsahu."
+  },
+  {
+   "id": "996a56f8",
+   "otisk": "3bf4374f",
+   "cs": "K nahrání obsahu o velikosti %1 nebo více je nutné připojení Wi-Fi."
+  },
+  {
+   "id": "e2a2ddcc",
+   "otisk": "215cc311",
+   "cs": "Na paměťové kartě není dost volného místa."
+  },
+  {
+   "id": "0b40173f",
+   "otisk": "95f50b64",
+   "cs": "Hudba"
+  },
+  {
+   "id": "0bb94aca",
+   "otisk": "3085b3e2",
+   "cs": "Název"
+  },
+  {
+   "id": "b7548437",
+   "otisk": "f6f6c223",
+   "cs": "V tomto systému nelze stahovat."
+  },
+  {
+   "id": "93777e84",
+   "otisk": "bd3d96b2",
+   "cs": "Fotky"
+  },
+  {
+   "id": "dbf9feb4",
+   "otisk": "8f8e0afb",
+   "cs": "Obsah o velikosti %1 nebo více se začne stahovat automaticky po připojení přes Wi-Fi."
+  },
+  {
+   "id": "e27ed614",
+   "otisk": "6667ee34",
+   "cs": "Uložit"
+  },
+  {
+   "id": "29c686ec",
+   "otisk": "6c4d1020",
+   "cs": "Velikost"
+  },
+  {
+   "id": "b8a55b5e",
+   "otisk": "7ff7f63d",
+   "cs": "Neznámé"
+  },
+  {
+   "id": "d4df4c79",
+   "otisk": "b17d77bf",
+   "cs": "Videa"
+  }
+ ]
+}

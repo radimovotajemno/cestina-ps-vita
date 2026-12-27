@@ -1,0 +1,996 @@
+{
+ "file": "vsh/initialsetup/initialsetup_plugin.rco",
+ "crc32": "dfca90a7",
+ "strings": [
+  {
+   "id": "948b73a1",
+   "otisk": "e40c0357",
+   "cs": "Hodnocení a rodičovská kontrola"
+  },
+  {
+   "id": "1723102f",
+   "otisk": "65168d1b",
+   "cs": "Kontaktujte nás"
+  },
+  {
+   "id": "39316037",
+   "otisk": "106a75f7",
+   "cs": "Zadejte uživatelské jméno.\nPři používání funkcí, jako jsou síťové hry, se může zobrazovat na jiných zařízeních."
+  },
+  {
+   "id": "b43853c8",
+   "otisk": "2f04f011",
+   "cs": "dop."
+  },
+  {
+   "id": "aa2c6d2a",
+   "otisk": "ac3a8b6e",
+   "cs": "Zpět"
+  },
+  {
+   "id": "bdc7de0b",
+   "otisk": "a6e5a3d2",
+   "cs": "Fakturační údaje"
+  },
+  {
+   "id": "8d0f2b24",
+   "otisk": "19f5afb1",
+   "cs": "Autorská práva a ochranné známky"
+  },
+  {
+   "id": "4138eabd",
+   "otisk": "559a7cd2",
+   "cs": "Spojené arabské emiráty"
+  },
+  {
+   "id": "eb01ec83",
+   "otisk": "738bfc6c",
+   "cs": "Rakousko"
+  },
+  {
+   "id": "35bb6578",
+   "otisk": "6dce4bf1",
+   "cs": "Austrálie"
+  },
+  {
+   "id": "9755202f",
+   "otisk": "6feeb3a0",
+   "cs": "Belgie"
+  },
+  {
+   "id": "7ba133a9",
+   "otisk": "8b86fc6a",
+   "cs": "Bulharsko"
+  },
+  {
+   "id": "5f4f60ca",
+   "otisk": "cb6a283a",
+   "cs": "Bahrajn"
+  },
+  {
+   "id": "416e50b3",
+   "otisk": "9bfcbf33",
+   "cs": "Bolívie"
+  },
+  {
+   "id": "c0bf696b",
+   "otisk": "4fb31fbb",
+   "cs": "Brazílie"
+  },
+  {
+   "id": "cb883f13",
+   "otisk": "ddfcb835",
+   "cs": "Kanada"
+  },
+  {
+   "id": "9330772b",
+   "otisk": "1b594316",
+   "cs": "Švýcarsko"
+  },
+  {
+   "id": "e810c856",
+   "otisk": "125ecb58",
+   "cs": "Čína"
+  },
+  {
+   "id": "c4144e6c",
+   "otisk": "b3f86ab5",
+   "cs": "Kolumbie"
+  },
+  {
+   "id": "1a6b8f92",
+   "otisk": "82bff4ce",
+   "cs": "Kostarika"
+  },
+  {
+   "id": "66609cbf",
+   "otisk": "d6c295db",
+   "cs": "Kypr"
+  },
+  {
+   "id": "bb5e7430",
+   "otisk": "a15eed84",
+   "cs": "Česká republika"
+  },
+  {
+   "id": "5d015bb8",
+   "otisk": "e28b7b3e",
+   "cs": "Německo"
+  },
+  {
+   "id": "216b69d7",
+   "otisk": "882bc2b7",
+   "cs": "Dánsko"
+  },
+  {
+   "id": "e7c0279e",
+   "otisk": "b1cd9086",
+   "cs": "Ekvádor"
+  },
+  {
+   "id": "87a6562e",
+   "otisk": "6b506a88",
+   "cs": "Španělsko"
+  },
+  {
+   "id": "4224acac",
+   "otisk": "4514c5d3",
+   "cs": "Finsko"
+  },
+  {
+   "id": "631cbc6f",
+   "otisk": "72bc8970",
+   "cs": "Francie"
+  },
+  {
+   "id": "2d573de2",
+   "otisk": "b25be30f",
+   "cs": "Velká Británie"
+  },
+  {
+   "id": "a502c59b",
+   "otisk": "d3802556",
+   "cs": "Řecko"
+  },
+  {
+   "id": "2f720f1f",
+   "otisk": "48d157be",
+   "cs": "Hongkong"
+  },
+  {
+   "id": "a5142a51",
+   "otisk": "166a2ac6",
+   "cs": "Chorvatsko"
+  },
+  {
+   "id": "8ccc81dc",
+   "otisk": "b8ff3ed3",
+   "cs": "Maďarsko"
+  },
+  {
+   "id": "a0a16603",
+   "otisk": "78764599",
+   "cs": "Indonésie"
+  },
+  {
+   "id": "3f8da13c",
+   "otisk": "4bd4679c",
+   "cs": "Irsko"
+  },
+  {
+   "id": "3fadfe26",
+   "otisk": "e47fe2c5",
+   "cs": "Izrael"
+  },
+  {
+   "id": "f9792dba",
+   "otisk": "b67f6cf6",
+   "cs": "Indie"
+  },
+  {
+   "id": "392587d7",
+   "otisk": "541848dd",
+   "cs": "Island"
+  },
+  {
+   "id": "98f2666c",
+   "otisk": "f2cbad8c",
+   "cs": "Itálie"
+  },
+  {
+   "id": "b73db4ad",
+   "otisk": "a9b434a9",
+   "cs": "Japonsko"
+  },
+  {
+   "id": "441fbda6",
+   "otisk": "e1b18e00",
+   "cs": "Kuvajt"
+  },
+  {
+   "id": "b1e69283",
+   "otisk": "a5335868",
+   "cs": "Libanon"
+  },
+  {
+   "id": "712066f6",
+   "otisk": "ee7eb9f1",
+   "cs": "Lucembursko"
+  },
+  {
+   "id": "c5196748",
+   "otisk": "f78d7738",
+   "cs": "Mexiko"
+  },
+  {
+   "id": "f00c7a2c",
+   "otisk": "d72bc276",
+   "cs": "Malajsie"
+  },
+  {
+   "id": "ce6fefb7",
+   "otisk": "c9fe9fd0",
+   "cs": "Nikaragua"
+  },
+  {
+   "id": "8d315a9a",
+   "otisk": "f42aae29",
+   "cs": "Nizozemsko"
+  },
+  {
+   "id": "a590262f",
+   "otisk": "8112b481",
+   "cs": "Norsko"
+  },
+  {
+   "id": "8db472a1",
+   "otisk": "ccc17ce0",
+   "cs": "Nový Zéland"
+  },
+  {
+   "id": "a8e6164a",
+   "otisk": "97857a30",
+   "cs": "Omán"
+  },
+  {
+   "id": "cad46d00",
+   "otisk": "b4e1c58d",
+   "cs": "Polsko"
+  },
+  {
+   "id": "a05e408e",
+   "otisk": "aa87e6a3",
+   "cs": "Portugalsko"
+  },
+  {
+   "id": "bc7ae8df",
+   "otisk": "6cdf8b12",
+   "cs": "Katar"
+  },
+  {
+   "id": "cb855bc0",
+   "otisk": "4e586f2a",
+   "cs": "Rumunsko"
+  },
+  {
+   "id": "67742be7",
+   "otisk": "67140a92",
+   "cs": "Rusko"
+  },
+  {
+   "id": "59faf143",
+   "otisk": "0c2ad547",
+   "cs": "Saúdská Arábie"
+  },
+  {
+   "id": "b6b3a978",
+   "otisk": "61d10cc3",
+   "cs": "Švédsko"
+  },
+  {
+   "id": "9ccc4ef8",
+   "otisk": "ee9c6967",
+   "cs": "Singapur"
+  },
+  {
+   "id": "90fb2365",
+   "otisk": "2cddf038",
+   "cs": "Slovinsko"
+  },
+  {
+   "id": "7206635b",
+   "otisk": "5ca7b8d1",
+   "cs": "Slovensko"
+  },
+  {
+   "id": "08898835",
+   "otisk": "033304f4",
+   "cs": "Salvador"
+  },
+  {
+   "id": "7ab54cdf",
+   "otisk": "4a44fff6",
+   "cs": "Thajsko"
+  },
+  {
+   "id": "36531ffe",
+   "otisk": "6628a159",
+   "cs": "Turecko"
+  },
+  {
+   "id": "2350c28e",
+   "otisk": "dab30021",
+   "cs": "Tchaj-wan"
+  },
+  {
+   "id": "c4bb4828",
+   "otisk": "041a8d6a",
+   "cs": "Ukrajina"
+  },
+  {
+   "id": "bf90ee87",
+   "otisk": "9a75b1be",
+   "cs": "Spojené státy"
+  },
+  {
+   "id": "43c498e9",
+   "otisk": "f73c3486",
+   "cs": "Jižní Afrika"
+  },
+  {
+   "id": "b2652b02",
+   "otisk": "6b65cef4",
+   "cs": "Platnost do"
+  },
+  {
+   "id": "01e16b30",
+   "otisk": "c320b69a",
+   "cs": "Jméno držitele karty"
+  },
+  {
+   "id": "0a603f1e",
+   "otisk": "52be2267",
+   "cs": "Číslo vydání"
+  },
+  {
+   "id": "ed922d2e",
+   "otisk": "4f8cc81a",
+   "cs": "Číslo karty"
+  },
+  {
+   "id": "e7b3a25f",
+   "otisk": "ad7ee5a6",
+   "cs": "Bezpečnostní kód"
+  },
+  {
+   "id": "600fcb50",
+   "otisk": "499e8dea",
+   "cs": "* 3místný nebo 4místný kód na vaší kartě"
+  },
+  {
+   "id": "2d445884",
+   "otisk": "6b201ddd",
+   "cs": "Platnost od"
+  },
+  {
+   "id": "5a989dc1",
+   "otisk": "773512a9",
+   "cs": "Typ karty"
+  },
+  {
+   "id": "7bdf597d",
+   "otisk": "085f9146",
+   "cs": "(e-mailová adresa)"
+  },
+  {
+   "id": "cfef0105",
+   "otisk": "df0443e3",
+   "cs": "Na adresu „%1“ byl odeslán e-mail.\nPodle pokynů ve zprávě změňte na počítači heslo."
+  },
+  {
+   "id": "4cc124e8",
+   "otisk": "ad4ba470",
+   "cs": "Pokud tato e-mailová adresa není platná, operaci zrušte."
+  },
+  {
+   "id": "afa4c918",
+   "otisk": "e3fdf98c",
+   "cs": "V tom případě si připravte platnou e-mailovou adresu a obraťte se na technickou podporu."
+  },
+  {
+   "id": "b7f752b8",
+   "otisk": "017a0e4d",
+   "cs": "Potvrdit"
+  },
+  {
+   "id": "d284cd71",
+   "otisk": "4aff13bf",
+   "cs": "Kreditní karta již není platná.\nPoužijte prosím jinou."
+  },
+  {
+   "id": "ddb985b6",
+   "otisk": "d3cf6cf7",
+   "cs": "Údaje o kreditní kartě nejsou platné.\nZkontrolujte prosím, zda jste je zadali správně."
+  },
+  {
+   "id": "3498373e",
+   "otisk": "e3cf02b3",
+   "cs": "Údaje o této kreditní kartě nelze použít pro další účty."
+  },
+  {
+   "id": "72a0aea5",
+   "otisk": "656ddc01",
+   "cs": "Údaje o kreditní kartě nelze aktualizovat.\nZkontrolujte prosím uložené údaje a stav používání karty a zkuste to znovu za několik dní."
+  },
+  {
+   "id": "201547ac",
+   "otisk": "e8b1d240",
+   "cs": "Zdravotní upozornění"
+  },
+  {
+   "id": "6f2db309",
+   "otisk": "045243f1",
+   "cs": "Chcete svůj účet používat v systému PlayStation®Vita?"
+  },
+  {
+   "id": "84516605",
+   "otisk": "65c2e859",
+   "cs": "Chcete svůj účet používat v systému PlayStation®TV?"
+  },
+  {
+   "id": "a020bf6f",
+   "otisk": "50575fa3",
+   "cs": "Dále je potřeba nastavit používání sítě PlayStation™Network."
+  },
+  {
+   "id": "be1bd7dc",
+   "otisk": "c6b8bce5",
+   "cs": "Máte účet Sony Entertainment Network?"
+  },
+  {
+   "id": "3156af36",
+   "otisk": "eb28f2fd",
+   "cs": "Systém PlayStation®Vita obsahuje aplikaci, která omezí dobu hraní vašeho dítěte a funkce, které může používat.\nNa domovské obrazovce klepněte na [Rodičovská kontrola]."
+  },
+  {
+   "id": "5a75f68b",
+   "otisk": "cbc7c4e0",
+   "cs": "Systém PlayStation®TV obsahuje aplikaci, která omezí dobu hraní vašeho dítěte a funkce, které může používat.\nNa domovské obrazovce vyberte [Rodičovská kontrola]."
+  },
+  {
+   "id": "d8f2623f",
+   "otisk": "429f4bc4",
+   "cs": "Úvodní nastavení je dokončeno.\nVáš systém PlayStation®Vita je připraven!"
+  },
+  {
+   "id": "d6b4c821",
+   "otisk": "13d3ca0c",
+   "cs": "Úvodní nastavení je dokončeno.\nVáš systém PlayStation®TV je připraven!"
+  },
+  {
+   "id": "693724d1",
+   "otisk": "ce402398",
+   "cs": "Vyberte jazyk."
+  },
+  {
+   "id": "c0efd95d",
+   "otisk": "f2cfd222",
+   "cs": "Pokud nemáte kreditní kartu po ruce, můžete tento účet se systémem přesto propojit, musíte však odstranit své fakturační údaje. Znovu je budete moci uložit při nákupu.\nChcete své fakturační údaje odstranit?"
+  },
+  {
+   "id": "b20b33b7",
+   "otisk": "c9fc99d0",
+   "cs": "K používání sítě PlayStation™Network s tímto účtem musíte poskytnout další údaje.\nDokončete úvodní nastavení a poté účet propojte se systémem PlayStation®Vita."
+  },
+  {
+   "id": "16542dec",
+   "otisk": "7c2d3fa8",
+   "cs": "K používání sítě PlayStation™Network s tímto účtem musíte poskytnout další údaje.\nDokončete úvodní nastavení a poté účet propojte se systémem PlayStation®TV."
+  },
+  {
+   "id": "1efc6cbe",
+   "otisk": "c9a6113a",
+   "cs": "Další"
+  },
+  {
+   "id": "39eaa48b",
+   "otisk": "8f19057b",
+   "cs": "Nemám teď kreditní kartu po ruce"
+  },
+  {
+   "id": "5f310f23",
+   "otisk": "f59d042a",
+   "cs": "＜Upozornění＞"
+  },
+  {
+   "id": "8f322688",
+   "otisk": "fde623e5",
+   "cs": "Pokud na této obrazovce vyberete [OK], bude na adresu „%1“ odeslán e-mail.\nPodle pokynů ve zprávě změňte na počítači heslo."
+  },
+  {
+   "id": "672aaf09",
+   "otisk": "17355e78",
+   "cs": "Rodičovská kontrola"
+  },
+  {
+   "id": "2701888f",
+   "otisk": "d5c884d0",
+   "cs": "odp."
+  },
+  {
+   "id": "7e704bab",
+   "otisk": "93987e23",
+   "cs": "Zásady ochrany osobních údajů"
+  },
+  {
+   "id": "7ae60324",
+   "otisk": "f9c355a3",
+   "cs": "U vašeho účtu jsou uloženy fakturační údaje.\nPřipravte si prosím kreditní kartu, abychom mohli údaje uložené u účtu ověřit."
+  },
+  {
+   "id": "eb442ff8",
+   "otisk": "d2910937",
+   "cs": "Ne, nemám"
+  },
+  {
+   "id": "567f9d1c",
+   "otisk": "37f40e84",
+   "cs": "Ano, mám"
+  },
+  {
+   "id": "6358239e",
+   "otisk": "f7f8c138",
+   "cs": "Vyberte zemi/oblast bydliště."
+  },
+  {
+   "id": "83cb0396",
+   "otisk": "33c5ce89",
+   "cs": "Vyberte časové pásmo."
+  },
+  {
+   "id": "00f52bf5",
+   "otisk": "8b812920",
+   "cs": "Nastavte datum narození."
+  },
+  {
+   "id": "52d634ed",
+   "otisk": "ce4f2be9",
+   "cs": "Nastavit později"
+  },
+  {
+   "id": "1b68c648",
+   "otisk": "f94b97c2",
+   "cs": "Nastavte datum a čas."
+  },
+  {
+   "id": "2c3564a8",
+   "otisk": "217a699c",
+   "cs": "＜Nastavení sítě PlayStation™Network＞"
+  },
+  {
+   "id": "501065fe",
+   "otisk": "717ee830",
+   "cs": "V tomto kroku se systém nastaví pro zkušební používání sítě PlayStation™Network."
+  },
+  {
+   "id": "c1c0718b",
+   "otisk": "26eef641",
+   "cs": "Přihlašovací ID"
+  },
+  {
+   "id": "a1fe21aa",
+   "otisk": "7de2099a",
+   "cs": "Podmínky používání softwaru"
+  },
+  {
+   "id": "6f034f29",
+   "otisk": "ffb7cde5",
+   "cs": "Spustit [Mobilní operátor]"
+  },
+  {
+   "id": "c36ccb2e",
+   "otisk": "de52226c",
+   "cs": "Čeština (English UK)"
+  },
+  {
+   "id": "2698f0e9",
+   "otisk": "1cda1ed9",
+   "cs": "K propojení účtu se systémem PlayStation®Vita musíte aktualizovat systémový software.\nDokončete úvodní nastavení a poté systémový software aktualizujte."
+  },
+  {
+   "id": "d883cf28",
+   "otisk": "9adc0c61",
+   "cs": "K propojení účtu se systémem PlayStation®TV musíte aktualizovat systémový software.\nDokončete úvodní nastavení a poté systémový software aktualizujte."
+  },
+  {
+   "id": "fddead09",
+   "otisk": "ee0af786",
+   "cs": "Pro rodiče nebo zákonného zástupce:"
+  },
+  {
+   "id": "4815b842",
+   "otisk": "29911848",
+   "cs": "Podmínky služby a uživatelská smlouva"
+  },
+  {
+   "id": "66b80100",
+   "otisk": "a1a0ebea",
+   "cs": "UTC+04:00 Abú Zabí"
+  },
+  {
+   "id": "7d39e47e",
+   "otisk": "2e3e580c",
+   "cs": "UTC-09:00 Aljaška"
+  },
+  {
+   "id": "a52004e6",
+   "otisk": "7a9bfd18",
+   "cs": "UTC+01:00 Alžír"
+  },
+  {
+   "id": "8a0c4496",
+   "otisk": "83821487",
+   "cs": "UTC-11:00 Americká Samoa"
+  },
+  {
+   "id": "9f8a272a",
+   "otisk": "a874f892",
+   "cs": "UTC+02:00 Ammán"
+  },
+  {
+   "id": "a3e6d378",
+   "otisk": "0e8e3679",
+   "cs": "UTC+02:00 Atény"
+  },
+  {
+   "id": "c6851b02",
+   "otisk": "7ee4290d",
+   "cs": "UTC-04:00 Atlantický čas (Kanada)"
+  },
+  {
+   "id": "63dcfc43",
+   "otisk": "9342d369",
+   "cs": "UTC-01:00 Azory"
+  },
+  {
+   "id": "6c9a1d8b",
+   "otisk": "9c51b4b8",
+   "cs": "UTC+03:00 Bagdád"
+  },
+  {
+   "id": "fd8a26ff",
+   "otisk": "7ba01f9a",
+   "cs": "UTC+08:00 Peking"
+  },
+  {
+   "id": "8e82ac7f",
+   "otisk": "a33f1cf9",
+   "cs": "UTC+02:00 Bejrút"
+  },
+  {
+   "id": "50e8d96d",
+   "otisk": "5e3d6fb9",
+   "cs": "UTC+01:00 Bělehrad"
+  },
+  {
+   "id": "77ded7b7",
+   "otisk": "12f8fae1",
+   "cs": "UTC+01:00 Berlín"
+  },
+  {
+   "id": "7a390f64",
+   "otisk": "ca799fa5",
+   "cs": "UTC+06:00 Biškek"
+  },
+  {
+   "id": "267b7c00",
+   "otisk": "1440f9cd",
+   "cs": "UTC-05:00 Bogotá"
+  },
+  {
+   "id": "b2387222",
+   "otisk": "7d05af10",
+   "cs": "UTC+01:00 Brusel"
+  },
+  {
+   "id": "e2012f1d",
+   "otisk": "a39c5d49",
+   "cs": "UTC+02:00 Bukurešť"
+  },
+  {
+   "id": "07133cbd",
+   "otisk": "467c66af",
+   "cs": "UTC+01:00 Budapešť"
+  },
+  {
+   "id": "bddae505",
+   "otisk": "ea3b9ca2",
+   "cs": "UTC+02:00 Káhira"
+  },
+  {
+   "id": "920aa45d",
+   "otisk": "da99dec7",
+   "cs": "UTC+05:30 Kalkata"
+  },
+  {
+   "id": "b4ef0512",
+   "otisk": "b85a6415",
+   "cs": "UTC-06:00 Střední Amerika"
+  },
+  {
+   "id": "abb49387",
+   "otisk": "dc923453",
+   "cs": "UTC-06:00 Centrální čas (USA, Kanada)"
+  },
+  {
+   "id": "64fb3335",
+   "otisk": "9ebbdb7b",
+   "cs": "UTC-02:00 Koordinovaný světový čas-02"
+  },
+  {
+   "id": "ccc89776",
+   "otisk": "65c0f3ad",
+   "cs": "UTC+01:00 Kodaň"
+  },
+  {
+   "id": "49387767",
+   "otisk": "5e4d8933",
+   "cs": "UTC+02:00 Damašek"
+  },
+  {
+   "id": "300c3353",
+   "otisk": "8f77727f",
+   "cs": "UTC+06:00 Dháka"
+  },
+  {
+   "id": "d09ebe5a",
+   "otisk": "cb45c7b9",
+   "cs": "UTC-05:00 Východní čas (USA, Kanada)"
+  },
+  {
+   "id": "ae92ca0b",
+   "otisk": "08999bbe",
+   "cs": "UTC-10:00 Havaj"
+  },
+  {
+   "id": "11333b74",
+   "otisk": "cdcc0393",
+   "cs": "UTC+02:00 Helsinky"
+  },
+  {
+   "id": "41d4eea0",
+   "otisk": "81000ff5",
+   "cs": "UTC+08:00 Hongkong"
+  },
+  {
+   "id": "13b637dc",
+   "otisk": "696485c5",
+   "cs": "UTC+13:00 Nezávislý stát Samoa"
+  },
+  {
+   "id": "679d6fde",
+   "otisk": "da66ada2",
+   "cs": "UTC+02:00 Jeruzalém"
+  },
+  {
+   "id": "13082c92",
+   "otisk": "3b1d7e90",
+   "cs": "UTC+04:30 Kábul"
+  },
+  {
+   "id": "db68a3f6",
+   "otisk": "2da8f1c8",
+   "cs": "UTC+05:00 Karáčí"
+  },
+  {
+   "id": "d33d176e",
+   "otisk": "ffc6baff",
+   "cs": "UTC+05:45 Káthmándú"
+  },
+  {
+   "id": "fab7d4b2",
+   "otisk": "a54aca85",
+   "cs": "UTC+02:00 Kyjev"
+  },
+  {
+   "id": "708afd36",
+   "otisk": "29bd3947",
+   "cs": "UTC+03:00 Kuvajt"
+  },
+  {
+   "id": "915d2cec",
+   "otisk": "3a14a4e6",
+   "cs": "UTC-04:00 La Paz"
+  },
+  {
+   "id": "d4cfc1c3",
+   "otisk": "47c88d43",
+   "cs": "UTC+00:00 Lisabon"
+  },
+  {
+   "id": "5464e699",
+   "otisk": "fb6198ce",
+   "cs": "UTC+01:00 Lublaň"
+  },
+  {
+   "id": "2ad691a8",
+   "otisk": "684809ce",
+   "cs": "UTC+00:00 Londýn"
+  },
+  {
+   "id": "65610bf4",
+   "otisk": "4ec37cf3",
+   "cs": "UTC+01:00 Lucemburk"
+  },
+  {
+   "id": "fd21ff1a",
+   "otisk": "c7dccf22",
+   "cs": "UTC+03:00 Manáma"
+  },
+  {
+   "id": "83c3df62",
+   "otisk": "0e518eec",
+   "cs": "UTC-06:00 Ciudad de México"
+  },
+  {
+   "id": "32d42864",
+   "otisk": "31f5716f",
+   "cs": "UTC-02:00 Střední Atlantik"
+  },
+  {
+   "id": "b5ed0e3c",
+   "otisk": "2ea41b19",
+   "cs": "UTC-11:00 Midway"
+  },
+  {
+   "id": "53028cfa",
+   "otisk": "19080f7e",
+   "cs": "UTC+01:00 Monako"
+  },
+  {
+   "id": "95f38437",
+   "otisk": "407ade47",
+   "cs": "UTC+03:00 Moskva"
+  },
+  {
+   "id": "491fce8b",
+   "otisk": "a52b688a",
+   "cs": "UTC-07:00 Horský čas (USA, Kanada)"
+  },
+  {
+   "id": "46cf337e",
+   "otisk": "76e41dc7",
+   "cs": "UTC+04:00 Maskat"
+  },
+  {
+   "id": "100324ab",
+   "otisk": "696322a4",
+   "cs": "UTC+02:00 Nikósie"
+  },
+  {
+   "id": "99ad712e",
+   "otisk": "4516d333",
+   "cs": "UTC+11:00 Nouméa"
+  },
+  {
+   "id": "f95381cb",
+   "otisk": "eda17211",
+   "cs": "UTC-08:00 Tichomořský čas (USA, Kanada)"
+  },
+  {
+   "id": "0e259d2c",
+   "otisk": "09886e90",
+   "cs": "UTC-05:00 Panama"
+  },
+  {
+   "id": "6626ae1d",
+   "otisk": "15d7b10e",
+   "cs": "UTC+01:00 Paříž"
+  },
+  {
+   "id": "423af717",
+   "otisk": "301e20b3",
+   "cs": "UTC+01:00 Praha"
+  },
+  {
+   "id": "17f594bc",
+   "otisk": "a9eb663a",
+   "cs": "UTC-04:00 Portoriko"
+  },
+  {
+   "id": "94a97469",
+   "otisk": "4119ddb4",
+   "cs": "UTC+00:00 Reykjavík"
+  },
+  {
+   "id": "81347093",
+   "otisk": "7df5e88a",
+   "cs": "UTC+03:00 Rijád"
+  },
+  {
+   "id": "dfcf9cce",
+   "otisk": "1225c7d2",
+   "cs": "UTC+01:00 Řím"
+  },
+  {
+   "id": "d5f64489",
+   "otisk": "5ca1daab",
+   "cs": "UTC-06:00 San José (Kostarika)"
+  },
+  {
+   "id": "81702ad9",
+   "otisk": "bee5c821",
+   "cs": "UTC-03:00 São Paulo"
+  },
+  {
+   "id": "0669887d",
+   "otisk": "60e72fd7",
+   "cs": "UTC+09:00 Soul"
+  },
+  {
+   "id": "58a1da92",
+   "otisk": "0e155edc",
+   "cs": "UTC+08:00 Singapur"
+  },
+  {
+   "id": "0f0bec66",
+   "otisk": "d07510de",
+   "cs": "UTC+02:00 Sofie"
+  },
+  {
+   "id": "afda7a61",
+   "otisk": "91d0bce1",
+   "cs": "UTC+08:00 Tchaj-pej"
+  },
+  {
+   "id": "9d4aa308",
+   "otisk": "3afbecb9",
+   "cs": "UTC+05:00 Taškent"
+  },
+  {
+   "id": "0fceb300",
+   "otisk": "19c7b322",
+   "cs": "UTC+03:30 Teherán"
+  },
+  {
+   "id": "8a87b755",
+   "otisk": "0b76cae1",
+   "cs": "UTC+09:00 Tokio"
+  },
+  {
+   "id": "1f9fbe05",
+   "otisk": "f2d28b0c",
+   "cs": "UTC+01:00 Vídeň"
+  },
+  {
+   "id": "7712c5db",
+   "otisk": "eb92417e",
+   "cs": "UTC+01:00 Varšava"
+  },
+  {
+   "id": "59c89458",
+   "otisk": "2133cb80",
+   "cs": "UTC+04:00 Jerevan"
+  },
+  {
+   "id": "5a96f667",
+   "otisk": "e797bf66",
+   "cs": "UTC+01:00 Záhřeb"
+  },
+  {
+   "id": "5ff1d56c",
+   "otisk": "67637415",
+   "cs": "K používání sítě PlayStation™Network s tímto přihlašovacím ID (e-mailovou adresou) musíte poskytnout další údaje.\nPřihlaste se na počítači na následujícím webu a postupujte podle pokynů.\nhttp://account.sonyentertainmentnetwork.com/psn"
+  },
+  {
+   "id": "086b25d1",
+   "otisk": "f2f8fa2e",
+   "cs": "Používat"
+  },
+  {
+   "id": "8622f99b",
+   "otisk": "98e4ae95",
+   "cs": "RRRR"
+  }
+ ]
+}

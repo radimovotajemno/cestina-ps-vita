@@ -1,0 +1,211 @@
+{
+ "file": "data/external/cdlg/mailer_address_plugin.rco",
+ "crc32": "adfbbe63",
+ "strings": [
+  {
+   "id": "72afb3a4",
+   "otisk": "19575ac2",
+   "cs": "Přidat účet CardDAV"
+  },
+  {
+   "id": "7fbdd9a1",
+   "otisk": "9aa6df54",
+   "cs": "Přidat kontakt"
+  },
+  {
+   "id": "7081c28a",
+   "otisk": "19575ac2",
+   "cs": "Přidat účet CardDAV"
+  },
+  {
+   "id": "a7cb4422",
+   "otisk": "3cda9fb3",
+   "cs": "Adresa"
+  },
+  {
+   "id": "9e08779c",
+   "otisk": "75c839b6",
+   "cs": "Pokročilá nastavení"
+  },
+  {
+   "id": "aa2c6d2a",
+   "otisk": "ac3a8b6e",
+   "cs": "Zpět"
+  },
+  {
+   "id": "9e3d5b48",
+   "otisk": "4945251e",
+   "cs": "Chcete synchronizovat kontakty se serverem následujícího účtu?"
+  },
+  {
+   "id": "2f43b409",
+   "otisk": "b4968c17",
+   "cs": "Nastavení CardDAV"
+  },
+  {
+   "id": "5e258065",
+   "otisk": "c19d463d",
+   "cs": "Kontrola..."
+  },
+  {
+   "id": "d0ce882c",
+   "otisk": "bd08e66f",
+   "cs": "Seznam kontaktů"
+  },
+  {
+   "id": "775deef8",
+   "otisk": "739a2714",
+   "cs": "Pokud tento účet CardDAV odstraníte, odstraní se z úložiště systému i všechny kontakty, které do něj byly přidány.\nChcete pokračovat?"
+  },
+  {
+   "id": "ae684a86",
+   "otisk": "27b52736",
+   "cs": "Vybrané kontakty budou odstraněny.\nNěkteré z nich se odstraní i ze serveru účtu CardDAV."
+  },
+  {
+   "id": "689f4d1c",
+   "otisk": "2a0eee7c",
+   "cs": "Vybrané kontakty budou odstraněny."
+  },
+  {
+   "id": "c834e22a",
+   "otisk": "3d8c557c",
+   "cs": "Odstranit tento účet CardDAV"
+  },
+  {
+   "id": "e2119c23",
+   "otisk": "ac7b45a9",
+   "cs": "Upravit"
+  },
+  {
+   "id": "ed096c8b",
+   "otisk": "a934e035",
+   "cs": "E-mailový účet je přidán.\n\nChcete synchronizovat kontakty se serverem tohoto účtu?\nToto nastavení můžete kdykoli změnit v seznamu kontaktů v části [Nastavení CardDAV]."
+  },
+  {
+   "id": "4a0f5e4a",
+   "otisk": "855f752f",
+   "cs": "E-mailová adresa"
+  },
+  {
+   "id": "65455417",
+   "otisk": "3fbe32cf",
+   "cs": "Další e-mailové adresy již nelze přidat."
+  },
+  {
+   "id": "c8f9e3bb",
+   "otisk": "865fd16d",
+   "cs": "Maximální počet e-mailových adres u jednoho kontaktu: %1."
+  },
+  {
+   "id": "ade7e625",
+   "otisk": "5b7291d1",
+   "cs": "E-mailové adresy"
+  },
+  {
+   "id": "193d6e5e",
+   "otisk": "0c5eabed",
+   "cs": "Další účty CardDAV již nelze přidat."
+  },
+  {
+   "id": "9f737982",
+   "otisk": "ce462c59",
+   "cs": "Některé kontakty se nepodařilo odstranit."
+  },
+  {
+   "id": "e5a28731",
+   "otisk": "923e7a2f",
+   "cs": "Musíte zadat jméno a e-mailovou adresu."
+  },
+  {
+   "id": "5514ba2d",
+   "otisk": "a60e3ac2",
+   "cs": "Obnovení se nezdařilo."
+  },
+  {
+   "id": "a80498c0",
+   "otisk": "3ad800b3",
+   "cs": "Tento účet CardDAV již byl přidán."
+  },
+  {
+   "id": "5186b12c",
+   "otisk": "f88af762",
+   "cs": "Kontakt se na serveru nepodařilo aktualizovat."
+  },
+  {
+   "id": "05af07ab",
+   "otisk": "4d51a1b8",
+   "cs": "Jméno"
+  },
+  {
+   "id": "443259cb",
+   "otisk": "0527c043",
+   "cs": "Formátovat databázi kontaktů"
+  },
+  {
+   "id": "8463e056",
+   "otisk": "0dc1f524",
+   "cs": "Pokud databázi kontaktů naformátujete, všechny kontakty se odstraní a nastavení CardDAV se vrátí na výchozí hodnoty.\nOpravdu chcete pokračovat?"
+  },
+  {
+   "id": "eb3a80d7",
+   "otisk": "728416b8",
+   "cs": "Příjmení"
+  },
+  {
+   "id": "ac750388",
+   "otisk": "67f2e0c0",
+   "cs": "Umístění"
+  },
+  {
+   "id": "938dc0e8",
+   "otisk": "9db5c810",
+   "cs": "Do tohoto systému můžete přidat účty CardDAV (nejvýše %1) a synchronizovat kontakty se serverem.\nPřidejte účet CardDAV."
+  },
+  {
+   "id": "5658d9dd",
+   "otisk": "b1d7d760",
+   "cs": "Nemáte žádné kontakty."
+  },
+  {
+   "id": "5b99ff93",
+   "otisk": "ca30246c",
+   "cs": "S tímto účtem CardDAV nelze kontakty synchronizovat.\nChcete tento účet CardDAV přidat?"
+  },
+  {
+   "id": "b5d959b5",
+   "otisk": "2b7a0a1f",
+   "cs": "Hlavní účet CardDAV"
+  },
+  {
+   "id": "a526687f",
+   "otisk": "e896263f",
+   "cs": "Název serveru"
+  },
+  {
+   "id": "ed3441bf",
+   "otisk": "a9a2df40",
+   "cs": "Nastavení"
+  },
+  {
+   "id": "9416f876",
+   "otisk": "aae19bf6",
+   "cs": "Synchronizace se serverem se nezdařila."
+  },
+  {
+   "id": "829e1871",
+   "otisk": "0ed90801",
+   "cs": "Synchronizace kontaktů se serverem..."
+  },
+  {
+   "id": "bd83c0a0",
+   "otisk": "c0700c60",
+   "cs": "Chcete upravit pokročilá nastavení tohoto účtu CardDAV?"
+  },
+  {
+   "id": "948ce822",
+   "otisk": "0d41e746",
+   "cs": "Tento systém"
+  }
+ ]
+}

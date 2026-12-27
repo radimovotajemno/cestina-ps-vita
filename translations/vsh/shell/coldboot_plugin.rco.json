@@ -1,0 +1,16 @@
+{
+ "file": "vsh/shell/coldboot_plugin.rco",
+ "crc32": "86a1e727",
+ "strings": [
+  {
+   "id": "76a1b071",
+   "otisk": "f87d9187",
+   "cs": "VAROVÁNÍ:\nPŘED POUŽITÍM SI V DOKUMENTACI K VÝROBKU PŘEČTĚTE DŮLEŽITÉ INFORMACE O SVÉM ZDRAVÍ A BEZPEČNOSTI."
+  },
+  {
+   "id": "72411882",
+   "otisk": "bbc0953d",
+   "cs": "FOTOSENZITIVNÍ EPILEPSIE\nPOKUD JSTE V MINULOSTI MĚLI EPILEPSII NEBO ZÁCHVATY, PORAĎTE SE PŘED POUŽITÍM S LÉKAŘEM. NĚKTERÉ VZORY MOHOU VYVOLAT ZÁCHVAT I U OSOB, KTERÉ HO NIKDY NEMĚLY. PŘED POUŽITÍM VÝROBKU SI PEČLIVĚ PŘEČTĚTE NÁVOD."
+  }
+ ]
+}

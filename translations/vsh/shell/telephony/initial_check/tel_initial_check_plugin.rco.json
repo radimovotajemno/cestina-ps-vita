@@ -1,0 +1,91 @@
+{
+ "file": "vsh/shell/telephony/initial_check/tel_initial_check_plugin.rco",
+ "crc32": "2464cc3f",
+ "strings": [
+  {
+   "id": "f0ea9421",
+   "otisk": "ee80936d",
+   "cs": "Zadejte PIN."
+  },
+  {
+   "id": "9828bc94",
+   "otisk": "2e629f63",
+   "cs": "Zadejte kód PUK."
+  },
+  {
+   "id": "ca075200",
+   "otisk": "fe19e5b2",
+   "cs": "PIN se nepodařilo odemknout.\nObraťte se na svého mobilního operátora."
+  },
+  {
+   "id": "8cc4d534",
+   "otisk": "0f5107c5",
+   "cs": "PIN není správný.\nZadejte ho znovu."
+  },
+  {
+   "id": "445a88bc",
+   "otisk": "dc1a5ea1",
+   "cs": "PIN je zablokován.\nK odblokování je nutné zadat kód PUK."
+  },
+  {
+   "id": "4cd50841",
+   "otisk": "ea6f2cbe",
+   "cs": "PIN se neshoduje."
+  },
+  {
+   "id": "a4cfffec",
+   "otisk": "8d6c1248",
+   "cs": "Kód PUK není správný. Zadejte ho znovu."
+  },
+  {
+   "id": "3e4ce1d1",
+   "otisk": "0fe00551",
+   "cs": "Se systémem PlayStation®Vita můžete v síti AT&T Mobile Broadband Network používat PlayStation™Network, obohatit hraní her a procházet internet.\nChcete se nyní zaregistrovat ke službě AT&T Mobile Broadband?"
+  },
+  {
+   "id": "33d0b25c",
+   "otisk": "61e8855d",
+   "cs": "Vyberte název přístupového bodu (APN) mobilní sítě, kterou chcete používat."
+  },
+  {
+   "id": "fcaf8766",
+   "otisk": "b06d7ef4",
+   "cs": "Zaregistrovat se později / již mám tarif"
+  },
+  {
+   "id": "906a9696",
+   "otisk": "97f73b95",
+   "cs": "Zaregistrovat se nyní"
+  },
+  {
+   "id": "19bb4234",
+   "otisk": "5a6e26e6",
+   "cs": "Předplacená"
+  },
+  {
+   "id": "b4c8c319",
+   "otisk": "d66ea176",
+   "cs": "Systém PlayStation®Vita umožňuje přenášet data přes mobilní síť.\nProbíhá nastavení mobilní sítě..."
+  },
+  {
+   "id": "1f4ab35c",
+   "otisk": "a37ab6a3",
+   "cs": "Zadejte nový PIN znovu."
+  },
+  {
+   "id": "52d634ed",
+   "otisk": "ce4f2be9",
+   "cs": "Nastavit později"
+  },
+  {
+   "id": "aae9e15d",
+   "otisk": "8ab7e307",
+   "cs": "Nastavte nový PIN (4 až 8 číslic)."
+  },
+  {
+   "id": "12f2ba1c",
+   "otisk": "3de26f36",
+   "cs": "Zbývá pokusů: %1"
+  }
+ ]
+}

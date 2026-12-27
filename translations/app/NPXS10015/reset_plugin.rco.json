@@ -1,0 +1,251 @@
+{
+ "file": "app/NPXS10015/reset_plugin.rco",
+ "crc32": "985612f1",
+ "strings": [
+  {
+   "id": "b2f3fee8",
+   "otisk": "ceabc35b",
+   "cs": "Usnadnění"
+  },
+  {
+   "id": "30f360f5",
+   "otisk": "5cc4bc66",
+   "cs": "Zařízení"
+  },
+  {
+   "id": "aa2c6d2a",
+   "otisk": "ac3a8b6e",
+   "cs": "Zpět"
+  },
+  {
+   "id": "c3dd9e2d",
+   "otisk": "a5793b10",
+   "cs": "Vymazat naučený slovník"
+  },
+  {
+   "id": "d894e452",
+   "otisk": "88abc0ae",
+   "cs": "Vymazáním naučeného slovníku odstraníte výrazy, které tento systém automaticky přidal při psaní."
+  },
+  {
+   "id": "d33e7243",
+   "otisk": "1273ffa4",
+   "cs": "Vymazat"
+  },
+  {
+   "id": "38728b58",
+   "otisk": "7c2dafb0",
+   "cs": "Systém ukončí všechny spuštěné aplikace.\nChcete pokračovat?"
+  },
+  {
+   "id": "8655c932",
+   "otisk": "e3868eda",
+   "cs": "Datum a čas"
+  },
+  {
+   "id": "e42fc6c5",
+   "otisk": "5d38bd6f",
+   "cs": "Deaktivace dokončena."
+  },
+  {
+   "id": "e9de113c",
+   "otisk": "06a8f1f3",
+   "cs": "Naučený slovník se nepodařilo vymazat."
+  },
+  {
+   "id": "6682b9da",
+   "otisk": "d61ab15c",
+   "cs": "Formátování se nezdařilo."
+  },
+  {
+   "id": "d74fbaa8",
+   "otisk": "1811720a",
+   "cs": "Formátování se nezdařilo.\nTento systém se restartuje."
+  },
+  {
+   "id": "dc27698f",
+   "otisk": "7e65fe1b",
+   "cs": "Není vložena žádná paměťová karta."
+  },
+  {
+   "id": "ee20d599",
+   "otisk": "017a248f",
+   "cs": "Obnovení se nezdařilo."
+  },
+  {
+   "id": "af10ebf4",
+   "otisk": "a84dfaab",
+   "cs": "Formátovat paměťovou kartu"
+  },
+  {
+   "id": "bfc9f606",
+   "otisk": "f619290f",
+   "cs": "Všechna data na paměťové kartě budou odstraněna.\nOpravdu chcete pokračovat?"
+  },
+  {
+   "id": "5246dd9e",
+   "otisk": "7b773f84",
+   "cs": "Formátováním paměťové karty odstraníte všechna data, která jsou na ní uložena."
+  },
+  {
+   "id": "96a5263b",
+   "otisk": "2330b626",
+   "cs": "Formátovat"
+  },
+  {
+   "id": "7c91b1aa",
+   "otisk": "2330b626",
+   "cs": "Formátovat"
+  },
+  {
+   "id": "dbcd0c43",
+   "otisk": "aa924fe3",
+   "cs": "Formátování dokončeno.\nTento systém se restartuje."
+  },
+  {
+   "id": "a5b3c266",
+   "otisk": "75a7f33d",
+   "cs": "Formátování...\nNevyjímejte paměťovou kartu ani nevypínejte systém."
+  },
+  {
+   "id": "4a6e7467",
+   "otisk": "1ce5da26",
+   "cs": "Domovská obrazovka"
+  },
+  {
+   "id": "454868be",
+   "otisk": "abe7cad7",
+   "cs": "Vnitřní paměťová karta"
+  },
+  {
+   "id": "3b761af1",
+   "otisk": "74055737",
+   "cs": "Jazyk"
+  },
+  {
+   "id": "736ebef3",
+   "otisk": "abf69728",
+   "cs": "Naučený slovník byl vymazán."
+  },
+  {
+   "id": "403afc51",
+   "otisk": "eb4b88e0",
+   "cs": "Údaje o poloze"
+  },
+  {
+   "id": "5d9993a2",
+   "otisk": "491f58a3",
+   "cs": "Síť"
+  },
+  {
+   "id": "1efc6cbe",
+   "otisk": "c9a6113a",
+   "cs": "Další"
+  },
+  {
+   "id": "fc857382",
+   "otisk": "fadee5eb",
+   "cs": "Oznámení"
+  },
+  {
+   "id": "672aaf09",
+   "otisk": "17355e78",
+   "cs": "Rodičovská kontrola"
+  },
+  {
+   "id": "ae5236d0",
+   "otisk": "d44d6f73",
+   "cs": "Zabezpečení"
+  },
+  {
+   "id": "db96a164",
+   "otisk": "e0408896",
+   "cs": "Nastavení úspory energie"
+  },
+  {
+   "id": "796596db",
+   "otisk": "9b394419",
+   "cs": "Vyjímatelná paměťová karta"
+  },
+  {
+   "id": "3aafd64f",
+   "otisk": "c365f761",
+   "cs": "Tento systém se restartuje."
+  },
+  {
+   "id": "e7e11348",
+   "otisk": "c9f91df0",
+   "cs": "Obnovit nastavení"
+  },
+  {
+   "id": "e0adc337",
+   "otisk": "3c997c19",
+   "cs": "Nastavení se vrátí na výchozí hodnoty.\nOpravdu chcete pokračovat?"
+  },
+  {
+   "id": "758dbd23",
+   "otisk": "677455f1",
+   "cs": "Obnovením nastavení se na výchozí hodnoty vrátí následující nastavení."
+  },
+  {
+   "id": "8fec3b0d",
+   "otisk": "d9767236",
+   "cs": "Obnovit tento systém"
+  },
+  {
+   "id": "03b30e8e",
+   "otisk": "124fcf26",
+   "cs": "Nastavení se vrátí na výchozí hodnoty a všechna data v úložišti systému budou odstraněna.\nOpravdu chcete pokračovat?"
+  },
+  {
+   "id": "36194d69",
+   "otisk": "d244bfaf",
+   "cs": "Tento systém je aktivován účtem Sony Entertainment Network. Pokud ho obnovíte, nebude možné ho později deaktivovat.\n\nChcete systém před obnovením deaktivovat?"
+  },
+  {
+   "id": "f84a5cc3",
+   "otisk": "129b2e81",
+   "cs": "Pokud tento systém obnovíte, nastavení se vrátí na výchozí hodnoty a všechna data v úložišti systému budou odstraněna."
+  },
+  {
+   "id": "c87291ee",
+   "otisk": "2db5504d",
+   "cs": "Obnovit"
+  },
+  {
+   "id": "635cac6f",
+   "otisk": "85192fab",
+   "cs": "Obnovení dokončeno.\nChcete naformátovat i paměťovou kartu?"
+  },
+  {
+   "id": "141c70c5",
+   "otisk": "2e106611",
+   "cs": "Obnovení dokončeno.\nTento systém se restartuje."
+  },
+  {
+   "id": "6de6166d",
+   "otisk": "52c9ec80",
+   "cs": "Obnovování...\nNevypínejte systém."
+  },
+  {
+   "id": "e5ae58b8",
+   "otisk": "84409d32",
+   "cs": "Zvuk a displej"
+  },
+  {
+   "id": "bc1b74e9",
+   "otisk": "aaa181a9",
+   "cs": "Úvodní obrazovka"
+  },
+  {
+   "id": "6445d9d7",
+   "otisk": "413e5770",
+   "cs": "Systém"
+  },
+  {
+   "id": "05996bc8",
+   "otisk": "a3f4628c",
+   "cs": "Motiv a pozadí"
+  }
+ ]
+}

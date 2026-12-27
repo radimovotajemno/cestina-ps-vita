@@ -1,0 +1,156 @@
+{
+ "file": "app/NPXS10065/grief_report_dialog_general_plugin.rco",
+ "crc32": "bda4ed2d",
+ "strings": [
+  {
+   "id": "8e721668",
+   "otisk": "097098fb",
+   "cs": "Pokud tohoto hráče zablokujete, nebudete od něj moci dostávat zprávy.\nChcete pokračovat?"
+  },
+  {
+   "id": "0cf0f42c",
+   "otisk": "86da950b",
+   "cs": "Pokud tohoto hráče zablokujete, bude odebrán z přátel a nebudete od něj moci dostávat zprávy.\nChcete pokračovat?"
+  },
+  {
+   "id": "7adf35e4",
+   "otisk": "31fcf0d3",
+   "cs": "Problém bude nahlášen společnosti Sony Interactive Entertainment.\nPokud podáte nepravdivé hlášení, může být vašemu účtu Sony Entertainment Network zakázán nebo dočasně pozastaven přístup do sítě PlayStation™Network.\n\nPečlivě si přečtěte následující informace a poté vyberte [OK]."
+  },
+  {
+   "id": "4b8dc85e",
+   "otisk": "6cec76be",
+   "cs": "Zablokování se nezdařilo."
+  },
+  {
+   "id": "78a2d8e3",
+   "otisk": "c3ce96f0",
+   "cs": "Další hráče již nelze zablokovat."
+  },
+  {
+   "id": "20b1c88f",
+   "otisk": "f4b7785b",
+   "cs": "Od"
+  },
+  {
+   "id": "b332d6a7",
+   "otisk": "39dccc30",
+   "cs": "Společnosti Sony Interactive Entertainment („SIE“) můžete nahlásit uživatele, který se chová nevhodně a porušuje podmínky služby a uživatelskou smlouvu sítě PlayStation™Network. Pokud uživatel neporušuje pravidla chování komunity stanovená v podmínkách služby a uživatelské smlouvě sítě PlayStation™Network, stížnost prosím nepodávejte. Pokud podáte nepravdivé hlášení, může být vašemu účtu Sony Entertainment Network zakázán nebo dočasně pozastaven přístup do sítě PlayStation™Network. SIE jednotlivým uživatelům nesděluje stav ani výsledky jednotlivých stížností."
+  },
+  {
+   "id": "e37b2ebd",
+   "otisk": "a051a089",
+   "cs": "* Společnosti SIE se odešlou i všechny soubory připojené ke zprávě."
+  },
+  {
+   "id": "e2971d26",
+   "otisk": "ab3f4a83",
+   "cs": "Pro dospělé – násilí"
+  },
+  {
+   "id": "78063ed0",
+   "otisk": "b135b131",
+   "cs": "Vydávání se za zástupce/moderátora SIE"
+  },
+  {
+   "id": "9de3773c",
+   "otisk": "fffdf313",
+   "cs": "Vydávání se za jiného uživatele"
+  },
+  {
+   "id": "87e6fac1",
+   "otisk": "d5df1ccf",
+   "cs": "Nevhodné online ID"
+  },
+  {
+   "id": "afc0895e",
+   "otisk": "8e92ee34",
+   "cs": "Vylákání údajů o účtu Sony Entertainment Network nebo osobních údajů"
+  },
+  {
+   "id": "5958d05d",
+   "otisk": "f9d459bd",
+   "cs": "Pro dospělé – sexuální obsah"
+  },
+  {
+   "id": "4b48fade",
+   "otisk": "64f8ff85",
+   "cs": "Pro dospělé – drogy"
+  },
+  {
+   "id": "93ee28ee",
+   "otisk": "22cc402f",
+   "cs": "Urážlivé – nadávky nebo vulgární výrazy"
+  },
+  {
+   "id": "0bc66ae0",
+   "otisk": "756b80a2",
+   "cs": "Urážlivé – diskriminace (pohlaví, rasa, etnikum, náboženství)"
+  },
+  {
+   "id": "409ec58d",
+   "otisk": "9d6bc104",
+   "cs": "Šikana/obtěžování"
+  },
+  {
+   "id": "3c10b2cf",
+   "otisk": "2fb35d37",
+   "cs": "Reklama"
+  },
+  {
+   "id": "e7954bd9",
+   "otisk": "5bcb9ce3",
+   "cs": "Pomluva"
+  },
+  {
+   "id": "8aa9e346",
+   "otisk": "9b3bedf8",
+   "cs": "Autorská práva"
+  },
+  {
+   "id": "dda742f6",
+   "otisk": "d94abfcc",
+   "cs": "Nahlášeno společnosti Sony Interactive Entertainment."
+  },
+  {
+   "id": "130c411b",
+   "otisk": "f8e9e079",
+   "cs": "Nahlášeno společnosti Sony Interactive Entertainment.\n\nChcete uživatele %1 zablokovat?"
+  },
+  {
+   "id": "55dcbf44",
+   "otisk": "e19858f5",
+   "cs": "Zásady ochrany osobních údajů / Podmínky služby"
+  },
+  {
+   "id": "a1752b6e",
+   "otisk": "e1353ff1",
+   "cs": "Online ID se nepodařilo najít."
+  },
+  {
+   "id": "b6b8bfbb",
+   "otisk": "553cad0b",
+   "cs": "Vyberte prosím"
+  },
+  {
+   "id": "ba41960a",
+   "otisk": "48dae911",
+   "cs": "Důvod"
+  },
+  {
+   "id": "436ed4fc",
+   "otisk": "4443879a",
+   "cs": "Přijato"
+  },
+  {
+   "id": "98ad8496",
+   "otisk": "492ccaab",
+   "cs": "Nahlásit"
+  },
+  {
+   "id": "77e106ca",
+   "otisk": "eaf094bb",
+   "cs": "Vyberte důvod nahlášení."
+  }
+ ]
+}

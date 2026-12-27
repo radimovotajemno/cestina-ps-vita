@@ -1,0 +1,16 @@
+{
+ "file": "data/external/cdlg/cameraimport_dialog_plugin.rco",
+ "crc32": "c25cc241",
+ "strings": [
+  {
+   "id": "626b14ca",
+   "otisk": "7cce92c6",
+   "cs": "Ukládání...\nČekejte prosím."
+  },
+  {
+   "id": "8d5a87e3",
+   "otisk": "a352dc2f",
+   "cs": "Chcete použít tento obrázek?"
+  }
+ ]
+}

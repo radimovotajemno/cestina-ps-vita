@@ -1,0 +1,266 @@
+{
+ "file": "app/NPXS10012/remoteplay_plugin.rco",
+ "crc32": "6f48fd56",
+ "strings": [
+  {
+   "id": "b5269f1a",
+   "otisk": "a3bb3cb1",
+   "cs": "Přiřadit tlačítka"
+  },
+  {
+   "id": "ecc31199",
+   "otisk": "d6d417a9",
+   "cs": "Nastaví tlačítka tohoto systému tak, aby fungovala jako bezdrátový ovladač systému PS3™."
+  },
+  {
+   "id": "9de62ea9",
+   "otisk": "55d80198",
+   "cs": "Tlačítka tohoto systému můžete používat stejně jako tlačítka bezdrátového ovladače systému PS3™."
+  },
+  {
+   "id": "6b637447",
+   "otisk": "48149b81",
+   "cs": "Tlačítka tohoto systému můžete používat stejně jako tlačítka bezdrátového ovladače systému PS3™. Můžete používat i zde zobrazené kombinace."
+  },
+  {
+   "id": "2e85623e",
+   "otisk": "2ec39ab0",
+   "cs": "Tlačítka tohoto systému můžete používat stejně jako tlačítka bezdrátového ovladače systému PS3™. Místo tlačítek L2/R2/L3/R3 můžete používat také zadní dotykovou plochu."
+  },
+  {
+   "id": "aa2c6d2a",
+   "otisk": "ac3a8b6e",
+   "cs": "Zpět"
+  },
+  {
+   "id": "adcd9adf",
+   "otisk": "aefbdef3",
+   "cs": "Zrušit"
+  },
+  {
+   "id": "b97957d4",
+   "otisk": "ae50091c",
+   "cs": "Změnit připojený systém PS3™"
+  },
+  {
+   "id": "6333717b",
+   "otisk": "8961a59e",
+   "cs": "Připojit přes internet"
+  },
+  {
+   "id": "4406ce41",
+   "otisk": "f981329e",
+   "cs": "Připojit přes soukromou síť"
+  },
+  {
+   "id": "0ac5dfff",
+   "otisk": "d8b10e69",
+   "cs": "Příště nezobrazovat"
+  },
+  {
+   "id": "20b93829",
+   "otisk": "e8928995",
+   "cs": "K systému PS3™ se nepodařilo připojit.\nK systému PS3™ je přes Remote Play připojeno jiné zařízení."
+  },
+  {
+   "id": "0b662775",
+   "otisk": "fe6c2a80",
+   "cs": "K systému PS3™ se nepodařilo připojit.\nZkontrolujte, zda jste v systému PS3™ vybrali [Network] > [Remote Play]."
+  },
+  {
+   "id": "32ddc3e1",
+   "otisk": "0e1832cf",
+   "cs": "K systému PS3™ se nepodařilo připojit.\nZkontrolujte, zda jste v systému PS3™ přihlášeni do sítě PlayStation™Network účtem, který je propojen s tímto systémem."
+  },
+  {
+   "id": "8ae94b2f",
+   "otisk": "f4909a71",
+   "cs": "K systému PS3™ se nepodařilo připojit.\nZkontrolujte, zda jste v systému PS3™ přihlášeni do sítě PlayStation™Network účtem, který je propojen s tímto systémem, a zda jste v systému PS3™ vybrali [Network] > [Remote Play]."
+  },
+  {
+   "id": "327a6cf6",
+   "otisk": "999d2cbb",
+   "cs": "K systému PS3™ se nepodařilo připojit v časovém limitu."
+  },
+  {
+   "id": "32d232e4",
+   "otisk": "2b042596",
+   "cs": "Tento systém není zaregistrován v systému PS3™, ke kterému se chcete připojit.\nZaregistrujte ho znovu v části [Nastavení] > [Změnit připojený systém PS3™]."
+  },
+  {
+   "id": "7909d710",
+   "otisk": "d882ec7e",
+   "cs": "Tento systém se nepodařilo zaregistrovat.\nBylo dosaženo maximálního počtu zařízení, která lze v systému PS3™ zaregistrovat."
+  },
+  {
+   "id": "6fe8747c",
+   "otisk": "d87ee6a4",
+   "cs": "Tento systém se nepodařilo zaregistrovat.\nV systému PS3™ přejděte do [Settings] > [Remote Play Settings] > [Register Device], zkontrolujte, zda jste vybrali [PS Vita System], a zadejte správné číslo."
+  },
+  {
+   "id": "028620e4",
+   "otisk": "509f26cf",
+   "cs": "Připojení Remote Play bylo ukončeno ze systému PS3™."
+  },
+  {
+   "id": "103d29bc",
+   "otisk": "ef9a1415",
+   "cs": "Musíte aktualizovat systémový software systému PS3™."
+  },
+  {
+   "id": "c85e276e",
+   "otisk": "96ec9cbf",
+   "cs": "Kvalita obrazu"
+  },
+  {
+   "id": "1dc197ed",
+   "otisk": "b60b4667",
+   "cs": "Nastaví kvalitu obrazu. Pokud ji zvýšíte, může v některých síťových prostředích docházet k výpadkům zvuku a obrazu."
+  },
+  {
+   "id": "1efc6cbe",
+   "otisk": "c9a6113a",
+   "cs": "Další"
+  },
+  {
+   "id": "a060aed9",
+   "otisk": "b893e04c",
+   "cs": "Ne"
+  },
+  {
+   "id": "7b96d4ba",
+   "otisk": "8d3a16f6",
+   "cs": "Normální"
+  },
+  {
+   "id": "2225e0f2",
+   "otisk": "7753153c",
+   "cs": "Registrovat"
+  },
+  {
+   "id": "be277b1e",
+   "otisk": "8b1ce581",
+   "cs": "Registrace dokončena.\n\nPřed spuštěním Remote Play vyberte v systému PS3™ [Network] > [Remote Play]."
+  },
+  {
+   "id": "422319b9",
+   "otisk": "c9118fbd",
+   "cs": "Zaregistrováno v:"
+  },
+  {
+   "id": "7d5efe87",
+   "otisk": "ca5d9153",
+   "cs": "Registrace...\nČekejte prosím."
+  },
+  {
+   "id": "c43a46d9",
+   "otisk": "558bc8c7",
+   "cs": "Vyberte způsob připojení pro Remote Play."
+  },
+  {
+   "id": "0144a1a5",
+   "otisk": "5fd449ed",
+   "cs": "Pro registraci zadejte do následujícího pole číslo zobrazené na obrazovce systému PS3™."
+  },
+  {
+   "id": "82475c8b",
+   "otisk": "e67e1ca9",
+   "cs": "Remote Play je funkce, která umožňuje hrát na systému PS3™ na dálku pomocí tohoto systému."
+  },
+  {
+   "id": "ee7ebee3",
+   "otisk": "b20cdc72",
+   "cs": "Tento systém musíte nejprve zaregistrovat v systému PS3™.\nV systému PS3™ přejděte do [Settings] > [Remote Play Settings] > [Register Device] a vyberte [PS Vita System]."
+  },
+  {
+   "id": "96381593",
+   "otisk": "ccab0485",
+   "cs": "Při Remote Play musíte používat tlačítka tohoto systému."
+  },
+  {
+   "id": "54484eec",
+   "otisk": "f4a10d4a",
+   "cs": "K používání Remote Play musíte být v systému PS3™ přihlášeni do sítě PlayStation™Network účtem, který je propojen s tímto systémem.\nV systému PS3™ musíte také vybrat [Network] > [Remote Play].\n\nPokud je v systému PS3™ položka [Settings] > [Remote Play Settings] > [Remote Start] nastavena na [On], lze se připojit, i když je systém PS3™ vypnutý."
+  },
+  {
+   "id": "a60e2f88",
+   "otisk": "d92574a8",
+   "cs": "K používání Remote Play musíte v systému PS3™ vybrat [Network] > [Remote Play].\n\nPokud je v systému PS3™ položka [Settings] > [Remote Play Settings] > [Remote Start] nastavena na [On], systém se může připojit, i když je systém PS3™ vypnutý."
+  },
+  {
+   "id": "9876c989",
+   "otisk": "6cbcc1c5",
+   "cs": "V systému PS3™, ke kterému se chcete připojit, přejděte do [Settings] > [Remote Play Settings] > [Register Device] a vyberte [PS Vita System]."
+  },
+  {
+   "id": "92c46a49",
+   "otisk": "795c932a",
+   "cs": "Toto tlačítko funguje stejně jako tlačítko PS na bezdrátovém ovladači systému PS3™."
+  },
+  {
+   "id": "94f173d1",
+   "otisk": "0f78b12e",
+   "cs": "Nastavení této aplikace se vrátí na výchozí hodnoty.\nOpravdu chcete pokračovat?"
+  },
+  {
+   "id": "cd11dfe0",
+   "otisk": "9ca1e947",
+   "cs": "Obnovením nastavení se nastavení této aplikace vrátí na výchozí hodnoty."
+  },
+  {
+   "id": "e7e11348",
+   "otisk": "c9f91df0",
+   "cs": "Obnovit nastavení"
+  },
+  {
+   "id": "8fec3b0d",
+   "otisk": "d9767236",
+   "cs": "Obnovit tento systém"
+  },
+  {
+   "id": "f84a5cc3",
+   "otisk": "129b2e81",
+   "cs": "Pokud tento systém obnovíte, nastavení se vrátí na výchozí hodnoty a všechna data v úložišti systému budou odstraněna."
+  },
+  {
+   "id": "c87291ee",
+   "otisk": "2db5504d",
+   "cs": "Obnovit"
+  },
+  {
+   "id": "cc9c1df9",
+   "otisk": "58cbea27",
+   "cs": "Obnovení dokončeno."
+  },
+  {
+   "id": "ed3441bf",
+   "otisk": "a9a2df40",
+   "cs": "Nastavení"
+  },
+  {
+   "id": "6578516f",
+   "otisk": "f44061c7",
+   "cs": "Musíte aktualizovat systémový software tohoto systému."
+  },
+  {
+   "id": "8703cc21",
+   "otisk": "eff1fe1d",
+   "cs": "Typ"
+  },
+  {
+   "id": "6c2b7e72",
+   "otisk": "81a4153e",
+   "cs": "Aktualizovat systémový software"
+  },
+  {
+   "id": "632b6733",
+   "otisk": "75b3e91e",
+   "cs": "Čekejte prosím..."
+  },
+  {
+   "id": "18a9da04",
+   "otisk": "da714102",
+   "cs": "Ano"
+  }
+ ]
+}

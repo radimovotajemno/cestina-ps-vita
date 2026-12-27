@@ -1,0 +1,481 @@
+{
+ "file": "app/NPXS10026/resource.rco",
+ "crc32": "f516140a",
+ "strings": [
+  {
+   "id": "6c83b943",
+   "otisk": "3693e0b2",
+   "cs": "V systému PS3™ jste do sítě PlayStation™Network přihlášeni následujícím účtem."
+  },
+  {
+   "id": "7de9f28b",
+   "otisk": "d9b8e004",
+   "cs": "Aplikace"
+  },
+  {
+   "id": "54340d36",
+   "otisk": "f37028d9",
+   "cs": "Automatické nahrávání uložených dat"
+  },
+  {
+   "id": "a71d3eed",
+   "otisk": "62bd22fd",
+   "cs": "Aktualizovaná uložená data se jednou denně automaticky nahrají do online úložiště. Pokud se při připojení systému k online úložišti používají nějaké aplikace, nemusí být nahrání možné.\nChcete-li tuto funkci používat, vyberte na domovské obrazovce [Nastavení] > [PlayStation™Network] > [Nastavení automatických aktualizací] a zapněte [Nahrávat uložená data do online úložiště]."
+  },
+  {
+   "id": "84985bf5",
+   "otisk": "386451e4",
+   "cs": "Zálohování...\nBěhem zálohování nevypínejte systém a neodpojujte kabel USB ani paměťovou kartu."
+  },
+  {
+   "id": "536ed3e9",
+   "otisk": "931389ca",
+   "cs": "Zálohování...\nBěhem zálohování nevypínejte systém a nevyjímejte paměťovou kartu. Neodpojujte také systém od sítě."
+  },
+  {
+   "id": "6f48c5ce",
+   "otisk": "2c5e420b",
+   "cs": "Zálohovat"
+  },
+  {
+   "id": "8ea41287",
+   "otisk": "c8818eac",
+   "cs": "Zálohování dokončeno."
+  },
+  {
+   "id": "5985f47a",
+   "otisk": "7ac18b21",
+   "cs": "Zálohování dokončeno.\nNěkteré soubory jsou poškozeny a nepodařilo se je zálohovat."
+  },
+  {
+   "id": "63b78bce",
+   "otisk": "7dc0e6fc",
+   "cs": "Chcete data uložená na paměťové kartě a v úložišti tohoto systému zálohovat do připojeného zařízení?"
+  },
+  {
+   "id": "44106b8b",
+   "otisk": "ad25ae73",
+   "cs": "Další zálohy již nelze uložit.\nSystém přepíše následující soubor.\nChcete pokračovat?"
+  },
+  {
+   "id": "43b96ae4",
+   "otisk": "44af204b",
+   "cs": "Nástroj pro zálohování"
+  },
+  {
+   "id": "aec7c430",
+   "otisk": "9a98f4aa",
+   "cs": "Zálohuje data uložená na paměťové kartě a v úložišti tohoto systému do připojeného zařízení. Pokud zálohu obnovíte v jiném systému PS Vita nebo PS TV, může být používání některého obsahu omezeno. Podrobnosti najdete v uživatelské příručce."
+  },
+  {
+   "id": "393cd625",
+   "otisk": "81beb2b6",
+   "cs": "Pokud změníte připojené zařízení, nedokončené kopírování se zruší.\nChcete pokračovat?"
+  },
+  {
+   "id": "c18a4f19",
+   "otisk": "66aa766a",
+   "cs": "Obnovení dokončeno."
+  },
+  {
+   "id": "f0a5b781",
+   "otisk": "612c97cb",
+   "cs": "Chcete zálohu obnovit?\nObnovením zálohy se paměťová karta a úložiště tohoto systému naformátují a všechna data, například uložená data, se přepíší.\n\nPo zahájení obnovení se nelze vrátit zpět. Během obnovení tento systém nevypínejte a neodpojujte kabel USB ani paměťovou kartu. Mohlo by dojít k poškození systému."
+  },
+  {
+   "id": "659237e2",
+   "otisk": "24cb35c4",
+   "cs": "Vyberte zálohu, kterou chcete obnovit."
+  },
+  {
+   "id": "e5d08dd7",
+   "otisk": "3be66b1e",
+   "cs": "Chcete zálohu obnovit?\nObnovením zálohy se paměťová karta a úložiště tohoto systému naformátují a všechna data, například uložená data, se přepíší.\n\nPo zahájení obnovení se nelze vrátit zpět. Během obnovení tento systém nevypínejte a nevyjímejte paměťovou kartu. Neodpojujte ho také od sítě. Mohlo by dojít k poškození systému."
+  },
+  {
+   "id": "d0873a61",
+   "otisk": "fee2e789",
+   "cs": "Obnovování...\nBěhem obnovení nevypínejte systém a neodpojujte kabel USB ani paměťovou kartu."
+  },
+  {
+   "id": "aae791b5",
+   "otisk": "7cc942cb",
+   "cs": "Obnovování...\nBěhem obnovení nevypínejte systém a nevyjímejte paměťovou kartu. Neodpojujte také systém od sítě."
+  },
+  {
+   "id": "9f0e1923",
+   "otisk": "a0f46c2d",
+   "cs": "Chcete zálohování zrušit?"
+  },
+  {
+   "id": "699cb777",
+   "otisk": "a86748b6",
+   "cs": "Chcete obnovení zrušit?"
+  },
+  {
+   "id": "c42e7497",
+   "otisk": "5cc2ea7b",
+   "cs": "Změnit"
+  },
+  {
+   "id": "47611287",
+   "otisk": "97fb760d",
+   "cs": "Vymazat vše"
+  },
+  {
+   "id": "38728b58",
+   "otisk": "7c2dafb0",
+   "cs": "Systém ukončí všechny spuštěné aplikace.\nChcete pokračovat?"
+  },
+  {
+   "id": "f07277f2",
+   "otisk": "370fa632",
+   "cs": "Připojit k počítači"
+  },
+  {
+   "id": "86bb4f0f",
+   "otisk": "c7838c65",
+   "cs": "Připojit k systému PS3™"
+  },
+  {
+   "id": "8d1aff06",
+   "otisk": "065709aa",
+   "cs": "Připojte tento systém k systému PS3™ kabelem USB."
+  },
+  {
+   "id": "fe4af4ac",
+   "otisk": "daf0fed2",
+   "cs": "Připojené zařízení"
+  },
+  {
+   "id": "630fd0cf",
+   "otisk": "a9eeddb7",
+   "cs": "Správce obsahu"
+  },
+  {
+   "id": "4312e440",
+   "otisk": "08478c89",
+   "cs": "Kopírovat obsah"
+  },
+  {
+   "id": "30bf6ee7",
+   "otisk": "07f834a7",
+   "cs": "Připojte tento systém k jinému zařízení a přenášejte obsah, například aplikace nebo uložená data. Můžete také zálohovat data uložená na paměťové kartě a v úložišti systému."
+  },
+  {
+   "id": "1c37434d",
+   "otisk": "eef29885",
+   "cs": "Kopírovat uložená data"
+  },
+  {
+   "id": "a988949e",
+   "otisk": "80c4eb9d",
+   "cs": "Chcete zálohu odstranit?"
+  },
+  {
+   "id": "06114667",
+   "otisk": "ab5f7b17",
+   "cs": "Odstranit zálohy"
+  },
+  {
+   "id": "d3390d86",
+   "otisk": "0b4b9804",
+   "cs": "Vybrané zálohy budou odstraněny."
+  },
+  {
+   "id": "42bb2495",
+   "otisk": "8ac2e25c",
+   "cs": "Volné místo v zařízení"
+  },
+  {
+   "id": "72381ba8",
+   "otisk": "cca66531",
+   "cs": "E-mail"
+  },
+  {
+   "id": "ca5d7a4b",
+   "otisk": "5f8a6ac0",
+   "cs": "Data se nepodařilo zálohovat."
+  },
+  {
+   "id": "1757778a",
+   "otisk": "ab975560",
+   "cs": "Data se nepodařilo zálohovat.\nVelikost souborů, které lze na připojené úložné médium uložit, je omezena."
+  },
+  {
+   "id": "164188bf",
+   "otisk": "203eba6e",
+   "cs": "Baterie je téměř vybitá.\nPřed provedením této operace doporučujeme připojit napájecí adaptér a baterii nabít."
+  },
+  {
+   "id": "a10a32b5",
+   "otisk": "e1762da8",
+   "cs": "K systému nasne™ se nepodařilo připojit."
+  },
+  {
+   "id": "8acfbfaa",
+   "otisk": "d7422efa",
+   "cs": "K systému nasne™ se nepodařilo připojit.\nV systému nasne™ se vytváří databáze pro tento systém."
+  },
+  {
+   "id": "4c221479",
+   "otisk": "4c54ae55",
+   "cs": "K úložnému médiu počítače se nepodařilo připojit."
+  },
+  {
+   "id": "20d39c19",
+   "otisk": "c3bc0f38",
+   "cs": "K používání Správce obsahu musíte počítač připojit k internetu."
+  },
+  {
+   "id": "cdde78fd",
+   "otisk": "3f03b0e7",
+   "cs": "K používání Správce obsahu musíte systém PS3™ připojit k internetu."
+  },
+  {
+   "id": "bee5e469",
+   "otisk": "e5dc6507",
+   "cs": "Tato složka je jen pro čtení."
+  },
+  {
+   "id": "f49bc4c7",
+   "otisk": "b7c04a61",
+   "cs": "Některé zálohy se nepodařilo odstranit."
+  },
+  {
+   "id": "1bd23ba5",
+   "otisk": "baec2e87",
+   "cs": "Historie chyb"
+  },
+  {
+   "id": "f23551c7",
+   "otisk": "6dc3fa3a",
+   "cs": "Systém nasne™ byl odpojen."
+  },
+  {
+   "id": "c83924d4",
+   "otisk": "60071537",
+   "cs": "V systému nasne™ není dost volného místa."
+  },
+  {
+   "id": "5197acea",
+   "otisk": "72390d42",
+   "cs": "K používání této aplikace potřebujete paměťovou kartu."
+  },
+  {
+   "id": "7398fc27",
+   "otisk": "cb05d384",
+   "cs": "Heslo není správné."
+  },
+  {
+   "id": "b6b97d69",
+   "otisk": "c946a417",
+   "cs": "V počítači není dost volného místa."
+  },
+  {
+   "id": "9a272fcc",
+   "otisk": "c82a3750",
+   "cs": "V systému PS3™ není dost volného místa."
+  },
+  {
+   "id": "77f8ea0d",
+   "otisk": "0462ddee",
+   "cs": "Zálohu se nepodařilo obnovit."
+  },
+  {
+   "id": "2573f4ee",
+   "otisk": "01276d8e",
+   "cs": "Velikost souboru"
+  },
+  {
+   "id": "30db2375",
+   "otisk": "5297e945",
+   "cs": "Volné místo"
+  },
+  {
+   "id": "f9149e84",
+   "otisk": "e4ab7741",
+   "cs": "Spravovat obsah na paměťové kartě"
+  },
+  {
+   "id": "a7d9e261",
+   "otisk": "ed773f3c",
+   "cs": "Zkontrolujte volné místo na paměťové kartě a odstraňte nepotřebný obsah, například aplikace nebo uložená data."
+  },
+  {
+   "id": "e2a2ddcc",
+   "otisk": "215cc311",
+   "cs": "Na paměťové kartě není dost volného místa."
+  },
+  {
+   "id": "1f2827c8",
+   "otisk": "19f4c437",
+   "cs": "Zbývá %1 min"
+  },
+  {
+   "id": "0b40173f",
+   "otisk": "95f50b64",
+   "cs": "Hudba"
+  },
+  {
+   "id": "0bb94aca",
+   "otisk": "3085b3e2",
+   "cs": "Název"
+  },
+  {
+   "id": "5d025d13",
+   "otisk": "7d049b66",
+   "cs": "Systém nasne™"
+  },
+  {
+   "id": "99118d6f",
+   "otisk": "66c08fdc",
+   "cs": "Systém nasne™ → tento systém"
+  },
+  {
+   "id": "1efc6cbe",
+   "otisk": "c9a6113a",
+   "cs": "Další"
+  },
+  {
+   "id": "7621820d",
+   "otisk": "e93d0ce1",
+   "cs": "Nejsou zde žádné zálohy."
+  },
+  {
+   "id": "7dc5822f",
+   "otisk": "d0841f83",
+   "cs": "Online úložiště"
+  },
+  {
+   "id": "f274f688",
+   "otisk": "4d897d71",
+   "cs": "Ostatní"
+  },
+  {
+   "id": "3ab23104",
+   "otisk": "d0ff2a64",
+   "cs": "PC → tento systém"
+  },
+  {
+   "id": "b112fdea",
+   "otisk": "2e349691",
+   "cs": "Fotka"
+  },
+  {
+   "id": "75bc4d56",
+   "otisk": "b5a34499",
+   "cs": "Systém PS Vita"
+  },
+  {
+   "id": "7a7a76a2",
+   "otisk": "0afbacc1",
+   "cs": "Systém PS TV"
+  },
+  {
+   "id": "7366c5fa",
+   "otisk": "b0579a99",
+   "cs": "Systém PS3™"
+  },
+  {
+   "id": "fc667251",
+   "otisk": "968ab55e",
+   "cs": "V systému PS3™ jste byli odhlášeni ze sítě PlayStation™Network."
+  },
+  {
+   "id": "d1b68a06",
+   "otisk": "958b1dc3",
+   "cs": "Systém PS3™ → tento systém"
+  },
+  {
+   "id": "a1ed4e68",
+   "otisk": "0598f31c",
+   "cs": "PSP™/ostatní"
+  },
+  {
+   "id": "3aafd64f",
+   "otisk": "c365f761",
+   "cs": "Tento systém se restartuje."
+  },
+  {
+   "id": "5fc1295c",
+   "otisk": "2db5504d",
+   "cs": "Obnovit"
+  },
+  {
+   "id": "e1b8e5d3",
+   "otisk": "0fec26af",
+   "cs": "Systém byl obnoven ze zálohy, ale některý obsah následujících aplikací se možná neobnovil."
+  },
+  {
+   "id": "debe0cfe",
+   "otisk": "50c6ae90",
+   "cs": "Uložená data"
+  },
+  {
+   "id": "95954687",
+   "otisk": "ba0fbc91",
+   "cs": "Zbývá %1 s"
+  },
+  {
+   "id": "093be117",
+   "otisk": "3c50adf0",
+   "cs": "Vybrat uložená data"
+  },
+  {
+   "id": "c1c0718b",
+   "otisk": "26eef641",
+   "cs": "Přihlašovací ID"
+  },
+  {
+   "id": "29c686ec",
+   "otisk": "6c4d1020",
+   "cs": "Velikost"
+  },
+  {
+   "id": "7d7f3541",
+   "otisk": "ddf799d8",
+   "cs": "Tento systém → systém nasne™"
+  },
+  {
+   "id": "4bd8435a",
+   "otisk": "274f9c14",
+   "cs": "Tento systém → PC"
+  },
+  {
+   "id": "0ad0c22f",
+   "otisk": "f8646617",
+   "cs": "Tento systém → systém PS3™"
+  },
+  {
+   "id": "75ca6efc",
+   "otisk": "755fffc3",
+   "cs": "Využito systémem"
+  },
+  {
+   "id": "e809cc07",
+   "otisk": "ca479922",
+   "cs": "Využito pro stahování"
+  },
+  {
+   "id": "6c87629e",
+   "otisk": "588a617c",
+   "cs": "Motiv"
+  },
+  {
+   "id": "e1e984d7",
+   "otisk": "1a984b7d",
+   "cs": "Některé informace o trofejích nejsou uloženy na serveru. Informace o trofejích nelze zálohovat.\nDoporučujeme je synchronizovat se serverem v aplikaci [Trofeje]."
+  },
+  {
+   "id": "590737ff",
+   "otisk": "155eb46e",
+   "cs": "Aktualizujte systémový software systému nasne™."
+  },
+  {
+   "id": "721c5efe",
+   "otisk": "fe110043",
+   "cs": "Chcete-li tuto funkci používat, vyberte na domovské obrazovce [Nastavení] > [PlayStation™Network] > [Nastavení automatických aktualizací] a zapněte [Nahrávat uložená data do online úložiště]."
+  }
+ ]
+}

@@ -1,0 +1,776 @@
+{
+ "file": "vsh/game/gamedata_plugin.rco",
+ "crc32": "70bd4b91",
+ "strings": [
+  {
+   "id": "a2145e55",
+   "otisk": "b9fe2880",
+   "cs": "Doplňková data"
+  },
+  {
+   "id": "05866819",
+   "otisk": "e554cd5c",
+   "cs": "Doplňková data jiného hráče"
+  },
+  {
+   "id": "b963894f",
+   "otisk": "cbef688f",
+   "cs": "Doplňková data (PSP™)"
+  },
+  {
+   "id": "10b4cdee",
+   "otisk": "4bcd9e10",
+   "cs": "Doplňková data (PS Vita)"
+  },
+  {
+   "id": "7de9f28b",
+   "otisk": "d9b8e004",
+   "cs": "Aplikace"
+  },
+  {
+   "id": "91f7cb28",
+   "otisk": "8ebc173d",
+   "cs": "Aplikace (PlayStation®)"
+  },
+  {
+   "id": "a1babe73",
+   "otisk": "68c4a135",
+   "cs": "Aplikace (PlayStation®Mobile)"
+  },
+  {
+   "id": "104c1034",
+   "otisk": "7e4abda8",
+   "cs": "Aplikace (PSP™/ostatní)"
+  },
+  {
+   "id": "727a2558",
+   "otisk": "4a9f2694",
+   "cs": "Aplikace (PS Vita)"
+  },
+  {
+   "id": "54340d36",
+   "otisk": "f37028d9",
+   "cs": "Automatické nahrávání uložených dat"
+  },
+  {
+   "id": "22cb7a83",
+   "otisk": "53833d2a",
+   "cs": "Chcete-li pro tuto paměťovou kartu zapnout [Automatické nahrávání uložených dat], musíte nyní uložená data nahrát do online úložiště."
+  },
+  {
+   "id": "ffc637fd",
+   "otisk": "013054c9",
+   "cs": "Nyní nelze kopírovat na pozadí."
+  },
+  {
+   "id": "f0472529",
+   "otisk": "1a70823f",
+   "cs": "Kopírování proběhne na pozadí."
+  },
+  {
+   "id": "2f994f56",
+   "otisk": "faa42dc7",
+   "cs": "Chcete stahování zrušit?"
+  },
+  {
+   "id": "ae9cea4d",
+   "otisk": "fc0a6876",
+   "cs": "Chcete kopírování zrušit?"
+  },
+  {
+   "id": "856d442c",
+   "otisk": "82381e0f",
+   "cs": "Chcete odstraňování zrušit?"
+  },
+  {
+   "id": "5cc9b98e",
+   "otisk": "1591a9b0",
+   "cs": "Stahování aktualizace aplikace bylo zrušeno.\nTuto aplikaci můžete aktualizovat tak, že ji znovu zkopírujete ze systému PS3™."
+  },
+  {
+   "id": "d6f884fe",
+   "otisk": "f900d35f",
+   "cs": "Pokud stahování aktualizace aplikace zrušíte, zruší se i kopírování položek obsahu.\nChcete pokračovat?"
+  },
+  {
+   "id": "5e258065",
+   "otisk": "c19d463d",
+   "cs": "Kontrola..."
+  },
+  {
+   "id": "47611287",
+   "otisk": "97fb760d",
+   "cs": "Vymazat vše"
+  },
+  {
+   "id": "dbd996d0",
+   "otisk": "59b043e9",
+   "cs": "Následující aplikace se ukončí."
+  },
+  {
+   "id": "db90f695",
+   "otisk": "97f39bdc",
+   "cs": "Vybrané aplikace a všechna související data včetně uložených dat budou odstraněny.\nAplikace na kartách PS Vita se však neodstraní."
+  },
+  {
+   "id": "11126d51",
+   "otisk": "a6902623",
+   "cs": "Vybrané aplikace a všechna související data budou odstraněny."
+  },
+  {
+   "id": "9545efcd",
+   "otisk": "7c298cd0",
+   "cs": "K online úložišti se nepodařilo připojit.\nZobrazí se informace uložené v tomto systému."
+  },
+  {
+   "id": "0d380d52",
+   "otisk": "d684b4b0",
+   "cs": "Musíte se připojit k systému PS3™ nebo počítači."
+  },
+  {
+   "id": "eac623c8",
+   "otisk": "e774e8ed",
+   "cs": "Tento systém je připojen přes mobilní síť.\nK přenosu velkého obsahu doporučujeme použít Wi-Fi."
+  },
+  {
+   "id": "11855b63",
+   "otisk": "001e7c86",
+   "cs": "Kopírovat můžete jen aplikace, jejichž vlastníkem je váš účet."
+  },
+  {
+   "id": "4ac0e11a",
+   "otisk": "7a190f5b",
+   "cs": "Na domovské obrazovce není místo ke zkopírování tohoto obsahu. Uvolněte na ní místo a zkuste to znovu."
+  },
+  {
+   "id": "3fbad756",
+   "otisk": "7c7f5349",
+   "cs": "Kopírovat na pozadí"
+  },
+  {
+   "id": "d9919767",
+   "otisk": "301b6a88",
+   "cs": "Vybrané položky obsahu se zkopírují do systému nasne™."
+  },
+  {
+   "id": "fa5a0133",
+   "otisk": "f9e9c024",
+   "cs": "Vybrané položky obsahu se zkopírují do online úložiště."
+  },
+  {
+   "id": "80873e08",
+   "otisk": "4a900100",
+   "cs": "Vybrané položky obsahu se zkopírují do počítače."
+  },
+  {
+   "id": "17dfd1de",
+   "otisk": "9476818f",
+   "cs": "Vybrané položky obsahu se zkopírují do systému PS3™."
+  },
+  {
+   "id": "1e07f787",
+   "otisk": "42670861",
+   "cs": "Vybrané položky obsahu se zkopírují do tohoto systému."
+  },
+  {
+   "id": "f3355add",
+   "otisk": "b411f005",
+   "cs": "Vybrané položky obsahu se zkopírují do tohoto systému.\nPokud existují novější verze některých aplikací, stáhnou se jejich aktualizace.\nZdrojové položky obsahu uložené v systému PS3™ se odstraní.\nChcete pokračovat?"
+  },
+  {
+   "id": "59731c98",
+   "otisk": "05e9ed1e",
+   "cs": "Kopírování..."
+  },
+  {
+   "id": "8f2b09b2",
+   "otisk": "a9ca97b6",
+   "cs": "Poškozený soubor"
+  },
+  {
+   "id": "75d2699d",
+   "otisk": "098bb97c",
+   "cs": "Vybraná doplňková data budou odstraněna."
+  },
+  {
+   "id": "386419e9",
+   "otisk": "519595bc",
+   "cs": "Vybraná uložená data budou odstraněna."
+  },
+  {
+   "id": "d5097c52",
+   "otisk": "2cdc87f8",
+   "cs": "Vybrané položky obsahu budou odstraněny."
+  },
+  {
+   "id": "6e27aea7",
+   "otisk": "08122dbf",
+   "cs": "Chcete tato uložená data odstranit?"
+  },
+  {
+   "id": "05fb0ff1",
+   "otisk": "92fda88f",
+   "cs": "Podrobnosti"
+  },
+  {
+   "id": "c3ab7f4d",
+   "otisk": "f12bd586",
+   "cs": "Data k odstranění:"
+  },
+  {
+   "id": "b45c649e",
+   "otisk": "d6b9e85b",
+   "cs": "Stahování aktualizace aplikace..."
+  },
+  {
+   "id": "18c0105a",
+   "otisk": "618582c0",
+   "cs": "Splňuje podmínky"
+  },
+  {
+   "id": "cca77b2e",
+   "otisk": "4f68b2ae",
+   "cs": "Následující položky obsahu se nepodařilo automaticky nahrát."
+  },
+  {
+   "id": "164188bf",
+   "otisk": "203eba6e",
+   "cs": "Baterie je téměř vybitá.\nPřed provedením této operace doporučujeme připojit napájecí adaptér a baterii nabít."
+  },
+  {
+   "id": "93f3312b",
+   "otisk": "b52acb57",
+   "cs": "K webu operátora se nepodařilo připojit.\nMožná uplynula lhůta k obnovení a váš předplacený datový tarif byl zrušen. Podrobnosti najdete na webu operátora, pokud ho otevřete na počítači."
+  },
+  {
+   "id": "312e0ea9",
+   "otisk": "eefb01bc",
+   "cs": "Položky obsahu, jejichž datum zpřístupnění ještě nenastalo, nelze kopírovat."
+  },
+  {
+   "id": "a92df30b",
+   "otisk": "9f8a4850",
+   "cs": "Tento obsah nelze kopírovat."
+  },
+  {
+   "id": "bee5e469",
+   "otisk": "e5dc6507",
+   "cs": "Tato složka je jen pro čtení."
+  },
+  {
+   "id": "da61ca71",
+   "otisk": "88dea7c3",
+   "cs": "Následující obsah se nepodařilo zkopírovat."
+  },
+  {
+   "id": "9997ed01",
+   "otisk": "29781091",
+   "cs": "Některé položky obsahu se nepodařilo zkopírovat."
+  },
+  {
+   "id": "1d8e791b",
+   "otisk": "fb1343c2",
+   "cs": "Kopírování se nezdařilo.\nPočet přenosných zařízení, která už má váš účet aktivovaná pro herní obsah: %1. Chcete-li obsah kopírovat, nejprve některé z nich deaktivujte. Podrobnosti najdete v uživatelské příručce."
+  },
+  {
+   "id": "fd01de21",
+   "otisk": "834f07f0",
+   "cs": "Soubor je poškozen.\nStáhněte aplikaci nebo doplňková data znovu."
+  },
+  {
+   "id": "d4fc9291",
+   "otisk": "dc102231",
+   "cs": "Některá doplňková data se nepodařilo odstranit."
+  },
+  {
+   "id": "ea92aaaf",
+   "otisk": "3420c095",
+   "cs": "Některé položky obsahu se nepodařilo odstranit."
+  },
+  {
+   "id": "f8adc321",
+   "otisk": "31e83f99",
+   "cs": "Některá uložená data se nepodařilo odstranit."
+  },
+  {
+   "id": "3c60bca6",
+   "otisk": "c3258ef2",
+   "cs": "Toto zařízení je právě připojeno k jinému systému PS Vita nebo PS TV.\nOdpojte druhý systém PS Vita nebo PS TV a zkuste to znovu."
+  },
+  {
+   "id": "8782a8c7",
+   "otisk": "646aa9ca",
+   "cs": "Aktualizaci této aplikace se nepodařilo stáhnout."
+  },
+  {
+   "id": "29a5c1c0",
+   "otisk": "b3256b1d",
+   "cs": "Tuto aplikaci můžete aktualizovat tak, že ji znovu zkopírujete ze systému PS3™."
+  },
+  {
+   "id": "87614938",
+   "otisk": "5e048d0a",
+   "cs": "Aktualizaci této aplikace se nepodařilo stáhnout.\nK aktualizaci uvolněte na paměťové kartě alespoň %1. Aplikaci můžete aktualizovat tak, že ji znovu zkopírujete ze systému PS3™."
+  },
+  {
+   "id": "169d5e9a",
+   "otisk": "2508aba7",
+   "cs": "Velikost souborů, které lze na připojené úložné médium uložit, je omezena."
+  },
+  {
+   "id": "1bd23ba5",
+   "otisk": "baec2e87",
+   "cs": "Historie chyb"
+  },
+  {
+   "id": "cd0a3775",
+   "otisk": "d925f031",
+   "cs": "Ikona stejné aplikace je již nainstalována."
+  },
+  {
+   "id": "c83924d4",
+   "otisk": "60071537",
+   "cs": "V systému nasne™ není dost volného místa."
+  },
+  {
+   "id": "e166dfb2",
+   "otisk": "962dd0c5",
+   "cs": "V systému nasne™ není dost volného místa.\nJe potřeba ještě alespoň %1."
+  },
+  {
+   "id": "8e675b5c",
+   "otisk": "d7bfa353",
+   "cs": "Nejsou zde žádná doplňková data."
+  },
+  {
+   "id": "6c015092",
+   "otisk": "45b1d08b",
+   "cs": "Nejsou zde žádná uložená data."
+  },
+  {
+   "id": "e4f4362f",
+   "otisk": "ea6e2e27",
+   "cs": "V online úložišti není dost volného místa.\nJe potřeba ještě alespoň %1."
+  },
+  {
+   "id": "0f5f3ac8",
+   "otisk": "d469cf02",
+   "cs": "Kopírování nelze provést.\nPřekročil by se maximální počet položek obsahu, které lze uložit do online úložiště."
+  },
+  {
+   "id": "b6b97d69",
+   "otisk": "c946a417",
+   "cs": "V počítači není dost volného místa."
+  },
+  {
+   "id": "0aa40bf4",
+   "otisk": "4a45df25",
+   "cs": "V počítači není dost volného místa.\nJe potřeba ještě alespoň %1."
+  },
+  {
+   "id": "5d33c374",
+   "otisk": "105fdf7b",
+   "cs": "Úložné médium počítače bylo odpojeno."
+  },
+  {
+   "id": "9a272fcc",
+   "otisk": "c82a3750",
+   "cs": "V systému PS3™ není dost volného místa."
+  },
+  {
+   "id": "7d37e5ff",
+   "otisk": "227cf3d2",
+   "cs": "V systému PS3™ není dost volného místa.\nJe potřeba ještě alespoň %1."
+  },
+  {
+   "id": "362e6447",
+   "otisk": "988f8c4b",
+   "cs": "Další zařízení již nelze přidat."
+  },
+  {
+   "id": "8f30a2ee",
+   "otisk": "23fff315",
+   "cs": "Stejná aplikace je na paměťové kartě."
+  },
+  {
+   "id": "7e3ad6b7",
+   "otisk": "39e2b6f3",
+   "cs": "Stejná aplikace je v systému nasne™."
+  },
+  {
+   "id": "ec482ad3",
+   "otisk": "9a284cf3",
+   "cs": "Stejná aplikace je v počítači."
+  },
+  {
+   "id": "2d257b83",
+   "otisk": "d4f1dd94",
+   "cs": "Stejná aplikace je v systému PS3™."
+  },
+  {
+   "id": "5bd3ba98",
+   "otisk": "65f262a3",
+   "cs": "U některých uložených dat se nepodařilo zapnout [Automatické nahrávání uložených dat]."
+  },
+  {
+   "id": "307bfb64",
+   "otisk": "8463fcbf",
+   "cs": "Pro tuto paměťovou kartu bylo vypnuto [Automatické nahrávání uložených dat]."
+  },
+  {
+   "id": "baabdeee",
+   "otisk": "ba4df5c1",
+   "cs": "Nahrávání se nepodařilo dokončit v časovém limitu."
+  },
+  {
+   "id": "832192af",
+   "otisk": "d8dba428",
+   "cs": "Na virtuální paměťové kartě nejsou volné bloky."
+  },
+  {
+   "id": "70df988c",
+   "otisk": "eb531cc1",
+   "cs": "Virtuální paměťová karta je poškozena."
+  },
+  {
+   "id": "996a56f8",
+   "otisk": "3bf4374f",
+   "cs": "K nahrání obsahu o velikosti %1 nebo více je nutné připojení Wi-Fi."
+  },
+  {
+   "id": "e2c01ff5",
+   "otisk": "b96c39d9",
+   "cs": "Platnost do %1"
+  },
+  {
+   "id": "30db2375",
+   "otisk": "5297e945",
+   "cs": "Volné místo"
+  },
+  {
+   "id": "b6a0a693",
+   "otisk": "574e0cb0",
+   "cs": "Karta PS Vita"
+  },
+  {
+   "id": "534a58c1",
+   "otisk": "c3e5f309",
+   "cs": "Aplikace se používala."
+  },
+  {
+   "id": "ef45886b",
+   "otisk": "453b9c76",
+   "cs": "V online úložišti nebylo dost místa."
+  },
+  {
+   "id": "eabb577a",
+   "otisk": "42b9c767",
+   "cs": "Nesplňuje podmínky"
+  },
+  {
+   "id": "3c165504",
+   "otisk": "9109e00f",
+   "cs": "Úroveň %1"
+  },
+  {
+   "id": "ac750388",
+   "otisk": "67f2e0c0",
+   "cs": "Umístění"
+  },
+  {
+   "id": "f9149e84",
+   "otisk": "e4ab7741",
+   "cs": "Spravovat obsah na paměťové kartě"
+  },
+  {
+   "id": "e1cad422",
+   "otisk": "ebb62370",
+   "cs": "Paměťová karta"
+  },
+  {
+   "id": "e2a2ddcc",
+   "otisk": "215cc311",
+   "cs": "Na paměťové kartě není dost volného místa."
+  },
+  {
+   "id": "3babf33c",
+   "otisk": "b4953a63",
+   "cs": "Na paměťové kartě není dost volného místa.\nJe potřeba ještě alespoň %1."
+  },
+  {
+   "id": "1f2827c8",
+   "otisk": "19f4c437",
+   "cs": "Zbývá %1 min"
+  },
+  {
+   "id": "04a9bd22",
+   "otisk": "29b9ace4",
+   "cs": "%1 min"
+  },
+  {
+   "id": "0bb94aca",
+   "otisk": "3085b3e2",
+   "cs": "Název"
+  },
+  {
+   "id": "5d025d13",
+   "otisk": "7d049b66",
+   "cs": "Systém nasne™"
+  },
+  {
+   "id": "99118d6f",
+   "otisk": "66c08fdc",
+   "cs": "Systém nasne™ → tento systém"
+  },
+  {
+   "id": "e833e509",
+   "otisk": "933e899d",
+   "cs": "Aplikace pro tato doplňková data není v tomto systému nainstalována."
+  },
+  {
+   "id": "86a8c1ab",
+   "otisk": "79fd8715",
+   "cs": "Nejsou zde žádné položky obsahu."
+  },
+  {
+   "id": "98f0a155",
+   "otisk": "eb226698",
+   "cs": "Aplikace pro tato uložená data není nainstalována nebo není vložena karta PS Vita s touto aplikací."
+  },
+  {
+   "id": "d468ff24",
+   "otisk": "389eb681",
+   "cs": "Karta PS Vita s touto aplikací není vložena."
+  },
+  {
+   "id": "3d12adf2",
+   "otisk": "961e319c",
+   "cs": "Historie je prázdná."
+  },
+  {
+   "id": "97546463",
+   "otisk": "80d728c4",
+   "cs": "Bez časového omezení"
+  },
+  {
+   "id": "543c30af",
+   "otisk": "66e11ebc",
+   "cs": "V systému PS3™ není vytvořena interní paměťová karta.\nNež tuto operaci provedete, vyberte v systému PS3™ [Game] > [Memory Card Utility] > [Create New Internal Memory Card] a interní paměťovou kartu vytvořte."
+  },
+  {
+   "id": "68fc8da9",
+   "otisk": "8116927d",
+   "cs": "V tomto systému není vytvořena virtuální paměťová karta.\nPřed provedením této operace ji musíte vytvořit. Virtuální paměťová karta se vytvoří automaticky, když v tomto systému spustíte libovolný software ve formátu PlayStation®."
+  },
+  {
+   "id": "7dc5822f",
+   "otisk": "d0841f83",
+   "cs": "Online úložiště"
+  },
+  {
+   "id": "181f1b0b",
+   "otisk": "a039f592",
+   "cs": "Překročil by se maximální počet položek obsahu, které lze uložit do online úložiště."
+  },
+  {
+   "id": "c1da3604",
+   "otisk": "7076392b",
+   "cs": "Uložená data v tomto systému jsou poškozena.\nChcete přepsat všechna data této aplikace včetně uložených dat?"
+  },
+  {
+   "id": "4646d6be",
+   "otisk": "6daf438c",
+   "cs": "Uložená data v tomto systému jsou poškozena.\nChcete přepsat tuto aplikaci a všechna její data včetně uložených dat?"
+  },
+  {
+   "id": "3cf18238",
+   "otisk": "c8c8c818",
+   "cs": "Chcete přepsat tuto aplikaci a všechna související data?"
+  },
+  {
+   "id": "03792579",
+   "otisk": "0eacbb7f",
+   "cs": "Chcete přepsat všechna data související s touto aplikací?"
+  },
+  {
+   "id": "be40b4e8",
+   "otisk": "6a1099d2",
+   "cs": "Chcete uložená data přepsat?"
+  },
+  {
+   "id": "a73dd8a2",
+   "otisk": "225ab430",
+   "cs": "Uložená data v tomto systému mohou být poškozena.\nChcete je přepsat těmito uloženými daty?"
+  },
+  {
+   "id": "672aaf09",
+   "otisk": "17355e78",
+   "cs": "Rodičovská kontrola"
+  },
+  {
+   "id": "3ab23104",
+   "otisk": "d0ff2a64",
+   "cs": "PC → tento systém"
+  },
+  {
+   "id": "75bc4d56",
+   "otisk": "b5a34499",
+   "cs": "Systém PS Vita"
+  },
+  {
+   "id": "7a7a76a2",
+   "otisk": "0afbacc1",
+   "cs": "Systém PS TV"
+  },
+  {
+   "id": "7366c5fa",
+   "otisk": "b0579a99",
+   "cs": "Systém PS3™"
+  },
+  {
+   "id": "45fc6ef9",
+   "otisk": "e965881d",
+   "cs": "Aplikace stažené v systému PS3™"
+  },
+  {
+   "id": "d1b68a06",
+   "otisk": "958b1dc3",
+   "cs": "Systém PS3™ → tento systém"
+  },
+  {
+   "id": "a1ed4e68",
+   "otisk": "0598f31c",
+   "cs": "PSP™/ostatní"
+  },
+  {
+   "id": "26fcb046",
+   "otisk": "64b6a966",
+   "cs": "Nejprve musíte ukončit spuštěnou hru."
+  },
+  {
+   "id": "5747ec79",
+   "otisk": "b8cf7a6c",
+   "cs": "Zbývající čas"
+  },
+  {
+   "id": "debe0cfe",
+   "otisk": "50c6ae90",
+   "cs": "Uložená data"
+  },
+  {
+   "id": "707820d3",
+   "otisk": "46a26e6d",
+   "cs": "Kopírování těchto uložených dat je zakázáno."
+  },
+  {
+   "id": "939814fa",
+   "otisk": "7850a682",
+   "cs": "Uložená data patří jinému hráči."
+  },
+  {
+   "id": "194ee2e4",
+   "otisk": "5883f8c9",
+   "cs": "Uložená data (PlayStation®)"
+  },
+  {
+   "id": "dd8ce5e8",
+   "otisk": "65b02fb4",
+   "cs": "Uložená data (PSP™/ostatní)"
+  },
+  {
+   "id": "6e6f6984",
+   "otisk": "71cb335b",
+   "cs": "Uložená data (PSP™/PlayStation®/ostatní)"
+  },
+  {
+   "id": "69aa1e47",
+   "otisk": "b5da6220",
+   "cs": "Uložená data (PS Vita)"
+  },
+  {
+   "id": "961b23f2",
+   "otisk": "a97bf7b1",
+   "cs": "* Tato uložená data se používají v následujících aplikacích."
+  },
+  {
+   "id": "ab1b87a7",
+   "otisk": "c8f61088",
+   "cs": "Tato uložená data používají následující aplikace. Pokud je zkopírujete, uložená data těchto aplikací se přepíší."
+  },
+  {
+   "id": "95954687",
+   "otisk": "ba0fbc91",
+   "cs": "Zbývá %1 s"
+  },
+  {
+   "id": "29c686ec",
+   "otisk": "6c4d1020",
+   "cs": "Velikost"
+  },
+  {
+   "id": "40d2b66c",
+   "otisk": "4c01cf0e",
+   "cs": "Začátek"
+  },
+  {
+   "id": "e44d3da0",
+   "otisk": "8d779c92",
+   "cs": "Začátek: %1"
+  },
+  {
+   "id": "a67b438c",
+   "otisk": "319a3b7a",
+   "cs": "Aplikace zkopírované ze systému PS Vita nebo PS TV"
+  },
+  {
+   "id": "7d7f3541",
+   "otisk": "ddf799d8",
+   "cs": "Tento systém → systém nasne™"
+  },
+  {
+   "id": "4bd8435a",
+   "otisk": "274f9c14",
+   "cs": "Tento systém → PC"
+  },
+  {
+   "id": "0ad0c22f",
+   "otisk": "f8646617",
+   "cs": "Tento systém → systém PS3™"
+  },
+  {
+   "id": "4df49ca9",
+   "otisk": "44ecf060",
+   "cs": "Platnost tohoto obsahu vypršela nebo je jeho vlastníkem jiný hráč."
+  },
+  {
+   "id": "2ca92b34",
+   "otisk": "5c2c3e4f",
+   "cs": "K jednorázovému přenosu položek obsahu o celkové velikosti %1 nebo více je nutné připojení Wi-Fi."
+  },
+  {
+   "id": "d9856323",
+   "otisk": "fbad8e85",
+   "cs": "Získávání trofejí"
+  },
+  {
+   "id": "bcd53a45",
+   "otisk": "0b793740",
+   "cs": "Aktualizováno"
+  },
+  {
+   "id": "93cb7d8b",
+   "otisk": "0965bc0f",
+   "cs": "Nahráno"
+  },
+  {
+   "id": "95e84deb",
+   "otisk": "dd4e102a",
+   "cs": "%1 h"
+  },
+  {
+   "id": "2a6326f2",
+   "otisk": "8e2bf89f",
+   "cs": "Verze"
+  }
+ ]
+}

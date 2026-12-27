@@ -1,0 +1,66 @@
+{
+ "file": "vsh/shell/location_plugin.rco",
+ "crc32": "3954d398",
+ "strings": [
+  {
+   "id": "914564a1",
+   "otisk": "2957f755",
+   "cs": "Chcete této aplikaci povolit použití údajů o poloze?"
+  },
+  {
+   "id": "10601d30",
+   "otisk": "68f3efd9",
+   "cs": "Použití údajů o poloze není povoleno kvůli věkovému omezení."
+  },
+  {
+   "id": "5aaf0082",
+   "otisk": "fd3fb67b",
+   "cs": "Použití údajů o poloze není ve vaší zemi/oblasti povoleno."
+  },
+  {
+   "id": "e1fe3c09",
+   "otisk": "dfceaa70",
+   "cs": "Použití údajů o poloze není povoleno kvůli rodičovské kontrole."
+  },
+  {
+   "id": "0d3148f7",
+   "otisk": "324f70b1",
+   "cs": "Tuto funkci nelze v tomto systému použít."
+  },
+  {
+   "id": "546e63c5",
+   "otisk": "41777cc7",
+   "cs": "Tato služba není ve vaší zemi/oblasti k dispozici."
+  },
+  {
+   "id": "403afc51",
+   "otisk": "eb4b88e0",
+   "cs": "Údaje o poloze"
+  },
+  {
+   "id": "a1d4342b",
+   "otisk": "d7d5492c",
+   "cs": "Chcete-li používat údaje o poloze, vyberte na domovské obrazovce [Nastavení] > [Údaje o poloze] a zapněte [Používat údaje o poloze].\nChcete toto nastavení změnit nyní?"
+  },
+  {
+   "id": "df706caa",
+   "otisk": "d826a8fd",
+   "cs": "Toto nastavení můžete změnit na domovské obrazovce výběrem [Nastavení] > [Údaje o poloze]."
+  },
+  {
+   "id": "a060aed9",
+   "otisk": "b893e04c",
+   "cs": "Ne"
+  },
+  {
+   "id": "01350d58",
+   "otisk": "ea23fa3a",
+   "cs": "Tato aplikace používá údaje o poloze."
+  },
+  {
+   "id": "18a9da04",
+   "otisk": "da714102",
+   "cs": "Ano"
+  }
+ ]
+}

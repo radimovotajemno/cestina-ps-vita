@@ -1,0 +1,226 @@
+{
+ "file": "app/NPXS10026/host_select_plugin.rco",
+ "crc32": "fdcc263c",
+ "strings": [
+  {
+   "id": "8f040c1c",
+   "otisk": "899fbdd4",
+   "cs": "Přidat zařízení"
+  },
+  {
+   "id": "aa2c6d2a",
+   "otisk": "ac3a8b6e",
+   "cs": "Zpět"
+  },
+  {
+   "id": "47611287",
+   "otisk": "97fb760d",
+   "cs": "Vymazat vše"
+  },
+  {
+   "id": "f32ae2f4",
+   "otisk": "cee751dc",
+   "cs": "V systému PS3™ nastavte [Settings] > [System Settings] > [Connect PS Vita System Using Network] na [On]."
+  },
+  {
+   "id": "97ce5247",
+   "otisk": "6bd7a42a",
+   "cs": "Připojit k systému nasne™"
+  },
+  {
+   "id": "a1c0ef13",
+   "otisk": "2ddb4b19",
+   "cs": "Systém nasne™ a tento systém musí být připojeny ke stejné místní síti."
+  },
+  {
+   "id": "f07277f2",
+   "otisk": "370fa632",
+   "cs": "Připojit k počítači"
+  },
+  {
+   "id": "7fa80bec",
+   "otisk": "bc99f97f",
+   "cs": "V aplikaci Content Manager Assistant musíte v části [Network Connection Settings] zapnout [Connect to PS Vita System or PS TV System Using Network]."
+  },
+  {
+   "id": "1e7fe5f5",
+   "otisk": "ac587765",
+   "cs": "Počítač a tento systém musí být připojeny ke stejné místní síti."
+  },
+  {
+   "id": "86bb4f0f",
+   "otisk": "c7838c65",
+   "cs": "Připojit k systému PS3™"
+  },
+  {
+   "id": "ad17a28d",
+   "otisk": "9e78f71e",
+   "cs": "Systém PS3™ a tento systém musí být připojeny ke stejné místní síti."
+  },
+  {
+   "id": "f596dfbc",
+   "otisk": "299b56ed",
+   "cs": "Připojte tento systém k počítači kabelem USB."
+  },
+  {
+   "id": "8d1aff06",
+   "otisk": "065709aa",
+   "cs": "Připojte tento systém k systému PS3™ kabelem USB."
+  },
+  {
+   "id": "0cf747ca",
+   "otisk": "f65f4d7f",
+   "cs": "Odstranit zařízení"
+  },
+  {
+   "id": "acf92773",
+   "otisk": "9345b0c4",
+   "cs": "Vybraná zařízení budou odstraněna."
+  },
+  {
+   "id": "77a896e7",
+   "otisk": "dbb4a276",
+   "cs": "Registrovaná zařízení"
+  },
+  {
+   "id": "6e965b76",
+   "otisk": "d13ded8a",
+   "cs": "Zadejte číslo zobrazené na zařízení, které připojujete."
+  },
+  {
+   "id": "a10a32b5",
+   "otisk": "e1762da8",
+   "cs": "K systému nasne™ se nepodařilo připojit."
+  },
+  {
+   "id": "8acfbfaa",
+   "otisk": "d7422efa",
+   "cs": "K systému nasne™ se nepodařilo připojit.\nV systému nasne™ se vytváří databáze pro tento systém."
+  },
+  {
+   "id": "23f0dab8",
+   "otisk": "ca5d47a0",
+   "cs": "K počítači se nepodařilo připojit."
+  },
+  {
+   "id": "6ec6ef58",
+   "otisk": "9e0297a1",
+   "cs": "K systému PS3™ se nepodařilo připojit.\nUkončete veškerý software spuštěný v systému PS3™."
+  },
+  {
+   "id": "3547fd1e",
+   "otisk": "8b7a038e",
+   "cs": "Ve vybraném zařízení nelze zaregistrovat další systémy PS Vita ani PS TV.\nOdstraňte z něj nepotřebné systémy PS Vita a PS TV a zkuste registraci znovu."
+  },
+  {
+   "id": "3c60bca6",
+   "otisk": "c3258ef2",
+   "cs": "Toto zařízení je právě připojeno k jinému systému PS Vita nebo PS TV.\nOdpojte druhý systém PS Vita nebo PS TV a zkuste to znovu."
+  },
+  {
+   "id": "a3d86968",
+   "otisk": "aeb4d078",
+   "cs": "Pokud je v nasne™ HOME vybráno [Manual] pro [Media Server Settings] > [Client Settings] > [Register Clients], vyberte pro tento systém [Allow] v části [Client Device Management]."
+  },
+  {
+   "id": "e21d116c",
+   "otisk": "e7e72d47",
+   "cs": "Zařízení se nepodařilo zaregistrovat."
+  },
+  {
+   "id": "362e6447",
+   "otisk": "988f8c4b",
+   "cs": "Další zařízení již nelze přidat."
+  },
+  {
+   "id": "271a8e12",
+   "otisk": "b297c9e3",
+   "cs": "Zařízení se nepodařilo zaregistrovat v časovém limitu."
+  },
+  {
+   "id": "ff33d064",
+   "otisk": "db229126",
+   "cs": "Zařízení se nepodařilo zaregistrovat.\nNebylo zadáno správné číslo."
+  },
+  {
+   "id": "2c8ac020",
+   "otisk": "21fa2482",
+   "cs": "Zadané číslo není správné.\nZadejte ho prosím znovu."
+  },
+  {
+   "id": "5d025d13",
+   "otisk": "7d049b66",
+   "cs": "Systém nasne™"
+  },
+  {
+   "id": "1efc6cbe",
+   "otisk": "c9a6113a",
+   "cs": "Další"
+  },
+  {
+   "id": "7dc5822f",
+   "otisk": "d0841f83",
+   "cs": "Online úložiště"
+  },
+  {
+   "id": "fa9b1ef3",
+   "otisk": "3ff3b5a9",
+   "cs": "Je na počítači, ke kterému chcete tento systém připojit, již nainstalována aplikace Content Manager Assistant?"
+  },
+  {
+   "id": "7366c5fa",
+   "otisk": "b0579a99",
+   "cs": "Systém PS3™"
+  },
+  {
+   "id": "3a3b0cb2",
+   "otisk": "184342fc",
+   "cs": "Registrovat zařízení"
+  },
+  {
+   "id": "1261602b",
+   "otisk": "d585df88",
+   "cs": "Zařízení je zaregistrováno."
+  },
+  {
+   "id": "13f923ab",
+   "otisk": "e4496538",
+   "cs": "Připojované zařízení musí být v tomto systému zaregistrováno."
+  },
+  {
+   "id": "2225e0f2",
+   "otisk": "7753153c",
+   "cs": "Registrovat"
+  },
+  {
+   "id": "7d5efe87",
+   "otisk": "ca5d9153",
+   "cs": "Registrace...\nČekejte prosím."
+  },
+  {
+   "id": "0eef548f",
+   "otisk": "1ffdf384",
+   "cs": "Vyberte zařízení, ke kterému se chcete připojit."
+  },
+  {
+   "id": "1a651d5e",
+   "otisk": "8257e522",
+   "cs": "Vyberte způsob připojení k zařízení."
+  },
+  {
+   "id": "1b8b3b10",
+   "otisk": "22e256e0",
+   "cs": "Nainstalujte do počítače aplikaci Content Manager Assistant.\n\nPřipojte tento systém k počítači kabelem USB a vyberte [Nainstalovat Content Manager Assistant]. Na počítači začne instalace."
+  },
+  {
+   "id": "590737ff",
+   "otisk": "155eb46e",
+   "cs": "Aktualizujte systémový software systému nasne™."
+  },
+  {
+   "id": "c8634324",
+   "otisk": "e1da3a18",
+   "cs": "Kabel USB"
+  }
+ ]
+}

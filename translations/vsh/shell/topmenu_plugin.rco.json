@@ -1,0 +1,456 @@
+{
+ "file": "vsh/shell/topmenu_plugin.rco",
+ "crc32": "56da8213",
+ "strings": [
+  {
+   "id": "196a8882",
+   "otisk": "d3be16db",
+   "cs": "Platnost této aplikace vyprší %1.\nPo výběru [Použít nyní] však budete mít na její používání jen %2 min."
+  },
+  {
+   "id": "8a9c5a77",
+   "otisk": "cd1235c0",
+   "cs": "Použít nyní"
+  },
+  {
+   "id": "f3facbc8",
+   "otisk": "a3d629f3",
+   "cs": "Platnost této aplikace vypršela a nelze ji spustit.\nChcete hledat v PlayStation®Store?"
+  },
+  {
+   "id": "d61086cd",
+   "otisk": "a24f91c5",
+   "cs": "Vstup a výstup zvuku chatu byl přepnut na [%1]."
+  },
+  {
+   "id": "d9c87bdd",
+   "otisk": "974c8107",
+   "cs": "Aby se změny nastavení projevily, systém ukončí všechny spuštěné aplikace.\nChcete pokračovat?"
+  },
+  {
+   "id": "dbd996d0",
+   "otisk": "59b043e9",
+   "cs": "Následující aplikace se ukončí."
+  },
+  {
+   "id": "3c7a21cb",
+   "otisk": "a9a542b2",
+   "cs": "Síťová relace se ukončí a vrátíte se na obrazovku LiveArea™.\nChcete pokračovat?"
+  },
+  {
+   "id": "e1ccb7a5",
+   "otisk": "97e15428",
+   "cs": "Datum zpřístupnění tohoto obsahu ještě nenastalo, obsah zatím není k dispozici."
+  },
+  {
+   "id": "e4b54869",
+   "otisk": "a6a61ea3",
+   "cs": "Datum zpřístupnění této aplikace ještě nenastalo, aplikace zatím není k dispozici."
+  },
+  {
+   "id": "a963b33d",
+   "otisk": "13196705",
+   "cs": "Platnost tohoto obsahu vypršela a obsah již není k dispozici."
+  },
+  {
+   "id": "e3a39be7",
+   "otisk": "96698bc6",
+   "cs": "Platnost této aplikace vypršela a nelze ji spustit."
+  },
+  {
+   "id": "e7a0e5b6",
+   "otisk": "6baef461",
+   "cs": "Informace o ochraně autorských práv nejsou platné."
+  },
+  {
+   "id": "1395dec6",
+   "otisk": "c214047c",
+   "cs": "Uložená data této aplikace jsou poškozena.\nChcete obnovit následující uložená data, která tento systém zálohoval, a aplikaci spustit?"
+  },
+  {
+   "id": "c0b0d24c",
+   "otisk": "dd11c820",
+   "cs": "Při posledním použití tohoto systému došlo k potížím a systém se nevypnul správně."
+  },
+  {
+   "id": "65d76f91",
+   "otisk": "e4590e5c",
+   "cs": "Uložená data této aplikace jsou poškozena.\nAbyste mohli aplikaci spustit, musíte uložená data odstranit. Pokud je odstraníte, budete muset v aplikaci začít od začátku.\nChcete uložená data odstranit?"
+  },
+  {
+   "id": "8a82f72a",
+   "otisk": "c52d7e34",
+   "cs": "Přidat stránky"
+  },
+  {
+   "id": "e9848392",
+   "otisk": "1a71d231",
+   "cs": "Uspořádat ikony"
+  },
+  {
+   "id": "4cfa990e",
+   "otisk": "7c44af0e",
+   "cs": "Vybrat pozadí stránek"
+  },
+  {
+   "id": "85a17602",
+   "otisk": "08288bf5",
+   "cs": "Odstranit aplikace"
+  },
+  {
+   "id": "c0baf022",
+   "otisk": "50a53ad7",
+   "cs": "Spravovat aplikace ve složkách"
+  },
+  {
+   "id": "4faa26b5",
+   "otisk": "63ddfd97",
+   "cs": "Jste v režimu úprav. Můžete provádět následující akce:"
+  },
+  {
+   "id": "8f6e1b40",
+   "otisk": "20bc23ed",
+   "cs": "Kvůli spuštění aplikace se nastavení [Rozlišení] změní na [%1].\nChcete pokračovat?\n\nToto nastavení můžete později změnit na domovské obrazovce výběrem [Nastavení] > [Zvuk a displej]."
+  },
+  {
+   "id": "bb293247",
+   "otisk": "ea666aca",
+   "cs": "Na domovské obrazovce vyberte [Nastavení] > [PlayStation™Network] > [Aktivace systému], aktivujte tento systém a poté obsah nainstalujte. Nainstalujete ho výběrem příslušného oznámení v seznamu oznámení."
+  },
+  {
+   "id": "fe9ff86a",
+   "otisk": "b4aae1ce",
+   "cs": "Tento systém se nepodařilo aktivovat.\nZkuste to prosím později."
+  },
+  {
+   "id": "1df465b7",
+   "otisk": "93bfcbfa",
+   "cs": "Tuto aplikaci nelze spustit.\nMusíte ji znovu stáhnout ze seznamu [Download List] v [PS Store]."
+  },
+  {
+   "id": "c1223b2b",
+   "otisk": "7954c2bb",
+   "cs": "Na domovské obrazovce vyberte [Nastavení] > [PlayStation™Network] > [Aktivace systému], aktivujte tento systém a poté aplikaci nainstalujte. Nainstalujete ji výběrem příslušného oznámení v seznamu oznámení."
+  },
+  {
+   "id": "3cd248dc",
+   "otisk": "d57b8255",
+   "cs": "Tuto aplikaci nelze spustit.\nJejím vlastníkem je jiný hráč."
+  },
+  {
+   "id": "f7b36199",
+   "otisk": "87bc6aa9",
+   "cs": "K použití této aplikace se musíte přihlásit do sítě PlayStation™Network."
+  },
+  {
+   "id": "3367d528",
+   "otisk": "b95d87f0",
+   "cs": "Uložená data se nepodařilo obnovit.\n\nAbyste mohli tuto aplikaci spustit, musíte uložená data odstranit. Pokud je odstraníte, budete muset v aplikaci začít od začátku.\nChcete uložená data odstranit?"
+  },
+  {
+   "id": "33045a31",
+   "otisk": "dce87bbe",
+   "cs": "Soubor na kartě PS Vita je poškozen."
+  },
+  {
+   "id": "4f66b4f0",
+   "otisk": "711edbdb",
+   "cs": "Tento systém se nepodařilo aktivovat.\nPočet přenosných zařízení, která už má váš účet aktivovaná pro herní obsah: %1. Chcete-li aktivovat tento systém, nejprve některé z nich deaktivujte. Podrobnosti najdete v uživatelské příručce."
+  },
+  {
+   "id": "338dfc50",
+   "otisk": "ae884395",
+   "cs": "K použití aplikace na této kartě PS Vita musíte vložit paměťovou kartu."
+  },
+  {
+   "id": "77f396a2",
+   "otisk": "4c2da8ce",
+   "cs": "Instalace se nezdařila."
+  },
+  {
+   "id": "c29f0c5c",
+   "otisk": "7d128096",
+   "cs": "Ukončete tuto aplikaci a poté ji nainstalujte. Nainstalujete ji výběrem příslušného oznámení v seznamu oznámení."
+  },
+  {
+   "id": "b80e5dbe",
+   "otisk": "dabb84ff",
+   "cs": "Na domovské obrazovce vyberte [Nastavení] > [PlayStation™Network] > [Aktivace systému], aktivujte tento systém a poté aplikaci aktualizujte. Aktualizujete ji pomocí ikony aktualizace na obrazovce LiveArea™."
+  },
+  {
+   "id": "351ac947",
+   "otisk": "8a4a7891",
+   "cs": "Aplikaci se nepodařilo najít."
+  },
+  {
+   "id": "dc27698f",
+   "otisk": "7e65fe1b",
+   "cs": "Není vložena žádná paměťová karta."
+  },
+  {
+   "id": "93b8400d",
+   "otisk": "a3356ccc",
+   "cs": "Není vložena žádná paměťová karta.\nVáš postup v této aplikaci se neuloží.\nPaměťovou kartu nelze vložit během používání aplikace.\n\nChcete tuto aplikaci přesto spustit?"
+  },
+  {
+   "id": "6ec23e40",
+   "otisk": "576d0f70",
+   "cs": "V následující aplikaci došlo k chybě."
+  },
+  {
+   "id": "ba7c7bce",
+   "otisk": "4f21f3b1",
+   "cs": "Došlo k chybě systémového softwaru."
+  },
+  {
+   "id": "073b4655",
+   "otisk": "51e05ae1",
+   "cs": "Použití této aplikace není povoleno kvůli rodičovské kontrole."
+  },
+  {
+   "id": "0305cb59",
+   "otisk": "3efd859a",
+   "cs": "Použití tohoto obsahu není povoleno kvůli rodičovské kontrole."
+  },
+  {
+   "id": "71fcab00",
+   "otisk": "f891fd64",
+   "cs": "Tento systém se nepodařilo aktivovat.\nPočet zařízení, která už má váš účet aktivovaná pro PlayStation®Mobile: %1. Chcete-li aktivovat tento systém, nejprve některé z nich deaktivujte. Podrobnosti najdete v uživatelské příručce."
+  },
+  {
+   "id": "78d452f9",
+   "otisk": "6490b92c",
+   "cs": "Aplikaci se nepodařilo spustit."
+  },
+  {
+   "id": "33633ce3",
+   "otisk": "bb18cf71",
+   "cs": "Aplikaci nelze spustit kvůli regionálnímu omezení."
+  },
+  {
+   "id": "67fa8bca",
+   "otisk": "b22fb6a7",
+   "cs": "Pokud systém PlayStation®TV tuto aplikaci podporuje, aktualizujte ji."
+  },
+  {
+   "id": "ad0afa76",
+   "otisk": "b5c2d357",
+   "cs": "Tuto aplikaci nelze v tomto systému použít."
+  },
+  {
+   "id": "c8c5355c",
+   "otisk": "f63334a2",
+   "cs": "Ke spuštění této aplikace musíte nastavit datum a čas přes internet.\nNa domovské obrazovce vyberte [Nastavení] > [Datum a čas] > [Nastavení data a času] > [Nastavit přes internet] > [Nastavit nyní]."
+  },
+  {
+   "id": "ed1f4838",
+   "otisk": "63be667a",
+   "cs": "Tento systém se nepodařilo aktivovat.\nPočet přenosných zařízení, která už má váš účet aktivovaná pro videa a hudbu: %1. Chcete-li aktivovat tento systém, nejprve některé z nich deaktivujte. Podrobnosti najdete v uživatelské příručce."
+  },
+  {
+   "id": "667dd236",
+   "otisk": "b0eedda6",
+   "cs": "Tip"
+  },
+  {
+   "id": "145f4be1",
+   "otisk": "9c7c902a",
+   "cs": "Domů"
+  },
+  {
+   "id": "ceec77b3",
+   "otisk": "ac4039d7",
+   "cs": "Toto je domovská obrazovka. Spouštějí se z ní aplikace.\nZačněte klepnutím na ikonu [Welcome Park]."
+  },
+  {
+   "id": "9f7a6bf6",
+   "otisk": "01fa799f",
+   "cs": "Toto je domovská obrazovka. Spouštějí se z ní aplikace.\nMůžete na ni umístit mnoho aplikací."
+  },
+  {
+   "id": "faa62aac",
+   "otisk": "83aa3795",
+   "cs": "Na domovskou obrazovku můžete umístit mnoho aplikací.\nMezi stránkami přecházíte švihnutím nahoru a dolů."
+  },
+  {
+   "id": "9555b330",
+   "otisk": "a8308cdb",
+   "cs": "Toto je obrazovka LiveArea™ aplikace.\nAplikaci spustíte klepnutím na [Spustit]."
+  },
+  {
+   "id": "3588a3f0",
+   "otisk": "6a3ef770",
+   "cs": "Toto je obrazovka LiveArea™ aplikace."
+  },
+  {
+   "id": "e43462e7",
+   "otisk": "409dfc4f",
+   "cs": "Z aplikace se na obrazovku LiveArea™ vrátíte stisknutím tlačítka PS."
+  },
+  {
+   "id": "1b9b561f",
+   "otisk": "cf9ade09",
+   "cs": "Aplikaci spustíte výběrem [Spustit]."
+  },
+  {
+   "id": "3babf33c",
+   "otisk": "b4953a63",
+   "cs": "Na paměťové kartě není dost volného místa.\nJe potřeba ještě alespoň %1."
+  },
+  {
+   "id": "e0007492",
+   "otisk": "c0ce1470",
+   "cs": "Potřebujete následující aplikaci."
+  },
+  {
+   "id": "e2e5c458",
+   "otisk": "d969c9f6",
+   "cs": "Tuto aplikaci nelze najít.\nChcete hledat v PlayStation®Store?"
+  },
+  {
+   "id": "f427480d",
+   "otisk": "ef96959e",
+   "cs": "Vložte kartu PS Vita s touto aplikací."
+  },
+  {
+   "id": "efd369f5",
+   "otisk": "2670a1bc",
+   "cs": "Ke spuštění této aplikace je nutný balíček PSM Runtime.\nSystém ho nainstaluje."
+  },
+  {
+   "id": "7a7a76a2",
+   "otisk": "0afbacc1",
+   "cs": "Systém PS TV"
+  },
+  {
+   "id": "f0c10bde",
+   "otisk": "148a3de9",
+   "cs": "Příprava ke stažení...\nČekejte prosím."
+  },
+  {
+   "id": "4e499760",
+   "otisk": "19fd7c35",
+   "cs": "Je k dispozici nová verze balíčku PSM Runtime.\nSpustí se aktualizace."
+  },
+  {
+   "id": "f74289a3",
+   "otisk": "5eacfcf9",
+   "cs": "Aktualizace balíčku PSM Runtime byla stažena.\nChcete aplikaci ukončit a provést aktualizaci?"
+  },
+  {
+   "id": "0f777502",
+   "otisk": "5e4f45c1",
+   "cs": "Tato hra se streamuje pomocí služby PlayStation™Now.\nStáhněte si [PlayStation™Now] z PlayStation®Store."
+  },
+  {
+   "id": "5a15f18f",
+   "otisk": "23258f91",
+   "cs": "Aplikaci ukončíte odloupnutím obrazovky LiveArea™ z pravého horního rohu do levého dolního."
+  },
+  {
+   "id": "91f58a2f",
+   "otisk": "02fe3613",
+   "cs": "Aplikaci ukončíte podržením tlačítka %1, dokud se obrazovka LiveArea™ neodloupne."
+  },
+  {
+   "id": "1390cd04",
+   "otisk": "fdb3a2c6",
+   "cs": "Nahlásit tento problém"
+  },
+  {
+   "id": "566822be",
+   "otisk": "7f2ec519",
+   "cs": "Přihlásit se"
+  },
+  {
+   "id": "6c570743",
+   "otisk": "e12b9a3b",
+   "cs": "Stáhněte doplňková data znovu."
+  },
+  {
+   "id": "fafc464f",
+   "otisk": "5da192b4",
+   "cs": "Stáhněte aplikaci znovu."
+  },
+  {
+   "id": "147bbe8c",
+   "otisk": "cb571629",
+   "cs": "Aktualizujte aplikaci."
+  },
+  {
+   "id": "18adb62b",
+   "otisk": "f8c195c9",
+   "cs": "Aktualizujte aplikaci znovu."
+  },
+  {
+   "id": "6787c895",
+   "otisk": "bd705a69",
+   "cs": "Aktualizujte systémový software."
+  },
+  {
+   "id": "a55fb28e",
+   "otisk": "cf5b79a6",
+   "cs": "Aplikaci pozastavíte a na obrazovku LiveArea™ se vrátíte stisknutím tlačítka PS."
+  },
+  {
+   "id": "922d915e",
+   "otisk": "64febab2",
+   "cs": "Ke spuštění [PlayStation™Now] se zapne [Ovládání tlačítky na tomto systému].\n\nToto nastavení můžete později změnit na domovské obrazovce výběrem [Nastavení] > [Systém]."
+  },
+  {
+   "id": "69972fdc",
+   "otisk": "73662362",
+   "cs": "Volné místo na paměťové kartě je menší než %1."
+  },
+  {
+   "id": "211a328e",
+   "otisk": "5cc65fa6",
+   "cs": "Trofeje může získávat jen první hráč, který aplikaci použije.\nChcete-li získávat trofeje, odstraňte všechna data této aplikace a poté ji spusťte."
+  },
+  {
+   "id": "5123f49e",
+   "otisk": "0b914bb0",
+   "cs": "Trofeje může získávat jen první hráč, který aplikaci použije.\nChcete-li získávat trofeje, propojte s tímto systémem účet Sony Entertainment Network prvního hráče, který tuto aplikaci použil."
+  },
+  {
+   "id": "5766d57e",
+   "otisk": "c66afb44",
+   "cs": "V této aplikaci nemůžete získávat trofeje.\nChcete ji přesto spustit?"
+  },
+  {
+   "id": "ed2e5748",
+   "otisk": "375eb3de",
+   "cs": "Aktualizovat aplikaci"
+  },
+  {
+   "id": "d7635f8f",
+   "otisk": "f26abea8",
+   "cs": "Aktualizujte tuto aplikaci znovu. Aktualizujete ji pomocí ikony aktualizace na obrazovce LiveArea™."
+  },
+  {
+   "id": "8337b618",
+   "otisk": "43635282",
+   "cs": "Tuto aplikaci musíte aktualizovat.\nAktualizujete ji pomocí ikony aktualizace na obrazovce LiveArea™."
+  },
+  {
+   "id": "fc441cef",
+   "otisk": "b09eb35a",
+   "cs": "K použití této funkce je nutné aktualizovat následující aplikaci."
+  },
+  {
+   "id": "382b7c4e",
+   "otisk": "25607ad4",
+   "cs": "Aktualizace této aplikace byla stažena.\nChcete aplikaci ukončit a provést aktualizaci?"
+  },
+  {
+   "id": "4ffe059f",
+   "otisk": "6d011492",
+   "cs": "Chcete aktualizovat nyní?"
+  },
+  {
+   "id": "ec28b1fe",
+   "otisk": "0c544fab",
+   "cs": "Verze %1"
+  }
+ ]
+}

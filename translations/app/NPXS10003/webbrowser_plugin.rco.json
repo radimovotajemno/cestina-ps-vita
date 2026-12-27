@@ -1,0 +1,256 @@
+{
+ "file": "app/NPXS10003/webbrowser_plugin.rco",
+ "crc32": "63623038",
+ "strings": [
+  {
+   "id": "e1f43cc6",
+   "otisk": "549bc188",
+   "cs": "Přidat záložku"
+  },
+  {
+   "id": "a7cb4422",
+   "otisk": "3cda9fb3",
+   "cs": "Adresa"
+  },
+  {
+   "id": "ede61dc4",
+   "otisk": "6c4552d8",
+   "cs": "Klepnutím sem zadáte adresu"
+  },
+  {
+   "id": "1e9eda3c",
+   "otisk": "b6124a15",
+   "cs": "Výběrem zadáte adresu"
+  },
+  {
+   "id": "28bd82da",
+   "otisk": "6b4182d3",
+   "cs": "Povolit soubory cookie"
+  },
+  {
+   "id": "aa2c6d2a",
+   "otisk": "ac3a8b6e",
+   "cs": "Zpět"
+  },
+  {
+   "id": "324fb990",
+   "otisk": "a877d15a",
+   "cs": "Záložky"
+  },
+  {
+   "id": "87001029",
+   "otisk": "d646d8bd",
+   "cs": "Zavřít všechna okna"
+  },
+  {
+   "id": "a012d3a5",
+   "otisk": "e06f754e",
+   "cs": "Všechna okna budou zavřena."
+  },
+  {
+   "id": "2bcd9560",
+   "otisk": "7792d440",
+   "cs": "Vymazat mezipaměť"
+  },
+  {
+   "id": "9c69cc45",
+   "otisk": "20bf725f",
+   "cs": "Mezipaměť bude vymazána."
+  },
+  {
+   "id": "840b1b21",
+   "otisk": "e78acffe",
+   "cs": "Vymazat historii"
+  },
+  {
+   "id": "136b241d",
+   "otisk": "7e536e81",
+   "cs": "Historie bude vymazána."
+  },
+  {
+   "id": "167edde6",
+   "otisk": "62b8f8f8",
+   "cs": "Vymazat historii hledání"
+  },
+  {
+   "id": "9e3698fe",
+   "otisk": "1182d547",
+   "cs": "Historie hledání bude vymazána."
+  },
+  {
+   "id": "e575fefd",
+   "otisk": "ee711094",
+   "cs": "Pokračovat"
+  },
+  {
+   "id": "d8d28dad",
+   "otisk": "f39f3237",
+   "cs": "Vytvořit složku"
+  },
+  {
+   "id": "548e79e8",
+   "otisk": "dc0b7108",
+   "cs": "Vybrané záložky budou odstraněny."
+  },
+  {
+   "id": "c5067262",
+   "otisk": "fc7d5483",
+   "cs": "Odstranit soubory cookie"
+  },
+  {
+   "id": "9588c750",
+   "otisk": "8ce22f01",
+   "cs": "Všechny soubory cookie budou odstraněny."
+  },
+  {
+   "id": "e2119c23",
+   "otisk": "ac7b45a9",
+   "cs": "Upravit"
+  },
+  {
+   "id": "37126da4",
+   "otisk": "f3bdad21",
+   "cs": "Povolit Flash® Player"
+  },
+  {
+   "id": "57687ffe",
+   "otisk": "1fa342bf",
+   "cs": "Povolit JavaScript"
+  },
+  {
+   "id": "49a4c525",
+   "otisk": "2f457c37",
+   "cs": "Další záložky již nelze přidat."
+  },
+  {
+   "id": "9c88e2d7",
+   "otisk": "7c466ead",
+   "cs": "Historii se nepodařilo vymazat."
+  },
+  {
+   "id": "1fb564e1",
+   "otisk": "0e11d378",
+   "cs": "Další složky již nelze vytvořit."
+  },
+  {
+   "id": "70d19287",
+   "otisk": "87deab85",
+   "cs": "Některé záložky se nepodařilo odstranit."
+  },
+  {
+   "id": "e31b13aa",
+   "otisk": "55192d4a",
+   "cs": "Stránku nelze zobrazit."
+  },
+  {
+   "id": "526227f6",
+   "otisk": "c844b14f",
+   "cs": "Stránku nelze zobrazit.\nChcete-li ji zobrazit, zkuste ukončit následující aplikaci."
+  },
+  {
+   "id": "29cce1fb",
+   "otisk": "9634e8be",
+   "cs": "Uložení se nezdařilo."
+  },
+  {
+   "id": "18f0ac1c",
+   "otisk": "7a71f817",
+   "cs": "Historie"
+  },
+  {
+   "id": "ac750388",
+   "otisk": "67f2e0c0",
+   "cs": "Umístění"
+  },
+  {
+   "id": "0bb94aca",
+   "otisk": "3085b3e2",
+   "cs": "Název"
+  },
+  {
+   "id": "46d592c4",
+   "otisk": "31c4ac0b",
+   "cs": "Nastavení se změní, až tuto aplikaci ukončíte a znovu spustíte."
+  },
+  {
+   "id": "b8ad56ab",
+   "otisk": "f4b32205",
+   "cs": "Nejsou zde žádné záložky."
+  },
+  {
+   "id": "3d12adf2",
+   "otisk": "961e319c",
+   "cs": "Historie je prázdná."
+  },
+  {
+   "id": "f2265b57",
+   "otisk": "a3704f06",
+   "cs": "Otevřít v novém okně"
+  },
+  {
+   "id": "113068c8",
+   "otisk": "7de7d981",
+   "cs": "Otevřít"
+  },
+  {
+   "id": "ae5236d0",
+   "otisk": "d44d6f73",
+   "cs": "Zabezpečení"
+  },
+  {
+   "id": "6a5fe8fe",
+   "otisk": "2bd23bdb",
+   "cs": "Uložit obrázek"
+  },
+  {
+   "id": "5e72cab8",
+   "otisk": "aea80133",
+   "cs": "Hledat"
+  },
+  {
+   "id": "463731d1",
+   "otisk": "b82ff741",
+   "cs": "Používá se"
+  },
+  {
+   "id": "ed3441bf",
+   "otisk": "a9a2df40",
+   "cs": "Nastavení"
+  },
+  {
+   "id": "a56e09e5",
+   "otisk": "acd2ffdc",
+   "cs": "Sdílet na Twitteru"
+  },
+  {
+   "id": "28e24bfa",
+   "otisk": "333c3d87",
+   "cs": "Seřadit"
+  },
+  {
+   "id": "db6a2c26",
+   "otisk": "a4f968ad",
+   "cs": "Spustit"
+  },
+  {
+   "id": "70bc222c",
+   "otisk": "0be249fd",
+   "cs": "Používat ukazatel"
+  },
+  {
+   "id": "b4a12cee",
+   "otisk": "c8160108",
+   "cs": "Když při dotyku obrazovky stisknete tlačítko L nebo R, zobrazí se pod prstem ukazatel. Po zvednutí prstu z obrazovky se vybere místo pod ukazatelem."
+  },
+  {
+   "id": "822d5bdd",
+   "otisk": "12c71b0a",
+   "cs": "Používat zadní dotykovou plochu"
+  },
+  {
+   "id": "865df945",
+   "otisk": "e1a7e599",
+   "cs": "Okno"
+  }
+ ]
+}

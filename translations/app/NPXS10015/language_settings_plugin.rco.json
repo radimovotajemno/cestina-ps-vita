@@ -1,0 +1,201 @@
+{
+ "file": "app/NPXS10015/language_settings_plugin.rco",
+ "crc32": "85797029",
+ "strings": [
+  {
+   "id": "393b2b6d",
+   "otisk": "f54f8769",
+   "cs": "Přidat/upravit výraz"
+  },
+  {
+   "id": "331a021d",
+   "otisk": "a873ea9a",
+   "cs": "Přidat výraz"
+  },
+  {
+   "id": "677c5487",
+   "otisk": "4d9ae66f",
+   "cs": "Automatická velká písmena"
+  },
+  {
+   "id": "d9c87bdd",
+   "otisk": "974c8107",
+   "cs": "Aby se změny nastavení projevily, systém ukončí všechny spuštěné aplikace.\nChcete pokračovat?"
+  },
+  {
+   "id": "47611287",
+   "otisk": "97fb760d",
+   "cs": "Vymazat vše"
+  },
+  {
+   "id": "c499b57e",
+   "otisk": "1cbb2ada",
+   "cs": "Vybrané výrazy budou odstraněny."
+  },
+  {
+   "id": "df0385d6",
+   "otisk": "14c98340",
+   "cs": "Zadejte alespoň 2 písmena."
+  },
+  {
+   "id": "55820903",
+   "otisk": "974cfeb7",
+   "cs": "Některé výrazy se nepodařilo odstranit."
+  },
+  {
+   "id": "8c66164b",
+   "otisk": "3c932537",
+   "cs": "Nejsou zde žádné výrazy."
+  },
+  {
+   "id": "95984587",
+   "otisk": "9c061965",
+   "cs": "Další výrazy již nelze přidat."
+  },
+  {
+   "id": "268384dc",
+   "otisk": "c27ea64a",
+   "cs": "Jazyky pro psaní"
+  },
+  {
+   "id": "4e6a9373",
+   "otisk": "0a3d83b8",
+   "cs": "Klávesnice / přidání výrazů"
+  },
+  {
+   "id": "00055f1c",
+   "otisk": "79f509a3",
+   "cs": "Vyberte jazyk (klávesnici) pro psaní textu. Do slovníku můžete také přidat často používané výrazy.\n* U některých jazyků výrazy přidávat nelze."
+  },
+  {
+   "id": "3b761af1",
+   "otisk": "74055737",
+   "cs": "Jazyk"
+  },
+  {
+   "id": "f4a1bece",
+   "otisk": "cff3217b",
+   "cs": "Čínština (zjednodušená)"
+  },
+  {
+   "id": "ccbeaf3d",
+   "otisk": "2d798516",
+   "cs": "Čínština (tradiční, Hongkong)"
+  },
+  {
+   "id": "6821f6f9",
+   "otisk": "4e0ce2e9",
+   "cs": "Čínština (tradiční, Tchaj-wan)"
+  },
+  {
+   "id": "49c27c58",
+   "otisk": "cc4a4df7",
+   "cs": "Němčina"
+  },
+  {
+   "id": "3d6973f3",
+   "otisk": "cc24294c",
+   "cs": "Dánština"
+  },
+  {
+   "id": "9a2e8d18",
+   "otisk": "de52226c",
+   "cs": "Angličtina (Velká Británie)"
+  },
+  {
+   "id": "0ff67b24",
+   "otisk": "8b8ac4e5",
+   "cs": "Angličtina (USA)"
+  },
+  {
+   "id": "a91f9530",
+   "otisk": "9238a58b",
+   "cs": "Španělština"
+  },
+  {
+   "id": "ca92ad66",
+   "otisk": "e2201aa8",
+   "cs": "Finština"
+  },
+  {
+   "id": "513f808d",
+   "otisk": "47765c81",
+   "cs": "Francouzština"
+  },
+  {
+   "id": "13920c03",
+   "otisk": "1d2ef0a3",
+   "cs": "Italština"
+  },
+  {
+   "id": "904c585a",
+   "otisk": "40ca7362",
+   "cs": "Japonština"
+  },
+  {
+   "id": "e8b1b5d7",
+   "otisk": "8890ec09",
+   "cs": "Korejština"
+  },
+  {
+   "id": "b1252afc",
+   "otisk": "2a5f09c3",
+   "cs": "Nizozemština"
+  },
+  {
+   "id": "5de49fac",
+   "otisk": "63f0c87d",
+   "cs": "Norština"
+  },
+  {
+   "id": "66063d05",
+   "otisk": "12b92154",
+   "cs": "Polština"
+  },
+  {
+   "id": "bf8c3fc0",
+   "otisk": "abd7a10f",
+   "cs": "Portugalština (Brazílie)"
+  },
+  {
+   "id": "f7936ab3",
+   "otisk": "b8a6a1f7",
+   "cs": "Portugalština (Portugalsko)"
+  },
+  {
+   "id": "b7343627",
+   "otisk": "526c995c",
+   "cs": "Ruština"
+  },
+  {
+   "id": "c37070ef",
+   "otisk": "724d3d82",
+   "cs": "Švédština"
+  },
+  {
+   "id": "b37f4301",
+   "otisk": "5a7226df",
+   "cs": "Turečtina"
+  },
+  {
+   "id": "a9a8b183",
+   "otisk": "cada09fb",
+   "cs": "Prediktivní psaní"
+  },
+  {
+   "id": "1c0214af",
+   "otisk": "1b9ea843",
+   "cs": "Standardní (QWERTY)"
+  },
+  {
+   "id": "2a656434",
+   "otisk": "61ec6a22",
+   "cs": "Jazyk systému"
+  },
+  {
+   "id": "c36ccb2e",
+   "otisk": "de52226c",
+   "cs": "Čeština (English UK)"
+  }
+ ]
+}

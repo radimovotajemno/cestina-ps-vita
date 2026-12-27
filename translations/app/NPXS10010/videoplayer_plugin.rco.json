@@ -1,0 +1,506 @@
+{
+ "file": "app/NPXS10010/videoplayer_plugin.rco",
+ "crc32": "30475f15",
+ "strings": [
+  {
+   "id": "d7857d27",
+   "otisk": "9523e4eb",
+   "cs": "Připojeno přes mobilní síť.\nNačtení a zobrazení informací může chvíli trvat."
+  },
+  {
+   "id": "b2f3fee8",
+   "otisk": "ceabc35b",
+   "cs": "Usnadnění"
+  },
+  {
+   "id": "9e08779c",
+   "otisk": "75c839b6",
+   "cs": "Pokročilá nastavení"
+  },
+  {
+   "id": "d5f80704",
+   "otisk": "0ae72441",
+   "cs": "Jazyk zvuku"
+  },
+  {
+   "id": "7b35475c",
+   "otisk": "cd91a933",
+   "cs": "Možnosti zvuku"
+  },
+  {
+   "id": "aa2c6d2a",
+   "otisk": "ac3a8b6e",
+   "cs": "Zpět"
+  },
+  {
+   "id": "5bc26d85",
+   "otisk": "fced325a",
+   "cs": "Černá"
+  },
+  {
+   "id": "86faeba1",
+   "otisk": "4fe01423",
+   "cs": "Modrá"
+  },
+  {
+   "id": "15bdf7ad",
+   "otisk": "f2b47440",
+   "cs": "Titulky"
+  },
+  {
+   "id": "d950dc02",
+   "otisk": "91d28f23",
+   "cs": "Barva pozadí"
+  },
+  {
+   "id": "3e0de4ce",
+   "otisk": "8498c6ea",
+   "cs": "Krytí pozadí"
+  },
+  {
+   "id": "28d49eeb",
+   "otisk": "87133be9",
+   "cs": "Barva okna"
+  },
+  {
+   "id": "55449e0c",
+   "otisk": "355f7c20",
+   "cs": "Krytí okna"
+  },
+  {
+   "id": "2532608a",
+   "otisk": "ec5c8b47",
+   "cs": "Znaky"
+  },
+  {
+   "id": "857029e9",
+   "otisk": "5740868d",
+   "cs": "Barva"
+  },
+  {
+   "id": "0173a9ee",
+   "otisk": "7d3654a5",
+   "cs": "Okraje"
+  },
+  {
+   "id": "e11c3727",
+   "otisk": "684e6626",
+   "cs": "Barva okrajů"
+  },
+  {
+   "id": "62a12883",
+   "otisk": "b61ed38e",
+   "cs": "Písmo"
+  },
+  {
+   "id": "3078c004",
+   "otisk": "074c1664",
+   "cs": "Krytí"
+  },
+  {
+   "id": "e33b54c7",
+   "otisk": "6c4d1020",
+   "cs": "Velikost"
+  },
+  {
+   "id": "d0b8eb98",
+   "otisk": "06b9db8a",
+   "cs": "Vtlačené"
+  },
+  {
+   "id": "8099dbda",
+   "otisk": "c4cd25b3",
+   "cs": "Se stínem"
+  },
+  {
+   "id": "e8ed8fc7",
+   "otisk": "48f0bcef",
+   "cs": "Žádné"
+  },
+  {
+   "id": "6461bfda",
+   "otisk": "bb2adeed",
+   "cs": "Vystouplé"
+  },
+  {
+   "id": "7611f335",
+   "otisk": "898adc69",
+   "cs": "Jednolité"
+  },
+  {
+   "id": "bfe9dcff",
+   "otisk": "537f2de5",
+   "cs": "Toto je ukázka textu."
+  },
+  {
+   "id": "9b944c9a",
+   "otisk": "48555193",
+   "cs": "Změnit zařízení"
+  },
+  {
+   "id": "66e4a8c4",
+   "otisk": "534a4d94",
+   "cs": "Kapitola"
+  },
+  {
+   "id": "81b49fd7",
+   "otisk": "002a9128",
+   "cs": "Kapitola %1"
+  },
+  {
+   "id": "af476d60",
+   "otisk": "95d0c8d2",
+   "cs": "Skryté titulky"
+  },
+  {
+   "id": "578760aa",
+   "otisk": "78a63467",
+   "cs": "Nepřetržité přehrávání"
+  },
+  {
+   "id": "5e0779bf",
+   "otisk": "dc042818",
+   "cs": "Azurová"
+  },
+  {
+   "id": "a84e4f78",
+   "otisk": "d27cb70e",
+   "cs": "Výchozí"
+  },
+  {
+   "id": "1fb914d4",
+   "otisk": "5eaeb5a1",
+   "cs": "Metoda odstranění prokládání"
+  },
+  {
+   "id": "ebaa36f5",
+   "otisk": "21749bea",
+   "cs": "Zobrazit skryté titulky podle nastavení obsahu"
+  },
+  {
+   "id": "8bbe7458",
+   "otisk": "2ef4564a",
+   "cs": "Zobrazit titulky podle nastavení obsahu"
+  },
+  {
+   "id": "d42f6008",
+   "otisk": "1e563b75",
+   "cs": "Zadejte přístupový kód, který umožní přenos médií do systému PS TV."
+  },
+  {
+   "id": "a9a4db9a",
+   "otisk": "dca21310",
+   "cs": "Připojení k systému PS TV bylo ztraceno."
+  },
+  {
+   "id": "c21e9549",
+   "otisk": "a7560a8d",
+   "cs": "Přenos videí chráněných autorskými právy nelze provést."
+  },
+  {
+   "id": "aebc67bb",
+   "otisk": "f7d45cad",
+   "cs": "Na této adrese není žádné video."
+  },
+  {
+   "id": "dc27698f",
+   "otisk": "7e65fe1b",
+   "cs": "Není vložena žádná paměťová karta."
+  },
+  {
+   "id": "483f01e4",
+   "otisk": "9ea2c8b3",
+   "cs": "Systém PS TV nelze najít."
+  },
+  {
+   "id": "386afa71",
+   "otisk": "6065ffcf",
+   "cs": "Přístupový kód není správný."
+  },
+  {
+   "id": "f2a45467",
+   "otisk": "4ccacd53",
+   "cs": "Na paměťové kartě není dost volného místa.\nK přehrání tohoto videa musíte uvolnit alespoň %1.\n\nJiná videa však může být možné přehrát."
+  },
+  {
+   "id": "8e752f7f",
+   "otisk": "cd055f59",
+   "cs": "Toto video nelze přehrát."
+  },
+  {
+   "id": "1a14207d",
+   "otisk": "be9a6ecf",
+   "cs": "V systému PS TV se nepodařilo přehrávat."
+  },
+  {
+   "id": "e1ca57ee",
+   "otisk": "2dede604",
+   "cs": "V systému PS TV se nepodařilo přehrávat.\nV systému PS TV se používá aplikace."
+  },
+  {
+   "id": "324089f4",
+   "otisk": "342163f2",
+   "cs": "V systému PS TV se nepodařilo přehrávat.\nAplikace [%1] není v systému PS TV nainstalována."
+  },
+  {
+   "id": "c109825c",
+   "otisk": "cf153737",
+   "cs": "V systému PS TV se nepodařilo přehrávat.\nV systému PS TV musíte zaregistrovat zařízení, které je připojeno k tomuto systému. Na domovské obrazovce systému PS TV spusťte [Správce obsahu] a vyberte zařízení připojené k tomuto systému."
+  },
+  {
+   "id": "4dce4f15",
+   "otisk": "1b563dc8",
+   "cs": "V systému PS TV musíte aktualizovat [%1]."
+  },
+  {
+   "id": "f5e7dc65",
+   "otisk": "b4ee6c51",
+   "cs": "Musíte aktualizovat systémový software systému PS TV."
+  },
+  {
+   "id": "9debe345",
+   "otisk": "41887d12",
+   "cs": "Písmo %1"
+  },
+  {
+   "id": "425703bc",
+   "otisk": "2cd50f76",
+   "cs": "Zelená"
+  },
+  {
+   "id": "0f2ccecf",
+   "otisk": "5dbaa5b6",
+   "cs": "Po 1 minutě"
+  },
+  {
+   "id": "7fa63a55",
+   "otisk": "351920c3",
+   "cs": "Po %1 min"
+  },
+  {
+   "id": "1ead5ac0",
+   "otisk": "f3857e25",
+   "cs": "Po %1 s"
+  },
+  {
+   "id": "729af59f",
+   "otisk": "d03a1792",
+   "cs": "Čínština"
+  },
+  {
+   "id": "49c27c58",
+   "otisk": "cc4a4df7",
+   "cs": "Němčina"
+  },
+  {
+   "id": "3d6973f3",
+   "otisk": "cc24294c",
+   "cs": "Dánština"
+  },
+  {
+   "id": "a7e3318f",
+   "otisk": "2809e047",
+   "cs": "Angličtina"
+  },
+  {
+   "id": "a91f9530",
+   "otisk": "9238a58b",
+   "cs": "Španělština"
+  },
+  {
+   "id": "ca92ad66",
+   "otisk": "e2201aa8",
+   "cs": "Finština"
+  },
+  {
+   "id": "513f808d",
+   "otisk": "47765c81",
+   "cs": "Francouzština"
+  },
+  {
+   "id": "13920c03",
+   "otisk": "1d2ef0a3",
+   "cs": "Italština"
+  },
+  {
+   "id": "904c585a",
+   "otisk": "40ca7362",
+   "cs": "Japonština"
+  },
+  {
+   "id": "e8b1b5d7",
+   "otisk": "8890ec09",
+   "cs": "Korejština"
+  },
+  {
+   "id": "b1252afc",
+   "otisk": "2a5f09c3",
+   "cs": "Nizozemština"
+  },
+  {
+   "id": "5de49fac",
+   "otisk": "63f0c87d",
+   "cs": "Norština"
+  },
+  {
+   "id": "66063d05",
+   "otisk": "12b92154",
+   "cs": "Polština"
+  },
+  {
+   "id": "be0b69e3",
+   "otisk": "81d7a298",
+   "cs": "Portugalština"
+  },
+  {
+   "id": "b7343627",
+   "otisk": "526c995c",
+   "cs": "Ruština"
+  },
+  {
+   "id": "c37070ef",
+   "otisk": "724d3d82",
+   "cs": "Švédština"
+  },
+  {
+   "id": "b37f4301",
+   "otisk": "5a7226df",
+   "cs": "Turečtina"
+  },
+  {
+   "id": "5dc21f5a",
+   "otisk": "3f239106",
+   "cs": "Levý"
+  },
+  {
+   "id": "0b76e8c3",
+   "otisk": "06c68d3d",
+   "cs": "Levý + pravý"
+  },
+  {
+   "id": "22595488",
+   "otisk": "9f3dc370",
+   "cs": "Purpurová"
+  },
+  {
+   "id": "1c7684a3",
+   "otisk": "73428e18",
+   "cs": "Můj preferovaný jazyk"
+  },
+  {
+   "id": "ce595929",
+   "otisk": "8d3a16f6",
+   "cs": "Normální"
+  },
+  {
+   "id": "3d5e5125",
+   "otisk": "fc4343ca",
+   "cs": "Vypnuto"
+  },
+  {
+   "id": "f473727a",
+   "otisk": "07934ec4",
+   "cs": "Původní"
+  },
+  {
+   "id": "67e1be95",
+   "otisk": "758d0b7b",
+   "cs": "V systému PS TV se přehrávají média."
+  },
+  {
+   "id": "66bc6045",
+   "otisk": "5f87e82e",
+   "cs": "Červená"
+  },
+  {
+   "id": "08b7064e",
+   "otisk": "2a7ab582",
+   "cs": "Opakovat"
+  },
+  {
+   "id": "4bb61938",
+   "otisk": "a8dd2060",
+   "cs": "Resetovat"
+  },
+  {
+   "id": "1b68ec69",
+   "otisk": "e2074ad5",
+   "cs": "Pravý"
+  },
+  {
+   "id": "16de26d8",
+   "otisk": "f1623d55",
+   "cs": "Hledání scén"
+  },
+  {
+   "id": "74fcf758",
+   "otisk": "f257c002",
+   "cs": "Režim obrazovky"
+  },
+  {
+   "id": "ed3441bf",
+   "otisk": "a9a2df40",
+   "cs": "Nastavení"
+  },
+  {
+   "id": "cea7ad12",
+   "otisk": "270bf578",
+   "cs": "Zobrazit skryté titulky"
+  },
+  {
+   "id": "b682ce77",
+   "otisk": "371b6602",
+   "cs": "Přeskakovat tlačítky L/R"
+  },
+  {
+   "id": "ae286f4b",
+   "otisk": "44be9b9b",
+   "cs": "Jazyk titulků"
+  },
+  {
+   "id": "d1149344",
+   "otisk": "46b8b7ac",
+   "cs": "Nastavení titulků"
+  },
+  {
+   "id": "d3d00fd5",
+   "otisk": "cca07fab",
+   "cs": "K provedení této operace se ukončí následující aplikace, která se používá v systému PS TV.\nChcete pokračovat?"
+  },
+  {
+   "id": "e1e9cdfa",
+   "otisk": "8f739ef9",
+   "cs": "Typ %1"
+  },
+  {
+   "id": "b48942be",
+   "otisk": "cc81fef2",
+   "cs": "%1 s"
+  },
+  {
+   "id": "5797cb84",
+   "otisk": "0181982d",
+   "cs": "Pokud video neobsahuje váš preferovaný jazyk, přehrávání začne v dostupném jazyce."
+  },
+  {
+   "id": "b56afa79",
+   "otisk": "cdf49275",
+   "cs": "Hlasitost"
+  },
+  {
+   "id": "be354161",
+   "otisk": "87adb562",
+   "cs": "Bílá"
+  },
+  {
+   "id": "5f4c6b21",
+   "otisk": "f7f329d1",
+   "cs": "Žlutá"
+  },
+  {
+   "id": "79499dc9",
+   "otisk": "587e2c72",
+   "cs": "Přiblížení"
+  }
+ ]
+}

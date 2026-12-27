@@ -1,0 +1,161 @@
+{
+ "file": "app/NPXS10072/email_edit_preview_plugin.rco",
+ "crc32": "f4470469",
+ "strings": [
+  {
+   "id": "50bd1388",
+   "otisk": "d41d6034",
+   "cs": "Přidat k existujícímu kontaktu"
+  },
+  {
+   "id": "d5d93582",
+   "otisk": "cbc317b0",
+   "cs": "Přidat nový kontakt"
+  },
+  {
+   "id": "e41f01d3",
+   "otisk": "1d619cb7",
+   "cs": "skrytá kopie"
+  },
+  {
+   "id": "61730501",
+   "otisk": "53569d2f",
+   "cs": "* Některé soubory se nepodařilo přijmout."
+  },
+  {
+   "id": "1ce75e80",
+   "otisk": "b125befd",
+   "cs": "kopie"
+  },
+  {
+   "id": "a816e28d",
+   "otisk": "ac538eea",
+   "cs": "Vytvořit zprávu"
+  },
+  {
+   "id": "5dbf3ba7",
+   "otisk": "a9370261",
+   "cs": "Vytvořit zprávu v aplikaci E-mail"
+  },
+  {
+   "id": "ae4ad722",
+   "otisk": "d461051a",
+   "cs": "Tato zpráva bude odstraněna."
+  },
+  {
+   "id": "f63e3fa4",
+   "otisk": "387f812a",
+   "cs": "Neukládat"
+  },
+  {
+   "id": "72381ba8",
+   "otisk": "cca66531",
+   "cs": "E-mail"
+  },
+  {
+   "id": "3ffe70a6",
+   "otisk": "0b4921d3",
+   "cs": "Tuto zprávu se nepodařilo odstranit."
+  },
+  {
+   "id": "f2eb0383",
+   "otisk": "2fa30018",
+   "cs": "Všechny informace nelze zobrazit.\nZpráva je příliš velká."
+  },
+  {
+   "id": "2c0753da",
+   "otisk": "87d06bd0",
+   "cs": "Zadaný údaj není správný.\nZkontrolujte, zda jste zadali správnou e-mailovou adresu."
+  },
+  {
+   "id": "9a7fba71",
+   "otisk": "39a08105",
+   "cs": "Maximální počet souborů, které lze ke zprávě připojit: %1."
+  },
+  {
+   "id": "83c60fd3",
+   "otisk": "6bd9c695",
+   "cs": "Přiložený soubor je příliš velký."
+  },
+  {
+   "id": "29cce1fb",
+   "otisk": "9634e8be",
+   "cs": "Uložení se nezdařilo."
+  },
+  {
+   "id": "37b4d36a",
+   "otisk": "d533430b",
+   "cs": "Tento soubor není s tímto systémem kompatibilní."
+  },
+  {
+   "id": "d0bba1d9",
+   "otisk": "31194bde",
+   "cs": "Přeposlat"
+  },
+  {
+   "id": "20b1c88f",
+   "otisk": "f4b7785b",
+   "cs": "Od"
+  },
+  {
+   "id": "c05dfe5e",
+   "otisk": "a75d6196",
+   "cs": "Tato zpráva bude přesunuta do složky [Doručená pošta].\nChcete pokračovat?"
+  },
+  {
+   "id": "73692411",
+   "otisk": "1e1ac19a",
+   "cs": "%1, %2 píše:"
+  },
+  {
+   "id": "fec640dc",
+   "otisk": "013d9697",
+   "cs": "Odpovědět"
+  },
+  {
+   "id": "efbc339f",
+   "otisk": "67e2973e",
+   "cs": "Odpovědět všem"
+  },
+  {
+   "id": "c931136d",
+   "otisk": "8359998a",
+   "cs": "Chcete vytvářenou zprávu uložit?"
+  },
+  {
+   "id": "76f76fbd",
+   "otisk": "6667ee34",
+   "cs": "Uložit"
+  },
+  {
+   "id": "626b14ca",
+   "otisk": "7cce92c6",
+   "cs": "Ukládání...\nČekejte prosím."
+  },
+  {
+   "id": "9e1d4c2f",
+   "otisk": "0dd84152",
+   "cs": "Vybrat obrázek"
+  },
+  {
+   "id": "b01f80f4",
+   "otisk": "c98f3fa1",
+   "cs": "Předmět"
+  },
+  {
+   "id": "2fe762b7",
+   "otisk": "5d8aef82",
+   "cs": "Vyfotit"
+  },
+  {
+   "id": "c81dd9fd",
+   "otisk": "4fa3cf06",
+   "cs": "Komu"
+  },
+  {
+   "id": "e5a12602",
+   "otisk": "8a862158",
+   "cs": "Zobrazit"
+  }
+ ]
+}

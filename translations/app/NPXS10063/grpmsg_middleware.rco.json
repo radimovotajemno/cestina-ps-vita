@@ -1,0 +1,36 @@
+{
+ "file": "app/NPXS10063/grpmsg_middleware.rco",
+ "crc32": "38cf5d1b",
+ "strings": [
+  {
+   "id": "6ee6b766",
+   "otisk": "a2e122f6",
+   "cs": "Máte pozvánku od uživatele %1."
+  },
+  {
+   "id": "f38729be",
+   "otisk": "b904868c",
+   "cs": "[Zprávy] je aplikace k posílání a přijímání zpráv mezi hráči, kteří používají síť PlayStation™Network.\nChcete-li zprávy přijímat automaticky, nastavte v části [Nastavení] interval přijímání od 15 minut do 1 hodiny."
+  },
+  {
+   "id": "81fd65ce",
+   "otisk": "32fdfaf9",
+   "cs": "Nyní můžete používat [Zprávy]"
+  },
+  {
+   "id": "383c9b4d",
+   "otisk": "5e17c206",
+   "cs": "Máte nové zprávy."
+  },
+  {
+   "id": "c23afdb4",
+   "otisk": "fcd36546",
+   "cs": "Máte pozvánku do party od uživatele %1."
+  },
+  {
+   "id": "948ce822",
+   "otisk": "0d41e746",
+   "cs": "Tento systém"
+  }
+ ]
+}

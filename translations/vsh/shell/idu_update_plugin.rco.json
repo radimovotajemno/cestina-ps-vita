@@ -1,0 +1,36 @@
+{
+ "file": "vsh/shell/idu_update_plugin.rco",
+ "crc32": "3c7f1ed9",
+ "strings": [
+  {
+   "id": "837105f3",
+   "otisk": "d33d4126",
+   "cs": "Kopírování...\nPo dokončení kopírování se tento systém automaticky restartuje a nainstaluje nový systémový software."
+  },
+  {
+   "id": "bdb92a3b",
+   "otisk": "9798d7d0",
+   "cs": "Stahování...\nPo dokončení stahování se tento systém automaticky restartuje a nainstaluje nový systémový software."
+  },
+  {
+   "id": "1f2827c8",
+   "otisk": "19f4c437",
+   "cs": "Zbývá %1 min"
+  },
+  {
+   "id": "95954687",
+   "otisk": "ba0fbc91",
+   "cs": "Zbývá %1 s"
+  },
+  {
+   "id": "7f8f9dbc",
+   "otisk": "d6ceb681",
+   "cs": "Aktualizace systému"
+  },
+  {
+   "id": "632b6733",
+   "otisk": "75b3e91e",
+   "cs": "Čekejte prosím..."
+  }
+ ]
+}

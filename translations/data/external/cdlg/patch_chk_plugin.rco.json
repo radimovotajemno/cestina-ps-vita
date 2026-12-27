@@ -1,0 +1,96 @@
+{
+ "file": "data/external/cdlg/patch_chk_plugin.rco",
+ "crc32": "a2739493",
+ "strings": [
+  {
+   "id": "92d8479c",
+   "otisk": "095bf745",
+   "cs": "Je k dispozici nová verze aplikace."
+  },
+  {
+   "id": "3b975349",
+   "otisk": "3e182652",
+   "cs": "Je k dispozici nová verze aplikace.\nMusíte se vrátit na obrazovku LiveArea™ a aplikaci aktualizovat.\nAktualizujete ji pomocí ikony aktualizace na obrazovce LiveArea™."
+  },
+  {
+   "id": "a7ca1358",
+   "otisk": "763b1035",
+   "cs": "Nejnovější verze aplikace je již nainstalována."
+  },
+  {
+   "id": "9db77422",
+   "otisk": "7c7fc76f",
+   "cs": "Stahování aktualizace aplikace...\nPrůběh stahování můžete sledovat v seznamu oznámení."
+  },
+  {
+   "id": "e575fefd",
+   "otisk": "ee711094",
+   "cs": "Pokračovat"
+  },
+  {
+   "id": "a3c8ea77",
+   "otisk": "a35eb0d1",
+   "cs": "Stáhnout"
+  },
+  {
+   "id": "16c20204",
+   "otisk": "cda48642",
+   "cs": "Stahování aktualizace aplikace...\nPo dokončení stahování se musíte vrátit na obrazovku LiveArea™ a aplikaci aktualizovat.\nAktualizujete ji pomocí ikony aktualizace na obrazovce LiveArea™."
+  },
+  {
+   "id": "162e8f16",
+   "otisk": "07108f3f",
+   "cs": "Stažení se nezdařilo.\nNyní nelze stahovat nic dalšího. Chvíli počkejte a zkuste to znovu."
+  },
+  {
+   "id": "14cae26f",
+   "otisk": "22118e3c",
+   "cs": "Stažení se nezdařilo.\nNa paměťové kartě není dost volného místa. Uvolněte na ní alespoň %1 a zkuste to znovu."
+  },
+  {
+   "id": "45cef25c",
+   "otisk": "1f104673",
+   "cs": "Není vložena žádná karta PS Vita."
+  },
+  {
+   "id": "dc27698f",
+   "otisk": "7e65fe1b",
+   "cs": "Není vložena žádná paměťová karta."
+  },
+  {
+   "id": "26fcb046",
+   "otisk": "64b6a966",
+   "cs": "Nejprve musíte ukončit spuštěnou hru."
+  },
+  {
+   "id": "9354dfa7",
+   "otisk": "4ff4753d",
+   "cs": "Zkusit znovu"
+  },
+  {
+   "id": "db6a2c26",
+   "otisk": "a4f968ad",
+   "cs": "Spustit"
+  },
+  {
+   "id": "ac710a16",
+   "otisk": "dcd6c270",
+   "cs": "K aktualizaci této aplikace je nutná aktualizace systémového softwaru. Chcete aktualizaci aplikace zrušit a aktualizovat systémový software?"
+  },
+  {
+   "id": "382b7c4e",
+   "otisk": "25607ad4",
+   "cs": "Aktualizace této aplikace byla stažena.\nChcete aplikaci ukončit a provést aktualizaci?"
+  },
+  {
+   "id": "c7a9ef77",
+   "otisk": "a6501524",
+   "cs": "Aktualizovat"
+  },
+  {
+   "id": "ec28b1fe",
+   "otisk": "0c544fab",
+   "cs": "Verze %1"
+  }
+ ]
+}

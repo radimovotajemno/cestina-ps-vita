@@ -1,0 +1,236 @@
+{
+ "file": "app/NPXS10015/peripherals_settings_plugin.rco",
+ "crc32": "ff0f787c",
+ "strings": [
+  {
+   "id": "30f360f5",
+   "otisk": "5cc4bc66",
+   "cs": "Zařízení"
+  },
+  {
+   "id": "be4f2280",
+   "otisk": "2f5d4925",
+   "cs": "Dálkový ovladač BD je zaregistrován."
+  },
+  {
+   "id": "011143cb",
+   "otisk": "35a6c626",
+   "cs": "Zařízení Bluetooth®"
+  },
+  {
+   "id": "3c69b862",
+   "otisk": "9262af1a",
+   "cs": "Číslo ovladače"
+  },
+  {
+   "id": "80d7c033",
+   "otisk": "8a28ed0e",
+   "cs": "Povolit vibrace"
+  },
+  {
+   "id": "165439c8",
+   "otisk": "dde573a2",
+   "cs": "K zařízení Bluetooth® se nepodařilo připojit."
+  },
+  {
+   "id": "240a5f0a",
+   "otisk": "2c447dd3",
+   "cs": "K zařízení Bluetooth® se nepodařilo připojit.\nMaximální počet uložených zařízení Bluetooth® v tomto systému: %1."
+  },
+  {
+   "id": "2643fd75",
+   "otisk": "f2380aa6",
+   "cs": "K zařízení Bluetooth® se nepodařilo připojit v časovém limitu."
+  },
+  {
+   "id": "6d350b5e",
+   "otisk": "7d25182e",
+   "cs": "Nenalezen žádný profil podporovaný tímto systémem."
+  },
+  {
+   "id": "ec65cf7e",
+   "otisk": "2233ff5e",
+   "cs": "Klíč možná není správný nebo zařízení Bluetooth® připojení zrušilo."
+  },
+  {
+   "id": "fed36c76",
+   "otisk": "723c68fd",
+   "cs": "Externí klávesnice"
+  },
+  {
+   "id": "578c16b2",
+   "otisk": "f11240bd",
+   "cs": "Vysoká"
+  },
+  {
+   "id": "16183601",
+   "otisk": "d07261f1",
+   "cs": "Opakování klávesy (prodleva)"
+  },
+  {
+   "id": "fcb7cc95",
+   "otisk": "f725d4be",
+   "cs": "Opakování klávesy (rychlost)"
+  },
+  {
+   "id": "f4a1bece",
+   "otisk": "cff3217b",
+   "cs": "Čínština (zjednodušená)"
+  },
+  {
+   "id": "a14ba7b6",
+   "otisk": "789eec64",
+   "cs": "Čínština (tradiční)"
+  },
+  {
+   "id": "76608672",
+   "otisk": "474dcedd",
+   "cs": "Němčina (Švýcarsko)"
+  },
+  {
+   "id": "cab4b20f",
+   "otisk": "668214a5",
+   "cs": "Němčina (Německo)"
+  },
+  {
+   "id": "3d6973f3",
+   "otisk": "cc24294c",
+   "cs": "Dánština"
+  },
+  {
+   "id": "9a2e8d18",
+   "otisk": "de52226c",
+   "cs": "Angličtina (Velká Británie)"
+  },
+  {
+   "id": "0ff67b24",
+   "otisk": "8b8ac4e5",
+   "cs": "Angličtina (USA)"
+  },
+  {
+   "id": "a91f9530",
+   "otisk": "9238a58b",
+   "cs": "Španělština"
+  },
+  {
+   "id": "ca92ad66",
+   "otisk": "e2201aa8",
+   "cs": "Finština"
+  },
+  {
+   "id": "b5c2a2c6",
+   "otisk": "3257a0dd",
+   "cs": "Francouzština (Belgie)"
+  },
+  {
+   "id": "144abd08",
+   "otisk": "e29d9fe0",
+   "cs": "Francouzština (Kanada)"
+  },
+  {
+   "id": "2198e89c",
+   "otisk": "f14e2b6b",
+   "cs": "Francouzština (Švýcarsko)"
+  },
+  {
+   "id": "62e6fe16",
+   "otisk": "b6f43bad",
+   "cs": "Francouzština (Francie)"
+  },
+  {
+   "id": "13920c03",
+   "otisk": "1d2ef0a3",
+   "cs": "Italština"
+  },
+  {
+   "id": "904c585a",
+   "otisk": "40ca7362",
+   "cs": "Japonština"
+  },
+  {
+   "id": "e8b1b5d7",
+   "otisk": "8890ec09",
+   "cs": "Korejština"
+  },
+  {
+   "id": "b1252afc",
+   "otisk": "2a5f09c3",
+   "cs": "Nizozemština"
+  },
+  {
+   "id": "5de49fac",
+   "otisk": "63f0c87d",
+   "cs": "Norština"
+  },
+  {
+   "id": "66063d05",
+   "otisk": "12b92154",
+   "cs": "Polština"
+  },
+  {
+   "id": "bf8c3fc0",
+   "otisk": "abd7a10f",
+   "cs": "Portugalština (Brazílie)"
+  },
+  {
+   "id": "f7936ab3",
+   "otisk": "b8a6a1f7",
+   "cs": "Portugalština (Portugalsko)"
+  },
+  {
+   "id": "b7343627",
+   "otisk": "526c995c",
+   "cs": "Ruština"
+  },
+  {
+   "id": "c37070ef",
+   "otisk": "724d3d82",
+   "cs": "Švédština"
+  },
+  {
+   "id": "b37f4301",
+   "otisk": "5a7226df",
+   "cs": "Turečtina"
+  },
+  {
+   "id": "75336dd3",
+   "otisk": "8b7b615f",
+   "cs": "Dlouhá"
+  },
+  {
+   "id": "7b96d4ba",
+   "otisk": "8d3a16f6",
+   "cs": "Normální"
+  },
+  {
+   "id": "5234d79e",
+   "otisk": "350869c9",
+   "cs": "Registrovat dálkový ovladač BD"
+  },
+  {
+   "id": "cd9dda5c",
+   "otisk": "94e33801",
+   "cs": "Na dálkovém ovladači BD podržte tlačítka START a ENTER a uvolněte je, až se obrazovka změní."
+  },
+  {
+   "id": "a87f6dd5",
+   "otisk": "0f5b3caf",
+   "cs": "Krátká"
+  },
+  {
+   "id": "402a26e3",
+   "otisk": "d5dfc77a",
+   "cs": "Nízká"
+  },
+  {
+   "id": "8703cc21",
+   "otisk": "eff1fe1d",
+   "cs": "Typ"
+  },
+  {
+   "id": "942a6e2d",
+   "otisk": "dea06912",
+   "cs": "Bezdrátové ovladače"
+  }
+ ]
+}

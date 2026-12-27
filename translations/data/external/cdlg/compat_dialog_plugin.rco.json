@@ -1,0 +1,356 @@
+{
+ "file": "data/external/cdlg/compat_dialog_plugin.rco",
+ "crc32": "7507f705",
+ "strings": [
+  {
+   "id": "807affa5",
+   "otisk": "81c70b24",
+   "cs": "Analogový režim"
+  },
+  {
+   "id": "56b19917",
+   "otisk": "a68a8c16",
+   "cs": "Pokud používaný software nepodporuje [Analogový režim], vyberte [Digitální režim]."
+  },
+  {
+   "id": "b5269f1a",
+   "otisk": "a3bb3cb1",
+   "cs": "Přiřadit tlačítka"
+  },
+  {
+   "id": "ddf1d410",
+   "otisk": "ab504a93",
+   "cs": "Přiřadit ovladače"
+  },
+  {
+   "id": "f3004fc0",
+   "otisk": "1bb480b9",
+   "cs": "Přiřadit levou páčku"
+  },
+  {
+   "id": "813ca46c",
+   "otisk": "8756f010",
+   "cs": "Přiřadit zadní dotykovou plochu"
+  },
+  {
+   "id": "4c8e569b",
+   "otisk": "5152433d",
+   "cs": "Čtyři oblasti zadní dotykové plochy můžete používat stejně jako tlačítka L1/R1/L2/R2/L3/R3 na ovladači systému PlayStation®.\nVyberte oblast, kterou chcete používat jako tlačítko."
+  },
+  {
+   "id": "01c0f9d7",
+   "otisk": "a83742ef",
+   "cs": "Čtyři rohy dotykové obrazovky můžete používat stejně jako tlačítka na ovladači systému PlayStation®.\nVyberte roh, který chcete používat jako tlačítko."
+  },
+  {
+   "id": "d0adbd4f",
+   "otisk": "d7254e65",
+   "cs": "Přiřadit dotykovou obrazovku"
+  },
+  {
+   "id": "4e12e3e6",
+   "otisk": "3b5ade0b",
+   "cs": "Čtyři rohy dotykové obrazovky můžete používat stejně jako tlačítka v systému PSP™.\nVyberte roh, který chcete používat jako tlačítko."
+  },
+  {
+   "id": "3130943e",
+   "otisk": "769f1f83",
+   "cs": "Bilineární filtrování"
+  },
+  {
+   "id": "57259912",
+   "otisk": "2577bb44",
+   "cs": "Fotoaparát"
+  },
+  {
+   "id": "1fc6848d",
+   "otisk": "1273ffa4",
+   "cs": "Vymazat"
+  },
+  {
+   "id": "68ce9945",
+   "otisk": "235c935f",
+   "cs": "Barevný prostor (systém PSP™)"
+  },
+  {
+   "id": "a26e369d",
+   "otisk": "90726f74",
+   "cs": "Nastavení ovladače"
+  },
+  {
+   "id": "e64a01ab",
+   "otisk": "ac37b759",
+   "cs": "Tlačítka tohoto systému můžete používat stejně jako tlačítka ovladače systému PlayStation®. Místo tlačítek L2/R2/L3/R3 můžete používat také zadní dotykovou plochu."
+  },
+  {
+   "id": "c8de6122",
+   "otisk": "1db82ccd",
+   "cs": "Ovladač %1"
+  },
+  {
+   "id": "1c6965d1",
+   "otisk": "4c87fb76",
+   "cs": "Vlastní"
+  },
+  {
+   "id": "2bd67d6b",
+   "otisk": "0e6d3163",
+   "cs": "Skladby, obrázky a videa vytvořené softwarem PSP™Game se ukládají na paměťovou kartu jako data pro veškerý software PSP™Game. Pokud toto nastavení zapnete, všechen takový obsah se při každém spuštění softwaru PSP™Game odstraní.\n* Skladby, obrázky a videa uložené v aplikacích [Hudba], [Fotky] a [Videa] se neodstraní."
+  },
+  {
+   "id": "04ff556d",
+   "otisk": "d61c9666",
+   "cs": "Odstraňovat uložený obsah PSP™Game"
+  },
+  {
+   "id": "efd60057",
+   "otisk": "5dd710fc",
+   "cs": "Tato uložená data budou odstraněna."
+  },
+  {
+   "id": "ab8ab88d",
+   "otisk": "2c0bfc84",
+   "cs": "Digitální režim"
+  },
+  {
+   "id": "8cd2bced",
+   "otisk": "e1c830b1",
+   "cs": "Rychlost načítání disku"
+  },
+  {
+   "id": "fc100be4",
+   "otisk": "2fad3060",
+   "cs": "U některých her nemusí být účinek této funkce patrný nebo nemusí být rychlé načítání disku podporováno. V tom případě vyberte [Normální]."
+  },
+  {
+   "id": "a9f8d581",
+   "otisk": "b3cbec70",
+   "cs": "Nepoužívat"
+  },
+  {
+   "id": "73f8b20b",
+   "otisk": "d1caca5d",
+   "cs": "Tato uložená data se nepodařilo odstranit."
+  },
+  {
+   "id": "20932ba7",
+   "otisk": "11f168a1",
+   "cs": "Tato uložená data se nepodařilo importovat."
+  },
+  {
+   "id": "c1dd3600",
+   "otisk": "0a54baba",
+   "cs": "K paměťové kartě nelze získat přístup."
+  },
+  {
+   "id": "073b4655",
+   "otisk": "51e05ae1",
+   "cs": "Použití této aplikace není povoleno kvůli rodičovské kontrole."
+  },
+  {
+   "id": "832192af",
+   "otisk": "d8dba428",
+   "cs": "Na virtuální paměťové kartě nejsou volné bloky."
+  },
+  {
+   "id": "70df988c",
+   "otisk": "eb531cc1",
+   "cs": "Virtuální paměťová karta je poškozena."
+  },
+  {
+   "id": "18fffc08",
+   "otisk": "01aa71eb",
+   "cs": "K virtuální paměťové kartě nelze získat přístup."
+  },
+  {
+   "id": "578c16b2",
+   "otisk": "f11240bd",
+   "cs": "Vysoká"
+  },
+  {
+   "id": "d0ef1f82",
+   "otisk": "094ddb74",
+   "cs": "Přední"
+  },
+  {
+   "id": "138bcf83",
+   "otisk": "f7ad8cbe",
+   "cs": "Plný"
+  },
+  {
+   "id": "667dd236",
+   "otisk": "b0eedda6",
+   "cs": "Tip"
+  },
+  {
+   "id": "46394767",
+   "otisk": "a275e021",
+   "cs": "Když při hraní softwaru ve formátu PlayStation® podržíte tlačítko PS, zobrazí se rychlá nabídka, kde můžete změnit [Nastavení]."
+  },
+  {
+   "id": "ae65c7cd",
+   "otisk": "13d1cb0e",
+   "cs": "Když při hraní softwaru PSP™Game podržíte tlačítko PS, zobrazí se rychlá nabídka, kde můžete změnit [Nastavení]."
+  },
+  {
+   "id": "6da73638",
+   "otisk": "3ed2f5b8",
+   "cs": "Importovat"
+  },
+  {
+   "id": "c576277b",
+   "otisk": "5e193209",
+   "cs": "Zachovat proporce"
+  },
+  {
+   "id": "e7c17e0b",
+   "otisk": "1172e150",
+   "cs": "Správa paměťových karet"
+  },
+  {
+   "id": "d65f6e3d",
+   "otisk": "0aff0183",
+   "cs": "Tato paměťová karta je nyní ve slotu %1."
+  },
+  {
+   "id": "ce595929",
+   "otisk": "8d3a16f6",
+   "cs": "Normální"
+  },
+  {
+   "id": "f35d0e8d",
+   "otisk": "73713ee5",
+   "cs": "V analogovém režimu jsou tlačítka přiřazená levé páčce vypnuta."
+  },
+  {
+   "id": "dd63221b",
+   "otisk": "db1ef66e",
+   "cs": "V analogovém režimu jsou tlačítka přiřazená levé a pravé páčce vypnuta."
+  },
+  {
+   "id": "7b96d4ba",
+   "otisk": "8d3a16f6",
+   "cs": "Normální"
+  },
+  {
+   "id": "f473727a",
+   "otisk": "07934ec4",
+   "cs": "Původní"
+  },
+  {
+   "id": "ade270bf",
+   "otisk": "cc34979c",
+   "cs": "Další nastavení"
+  },
+  {
+   "id": "70f4dd92",
+   "otisk": "ba20e6e9",
+   "cs": "Zadní"
+  },
+  {
+   "id": "6dd415c7",
+   "otisk": "dc1afd0e",
+   "cs": "Resetovat hru"
+  },
+  {
+   "id": "39539a5b",
+   "otisk": "cf703de8",
+   "cs": "Hra bude resetována."
+  },
+  {
+   "id": "e09da907",
+   "otisk": "dc2eeb35",
+   "cs": "Aktuální hra se resetuje a spustí se disk %1."
+  },
+  {
+   "id": "22bafa9f",
+   "otisk": "de3c737b",
+   "cs": "Pravá páčka"
+  },
+  {
+   "id": "a797d183",
+   "otisk": "52089903",
+   "cs": "Chcete tento snímek obrazovky uložit na paměťovou kartu?"
+  },
+  {
+   "id": "626b14ca",
+   "otisk": "7cce92c6",
+   "cs": "Ukládání...\nČekejte prosím."
+  },
+  {
+   "id": "74fcf758",
+   "otisk": "f257c002",
+   "cs": "Režim obrazovky"
+  },
+  {
+   "id": "7189b694",
+   "otisk": "5b10d649",
+   "cs": "Snímek obrazovky"
+  },
+  {
+   "id": "7ed714ec",
+   "otisk": "b91eefb4",
+   "cs": "Vyberte tlačítko."
+  },
+  {
+   "id": "2bb38947",
+   "otisk": "4b7cae9e",
+   "cs": "Aktuální disk je disk %1.\nVyberte disk, který chcete použít po resetování hry."
+  },
+  {
+   "id": "2d5d9886",
+   "otisk": "0150b598",
+   "cs": "Aktuální disk je disk %1.\nVyberte disk, na který chcete přepnout."
+  },
+  {
+   "id": "745920f7",
+   "otisk": "ba594141",
+   "cs": "Přepne se na disk %1.\nPokud vás k výměně disku nevyzvala hra, možná nebudete moci pokračovat ve hraní.\nChcete pokračovat?"
+  },
+  {
+   "id": "ed3441bf",
+   "otisk": "a9a2df40",
+   "cs": "Nastavení"
+  },
+  {
+   "id": "9918811e",
+   "otisk": "1f4e3b76",
+   "cs": "Standardní"
+  },
+  {
+   "id": "90ca9620",
+   "otisk": "e8a833c1",
+   "cs": "Vyměnit disk"
+  },
+  {
+   "id": "c9fbaea6",
+   "otisk": "93cb3c2f",
+   "cs": "Disk nelze vyměnit.\nHra vás k výměně disku nevyzvala. Chcete-li spustit hru na jiném disku, vyberte [Resetovat hru]."
+  },
+  {
+   "id": "dc48bdf1",
+   "otisk": "544bd007",
+   "cs": "Disk nelze vyměnit.\nChcete-li spustit hru na jiném disku, vyberte [Resetovat hru]."
+  },
+  {
+   "id": "ba0fb414",
+   "otisk": "eacf880f",
+   "cs": "Přepnout režim"
+  },
+  {
+   "id": "5da6ca98",
+   "otisk": "a426da85",
+   "cs": "Chcete tato uložená data přepsat?"
+  },
+  {
+   "id": "20dbdbc4",
+   "otisk": "4e8345d2",
+   "cs": "Úprava hlasitosti"
+  },
+  {
+   "id": "79499dc9",
+   "otisk": "587e2c72",
+   "cs": "Přiblížení"
+  }
+ ]
+}

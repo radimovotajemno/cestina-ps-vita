@@ -1,0 +1,26 @@
+{
+ "file": "app/NPXS10015/security_settings_plugin.rco",
+ "crc32": "3c57db05",
+ "strings": [
+  {
+   "id": "dc0179bc",
+   "otisk": "615d267f",
+   "cs": "Změnit přístupový kód"
+  },
+  {
+   "id": "ae5236d0",
+   "otisk": "d44d6f73",
+   "cs": "Zabezpečení"
+  },
+  {
+   "id": "60a3a441",
+   "otisk": "50a2d5af",
+   "cs": "Při odemykání vyžadovat kód"
+  },
+  {
+   "id": "b353b7d9",
+   "otisk": "2abef96a",
+   "cs": "Zámek obrazovky"
+  }
+ ]
+}

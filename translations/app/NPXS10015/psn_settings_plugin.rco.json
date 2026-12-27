@@ -1,0 +1,786 @@
+{
+ "file": "app/NPXS10015/psn_settings_plugin.rco",
+ "crc32": "1756993e",
+ "strings": [
+  {
+   "id": "0907fabd",
+   "otisk": "45aa7130",
+   "cs": "O mně"
+  },
+  {
+   "id": "948b73a1",
+   "otisk": "e40c0357",
+   "cs": "Hodnocení a rodičovská kontrola"
+  },
+  {
+   "id": "1723102f",
+   "otisk": "65168d1b",
+   "cs": "Kontaktujte nás"
+  },
+  {
+   "id": "ac29b742",
+   "otisk": "9be24155",
+   "cs": "Přijmout"
+  },
+  {
+   "id": "59d72900",
+   "otisk": "4cf58000",
+   "cs": "Informace o účtu"
+  },
+  {
+   "id": "f68a82f9",
+   "otisk": "f4475a6c",
+   "cs": "Aktivovat"
+  },
+  {
+   "id": "d51567f8",
+   "otisk": "114dbbb6",
+   "cs": "Aktivace dokončena."
+  },
+  {
+   "id": "014471bd",
+   "otisk": "f7ca42ae",
+   "cs": "Aktivace...\nČekejte prosím."
+  },
+  {
+   "id": "d2344581",
+   "otisk": "c3a92ef7",
+   "cs": "Aktivity jsou záznamy o tom, co jste dělali na produktech PlayStation® (například dokončené úrovně her, získané trofeje a zakoupené produkty)."
+  },
+  {
+   "id": "3d817fc0",
+   "otisk": "9aae674b",
+   "cs": "Ulice a číslo 1"
+  },
+  {
+   "id": "afc05904",
+   "otisk": "28a6f810",
+   "cs": "Ulice a číslo 2"
+  },
+  {
+   "id": "9112a28c",
+   "otisk": "4ea97279",
+   "cs": "Ulice a číslo 3"
+  },
+  {
+   "id": "8a8b4ddd",
+   "otisk": "1d745b34",
+   "cs": "Povolit"
+  },
+  {
+   "id": "e212662e",
+   "otisk": "bffbac87",
+   "cs": "Povolit přístup z aplikací"
+  },
+  {
+   "id": "4f1a0811",
+   "otisk": "000267b2",
+   "cs": "Aplikace podporující Facebook mají přístup k základním údajům ve vašem profilu na Facebooku a mohou je zobrazit svým dalším uživatelům. Mezi základní údaje patří jméno, profilový obrázek, pohlaví, sítě, ID uživatele, seznam přátel a další údaje, které sdílíte se všemi."
+  },
+  {
+   "id": "f040449e",
+   "otisk": "a7f4a6c7",
+   "cs": "Kdokoli"
+  },
+  {
+   "id": "d67c9fbc",
+   "otisk": "f8122c54",
+   "cs": "Nastavení automatických aktualizací"
+  },
+  {
+   "id": "ff84cc98",
+   "otisk": "255c9d22",
+   "cs": "Po změně přihlašovacího ID bude odeslána zpráva k ověření vaší e-mailové adresy. Zkontrolujte, zda jste zadali správnou adresu."
+  },
+  {
+   "id": "dfd7866c",
+   "otisk": "6801a29c",
+   "cs": "Změnit heslo tohoto podřízeného účtu"
+  },
+  {
+   "id": "566003df",
+   "otisk": "e7123793",
+   "cs": "Chat / obsah vytvořený uživateli"
+  },
+  {
+   "id": "e1264a77",
+   "otisk": "4aa388e8",
+   "cs": "Chcete-li tomuto podřízenému účtu zakázat používání chatu a zobrazení obsahu vytvořeného uživateli, vyberte [Nepovolit]."
+  },
+  {
+   "id": "a0092e3e",
+   "otisk": "aa9adbd2",
+   "cs": "Město"
+  },
+  {
+   "id": "38728b58",
+   "otisk": "7c2dafb0",
+   "cs": "Systém ukončí všechny spuštěné aplikace.\nChcete pokračovat?"
+  },
+  {
+   "id": "1d41314f",
+   "otisk": "01beae27",
+   "cs": "Potvrdit"
+  },
+  {
+   "id": "a1cebb1b",
+   "otisk": "11332412",
+   "cs": "Je tato e-mailová adresa správná?"
+  },
+  {
+   "id": "683f0f55",
+   "otisk": "19f9c008",
+   "cs": "Omezení obsahu"
+  },
+  {
+   "id": "8d0f2b24",
+   "otisk": "19f5afb1",
+   "cs": "Autorská práva a ochranné známky"
+  },
+  {
+   "id": "07431cef",
+   "otisk": "53170257",
+   "cs": "Země/oblast bydliště"
+  },
+  {
+   "id": "60924492",
+   "otisk": "acc6d435",
+   "cs": "Deaktivovat"
+  },
+  {
+   "id": "fcea0df6",
+   "otisk": "23a5d438",
+   "cs": "Tento systém bude deaktivován.\nPo deaktivaci nebudete moci používat obsah, jehož vlastníkem je tento účet.\nChcete pokračovat?"
+  },
+  {
+   "id": "e42fc6c5",
+   "otisk": "5d38bd6f",
+   "cs": "Deaktivace dokončena."
+  },
+  {
+   "id": "ac7ed046",
+   "otisk": "4c8cb529",
+   "cs": "Odstranit informace o účtu"
+  },
+  {
+   "id": "21cb77a4",
+   "otisk": "1f89e26e",
+   "cs": "Informace o účtu Facebook uložené v tomto systému budou odstraněny."
+  },
+  {
+   "id": "e8b4e3bc",
+   "otisk": "ab00912b",
+   "cs": "Informace o účtu Twitter uložené v tomto systému budou odstraněny."
+  },
+  {
+   "id": "fad209bc",
+   "otisk": "fe69fd0a",
+   "cs": "Nepovolit"
+  },
+  {
+   "id": "f3f95fb8",
+   "otisk": "a1e30278",
+   "cs": "Nikdo"
+  },
+  {
+   "id": "aee0b551",
+   "otisk": "a1e30278",
+   "cs": "Nikdo"
+  },
+  {
+   "id": "bf258b35",
+   "otisk": "0e5bc00f",
+   "cs": "Stahovat aktualizace aplikací"
+  },
+  {
+   "id": "1a27a1e0",
+   "otisk": "65b1d7df",
+   "cs": "Stahovat aktualizace systémového softwaru"
+  },
+  {
+   "id": "7bdf597d",
+   "otisk": "085f9146",
+   "cs": "(e-mailová adresa)"
+  },
+  {
+   "id": "353bc01d",
+   "otisk": "1bb75c3c",
+   "cs": "Na adresu „%1“ byl odeslán e-mail.\nProces dokončete podle pokynů ve zprávě."
+  },
+  {
+   "id": "e3f8c5a7",
+   "otisk": "503d6fdd",
+   "cs": "Zadejte heslo."
+  },
+  {
+   "id": "21fe7d2c",
+   "otisk": "6970cade",
+   "cs": "Zadejte heslo, které splňuje následující podmínky."
+  },
+  {
+   "id": "fe9ff86a",
+   "otisk": "b4aae1ce",
+   "cs": "Tento systém se nepodařilo aktivovat.\nZkuste to prosím později."
+  },
+  {
+   "id": "84a8f1b0",
+   "otisk": "3cbbf126",
+   "cs": "Je nutné zadat platnou adresu."
+  },
+  {
+   "id": "b6ec6b9b",
+   "otisk": "66232ef3",
+   "cs": "Funkce služby Facebook již nejsou v systémech PS Vita a PS TV k dispozici."
+  },
+  {
+   "id": "4f66b4f0",
+   "otisk": "711edbdb",
+   "cs": "Tento systém se nepodařilo aktivovat.\nPočet přenosných zařízení, která už má váš účet aktivovaná pro herní obsah: %1. Chcete-li aktivovat tento systém, nejprve některé z nich deaktivujte. Podrobnosti najdete v uživatelské příručce."
+  },
+  {
+   "id": "d25537e8",
+   "otisk": "568ec124",
+   "cs": "Zadali jste neplatný znak."
+  },
+  {
+   "id": "07eb1f13",
+   "otisk": "ee0ec34e",
+   "cs": "Zadané údaje nelze v části [O mně] použít.\nZadejte prosím jiné."
+  },
+  {
+   "id": "dc27698f",
+   "otisk": "7e65fe1b",
+   "cs": "Není vložena žádná paměťová karta."
+  },
+  {
+   "id": "7398fc27",
+   "otisk": "cb05d384",
+   "cs": "Heslo není správné."
+  },
+  {
+   "id": "71fcab00",
+   "otisk": "f891fd64",
+   "cs": "Tento systém se nepodařilo aktivovat.\nPočet zařízení, která už má váš účet aktivovaná pro PlayStation®Mobile: %1. Chcete-li aktivovat tento systém, nejprve některé z nich deaktivujte. Podrobnosti najdete v uživatelské příručce."
+  },
+  {
+   "id": "e642f89e",
+   "otisk": "2bb8dfae",
+   "cs": "Nelze se přihlásit."
+  },
+  {
+   "id": "5a21866a",
+   "otisk": "2238c93f",
+   "cs": "Váš účet nemá použití této funkce povoleno."
+  },
+  {
+   "id": "ed1f4838",
+   "otisk": "63be667a",
+   "cs": "Tento systém se nepodařilo aktivovat.\nPočet přenosných zařízení, která už má váš účet aktivovaná pro videa a hudbu: %1. Chcete-li aktivovat tento systém, nejprve některé z nich deaktivujte. Podrobnosti najdete v uživatelské příručce."
+  },
+  {
+   "id": "832354e8",
+   "otisk": "6e44feea",
+   "cs": "Tento systém se nepodařilo aktivovat.\nPočet zařízení, která už má váš účet aktivovaná pro videa a hudbu: %1. Chcete-li aktivovat tento systém, nejprve některé z nich deaktivujte. Podrobnosti najdete v uživatelské příručce."
+  },
+  {
+   "id": "462fd403",
+   "otisk": "82817f2c",
+   "cs": "Přihlašovací ID (e-mailová adresa) není správné."
+  },
+  {
+   "id": "bebb1bd8",
+   "otisk": "b5620beb",
+   "cs": "Žena"
+  },
+  {
+   "id": "05af07ab",
+   "otisk": "4d51a1b8",
+   "cs": "Jméno"
+  },
+  {
+   "id": "48e362b4",
+   "otisk": "41e72e94",
+   "cs": "Přátelé přátel"
+  },
+  {
+   "id": "73f2af03",
+   "otisk": "c2b0ef20",
+   "cs": "Pouze přátelé"
+  },
+  {
+   "id": "9dee4c87",
+   "otisk": "a7f4a6c7",
+   "cs": "Kdokoli"
+  },
+  {
+   "id": "2c61331f",
+   "otisk": "c2b0ef20",
+   "cs": "Pouze přátelé"
+  },
+  {
+   "id": "fc4c5221",
+   "otisk": "41e72e94",
+   "cs": "Přátelé přátel"
+  },
+  {
+   "id": "7c3c3782",
+   "otisk": "48924c4b",
+   "cs": "Hra"
+  },
+  {
+   "id": "79286a18",
+   "otisk": "aa882e1d",
+   "cs": "Pohlaví (nepovinné)"
+  },
+  {
+   "id": "201547ac",
+   "otisk": "e8b1d240",
+   "cs": "Zdravotní upozornění"
+  },
+  {
+   "id": "3b761af1",
+   "otisk": "74055737",
+   "cs": "Jazyk"
+  },
+  {
+   "id": "b3aa9cc8",
+   "otisk": "e01b45a7",
+   "cs": "Arabština"
+  },
+  {
+   "id": "f4a1bece",
+   "otisk": "cff3217b",
+   "cs": "Čínština (zjednodušená)"
+  },
+  {
+   "id": "a14ba7b6",
+   "otisk": "789eec64",
+   "cs": "Čínština (tradiční)"
+  },
+  {
+   "id": "49c27c58",
+   "otisk": "cc4a4df7",
+   "cs": "Němčina"
+  },
+  {
+   "id": "3d6973f3",
+   "otisk": "cc24294c",
+   "cs": "Dánština"
+  },
+  {
+   "id": "9a2e8d18",
+   "otisk": "de52226c",
+   "cs": "Angličtina (Velká Británie)"
+  },
+  {
+   "id": "0ff67b24",
+   "otisk": "8b8ac4e5",
+   "cs": "Angličtina (USA)"
+  },
+  {
+   "id": "5369e4e9",
+   "otisk": "09ad28cf",
+   "cs": "Španělština (Španělsko)"
+  },
+  {
+   "id": "2e6697b4",
+   "otisk": "e6e7a16c",
+   "cs": "Španělština (Latinská Amerika)"
+  },
+  {
+   "id": "ca92ad66",
+   "otisk": "e2201aa8",
+   "cs": "Finština"
+  },
+  {
+   "id": "144abd08",
+   "otisk": "e29d9fe0",
+   "cs": "Francouzština (Kanada)"
+  },
+  {
+   "id": "62e6fe16",
+   "otisk": "b6f43bad",
+   "cs": "Francouzština (Francie)"
+  },
+  {
+   "id": "13920c03",
+   "otisk": "1d2ef0a3",
+   "cs": "Italština"
+  },
+  {
+   "id": "904c585a",
+   "otisk": "40ca7362",
+   "cs": "Japonština"
+  },
+  {
+   "id": "e8b1b5d7",
+   "otisk": "8890ec09",
+   "cs": "Korejština"
+  },
+  {
+   "id": "b1252afc",
+   "otisk": "2a5f09c3",
+   "cs": "Nizozemština"
+  },
+  {
+   "id": "5de49fac",
+   "otisk": "63f0c87d",
+   "cs": "Norština"
+  },
+  {
+   "id": "66063d05",
+   "otisk": "12b92154",
+   "cs": "Polština"
+  },
+  {
+   "id": "bf8c3fc0",
+   "otisk": "abd7a10f",
+   "cs": "Portugalština (Brazílie)"
+  },
+  {
+   "id": "f7936ab3",
+   "otisk": "b8a6a1f7",
+   "cs": "Portugalština (Portugalsko)"
+  },
+  {
+   "id": "b7343627",
+   "otisk": "526c995c",
+   "cs": "Ruština"
+  },
+  {
+   "id": "c37070ef",
+   "otisk": "724d3d82",
+   "cs": "Švédština"
+  },
+  {
+   "id": "b37f4301",
+   "otisk": "5a7226df",
+   "cs": "Turečtina"
+  },
+  {
+   "id": "eb3a80d7",
+   "otisk": "728416b8",
+   "cs": "Příjmení"
+  },
+  {
+   "id": "ba062fb4",
+   "otisk": "0cb15560",
+   "cs": "Muž"
+  },
+  {
+   "id": "4cd46a36",
+   "otisk": "1c88f6bc",
+   "cs": "Moje jazyky %1"
+  },
+  {
+   "id": "0d2b7c26",
+   "otisk": "61b4d76c",
+   "cs": "Vítá vás PlayStation™Network!\nZaregistrujte se do sítě PlayStation™Network."
+  },
+  {
+   "id": "28cf3186",
+   "otisk": "017b09eb",
+   "cs": "Nejsou zde žádní avataři.\nAvatary si můžete zakoupit v PlayStation®Store."
+  },
+  {
+   "id": "12d272f8",
+   "otisk": "4aee8ceb",
+   "cs": "Nepřijmout"
+  },
+  {
+   "id": "a01c2e52",
+   "otisk": "7fe68b83",
+   "cs": "Nejste přihlášeni."
+  },
+  {
+   "id": "cfc45a25",
+   "otisk": "1deafe33",
+   "cs": "Oznámení se budou odesílat na e-mailovou adresu vašeho účtu."
+  },
+  {
+   "id": "ff627be7",
+   "otisk": "a1c6899f",
+   "cs": "Chcete dostávat e-mailem oznámení o nových produktech, speciálních nabídkách a dalších akcích?"
+  },
+  {
+   "id": "78109ac9",
+   "otisk": "6180ec09",
+   "cs": "Společnost Sony Interactive Entertainment Europe Limited, její přidružené společnosti a společnosti, které pro ni pracují, by vás rády informovaly o široké nabídce produktů a služeb PlayStation® a také o nabídkách, produktech a službách vybraných třetích stran. Pokud chcete tyto informace dostávat poštou a e-mailem, zaškrtněte příslušná políčka níže."
+  },
+  {
+   "id": "14e19884",
+   "otisk": "19c2147e",
+   "cs": "Ano, chci dostávat informace o produktech a službách Sony Entertainment Network a PlayStation v souladu se zásadami ochrany osobních údajů Sony Entertainment Network společnosti Sony Interactive Entertainment Hong Kong Limited."
+  },
+  {
+   "id": "c0057794",
+   "otisk": "b9ec70b7",
+   "cs": "Ano, chci dostávat informace o produktech a službách PlayStation®."
+  },
+  {
+   "id": "5fee70c5",
+   "otisk": "dbefbf35",
+   "cs": "Ano, chci dostávat informace od vybraných třetích stran."
+  },
+  {
+   "id": "e4a56c8b",
+   "otisk": "a49748c0",
+   "cs": "Ano, chci dostávat informace o elektronických produktech společnosti Sony Corporation v souladu se zásadami ochrany osobních údajů Sony Entertainment Network společnosti Sony Interactive Entertainment Hong Kong Limited."
+  },
+  {
+   "id": "ba366822",
+   "otisk": "aa3106f8",
+   "cs": "Zadejte heslo znovu"
+  },
+  {
+   "id": "8273f53b",
+   "otisk": "28022c18",
+   "cs": "PSČ"
+  },
+  {
+   "id": "7e704bab",
+   "otisk": "93987e23",
+   "cs": "Zásady ochrany osobních údajů"
+  },
+  {
+   "id": "decc99d2",
+   "otisk": "53907b0e",
+   "cs": "Nastavení soukromí"
+  },
+  {
+   "id": "10321180",
+   "otisk": "a38bb60e",
+   "cs": "Profil"
+  },
+  {
+   "id": "a5cb5b36",
+   "otisk": "f3c24552",
+   "cs": "Zveřejňovat příběhy o nákupech"
+  },
+  {
+   "id": "53db3b7d",
+   "otisk": "baf8bb15",
+   "cs": "Zveřejňuje na Facebooku příběhy o produktech, které jste zakoupili v PlayStation®Store. Pokud nechcete zveřejňovat žádné příběhy, nastavení vypněte. Pokud ho zapnete, můžete se při každém nákupu rozhodnout, zda příběh zveřejnit."
+  },
+  {
+   "id": "a4ef8644",
+   "otisk": "7967f236",
+   "cs": "Zveřejňovat příběhy o hodnoceních"
+  },
+  {
+   "id": "a4053649",
+   "otisk": "0ec567e9",
+   "cs": "Zveřejňuje na Facebooku příběhy o obsahu, který jste ohodnotili v PlayStation®Store. Pokud nechcete zveřejňovat žádné příběhy, nastavení vypněte. Pokud ho zapnete, můžete se při každém hodnocení rozhodnout, zda příběh zveřejnit."
+  },
+  {
+   "id": "d1d433d8",
+   "otisk": "78a2f519",
+   "cs": "Zveřejňovat příběhy o trofejích"
+  },
+  {
+   "id": "1353ae26",
+   "otisk": "571ef00b",
+   "cs": "Pokud toto nastavení zapnete, budou se na Facebooku zveřejňovat příběhy o získaných trofejích."
+  },
+  {
+   "id": "fe9bc4db",
+   "otisk": "d3e95d5c",
+   "cs": "Zadejte alespoň osm znaků."
+  },
+  {
+   "id": "0d7f17e3",
+   "otisk": "8e21557a",
+   "cs": "* Použijte alespoň osm znaků, a to písmena i číslice"
+  },
+  {
+   "id": "bdc9ea3d",
+   "otisk": "39576824",
+   "cs": "Použijte alespoň jedno písmeno a jednu číslici."
+  },
+  {
+   "id": "60695fb3",
+   "otisk": "a5d09771",
+   "cs": "Nepoužívejte stejné písmeno nebo číslici třikrát či vícekrát za sebou."
+  },
+  {
+   "id": "33750881",
+   "otisk": "574d9cf0",
+   "cs": "Heslo je nutné zadat dvakrát správně."
+  },
+  {
+   "id": "6c6d342d",
+   "otisk": "966ae5a5",
+   "cs": "Rozlišují se malá a velká písmena."
+  },
+  {
+   "id": "48605cf3",
+   "otisk": "c333a4f9",
+   "cs": "* Rozlišují se malá a velká písmena"
+  },
+  {
+   "id": "a7da53ed",
+   "otisk": "7d9d418f",
+   "cs": "Nepoužívejte své přihlašovací ID (e-mailovou adresu) ani online ID."
+  },
+  {
+   "id": "9f38b5a5",
+   "otisk": "6d509554",
+   "cs": "Nepoužívejte heslo, které máte u jiných účtů a služeb."
+  },
+  {
+   "id": "9bf6dad5",
+   "otisk": "907c7c45",
+   "cs": "Nové heslo se musí lišit od předchozího."
+  },
+  {
+   "id": "c5ab76ab",
+   "otisk": "38b83676",
+   "cs": "Přijímat žádosti o přátelství"
+  },
+  {
+   "id": "698c23a2",
+   "otisk": "9b4af456",
+   "cs": "Přijímat zprávy"
+  },
+  {
+   "id": "9434b6e0",
+   "otisk": "9aab1120",
+   "cs": "Určuje skupinu hráčů, od kterých můžete dostávat zprávy."
+  },
+  {
+   "id": "970b278b",
+   "otisk": "f4b35bd2",
+   "cs": "Zadejte heslo znovu tak, aby splňovalo následující podmínky:"
+  },
+  {
+   "id": "42d4ad0e",
+   "otisk": "1f4bf8db",
+   "cs": "Sdílet aktivity"
+  },
+  {
+   "id": "8bd5c915",
+   "otisk": "dccabacb",
+   "cs": "Sdílet seznam přátel"
+  },
+  {
+   "id": "f41d7e1e",
+   "otisk": "3d91d732",
+   "cs": "Určuje skupinu hráčů, kteří mohou vidět vaše trofeje.\nAplikace, u kterých budou trofeje vidět, můžete vybrat v části [Trofeje]."
+  },
+  {
+   "id": "0f238c4c",
+   "otisk": "56e4e790",
+   "cs": "Zobrazovat trofeje"
+  },
+  {
+   "id": "566822be",
+   "otisk": "7f2ec519",
+   "cs": "Přihlásit se"
+  },
+  {
+   "id": "b3edcc0f",
+   "otisk": "dbcfd6c8",
+   "cs": "Odhlásit se"
+  },
+  {
+   "id": "e38c991e",
+   "otisk": "e45f654e",
+   "cs": "Jste přihlášeni."
+  },
+  {
+   "id": "c1c0718b",
+   "otisk": "26eef641",
+   "cs": "Přihlašovací ID"
+  },
+  {
+   "id": "dbe504bc",
+   "otisk": "7bb8ee25",
+   "cs": "Zadané přihlašovací ID (e-mailovou adresu) nelze použít.\nZadejte prosím jinou e-mailovou adresu."
+  },
+  {
+   "id": "a1fe21aa",
+   "otisk": "7de2099a",
+   "cs": "Podmínky používání softwaru"
+  },
+  {
+   "id": "e90bad25",
+   "otisk": "dab206d0",
+   "cs": "Limit útraty (měsíční)"
+  },
+  {
+   "id": "5fede1a0",
+   "otisk": "3846a623",
+   "cs": "Nastavte částku, kterou lze z tohoto podřízeného účtu měsíčně utratit."
+  },
+  {
+   "id": "95208b77",
+   "otisk": "5e5e4dc7",
+   "cs": "Stát/provincie"
+  },
+  {
+   "id": "cdba8ade",
+   "otisk": "b2870ac3",
+   "cs": "Okres"
+  },
+  {
+   "id": "a202f521",
+   "otisk": "6cccd5ec",
+   "cs": "Prefektura"
+  },
+  {
+   "id": "ecc040fa",
+   "otisk": "8605de0b",
+   "cs": "Správa podřízených účtů"
+  },
+  {
+   "id": "4372ff2f",
+   "otisk": "1e487f81",
+   "cs": "Synchronizovat trofeje se serverem"
+  },
+  {
+   "id": "b22530a2",
+   "otisk": "a7a2c8a4",
+   "cs": "Aktivace systému"
+  },
+  {
+   "id": "48ea3a73",
+   "otisk": "21fe158a",
+   "cs": "Některé druhy obsahu z PlayStation®Store lze používat jen na omezeném počtu zařízení na jeden účet. Počet zařízení závisí na druhu obsahu. Zařízení, na kterých obsah používáte, můžete spravovat jejich aktivací a deaktivací."
+  },
+  {
+   "id": "4815b842",
+   "otisk": "29911848",
+   "cs": "Podmínky služby a uživatelská smlouva"
+  },
+  {
+   "id": "7bd1c964",
+   "otisk": "9ac95571",
+   "cs": "Podmínky služby a uživatelská smlouva / Zásady ochrany osobních údajů"
+  },
+  {
+   "id": "fea542dd",
+   "otisk": "5bd1c882",
+   "cs": "Bez omezení"
+  },
+  {
+   "id": "76e49633",
+   "otisk": "1785ba01",
+   "cs": "Automaticky aktualizovat"
+  },
+  {
+   "id": "02be6fc9",
+   "otisk": "cb2e25a6",
+   "cs": "Nahrávat uložená data do online úložiště"
+  },
+  {
+   "id": "6f96fb14",
+   "otisk": "5bdb8056",
+   "cs": "Aktualizovaná uložená data se jednou denně automaticky nahrají do online úložiště.\nChcete-li je nahrávat automaticky u jednotlivých aplikací, vyberte na obrazovce LiveArea™ dané aplikace ikonu PlayStation®Plus a zapněte [Automatické nahrávání uložených dat]."
+  },
+  {
+   "id": "bea3537a",
+   "otisk": "6e9f4ffa",
+   "cs": "Video / hudba"
+  }
+ ]
+}

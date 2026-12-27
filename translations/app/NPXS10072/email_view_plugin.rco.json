@@ -1,0 +1,156 @@
+{
+ "file": "app/NPXS10072/email_view_plugin.rco",
+ "crc32": "fd36b4c5",
+ "strings": [
+  {
+   "id": "efd884c5",
+   "otisk": "d4453f91",
+   "cs": "Přidat e-mailový účet"
+  },
+  {
+   "id": "6d110058",
+   "otisk": "5cc06d84",
+   "cs": "Vše"
+  },
+  {
+   "id": "e6e21578",
+   "otisk": "f640c431",
+   "cs": "Přiřadit složky"
+  },
+  {
+   "id": "d5f903f6",
+   "otisk": "a5bd7ed5",
+   "cs": "Text"
+  },
+  {
+   "id": "47611287",
+   "otisk": "97fb760d",
+   "cs": "Vymazat vše"
+  },
+  {
+   "id": "7179714b",
+   "otisk": "0cd669f7",
+   "cs": "Vybrané zprávy budou odstraněny."
+  },
+  {
+   "id": "7c3d6c48",
+   "otisk": "4da21f96",
+   "cs": "Odstraňování...\nNevyjímejte paměťovou kartu ani nevypínejte systém."
+  },
+  {
+   "id": "23ef2332",
+   "otisk": "4a02d793",
+   "cs": "E-mailové účty"
+  },
+  {
+   "id": "a98137e7",
+   "otisk": "aa153492",
+   "cs": "Některé zprávy se nepodařilo odstranit."
+  },
+  {
+   "id": "74b88089",
+   "otisk": "066755ef",
+   "cs": "Další zprávy již nelze načíst."
+  },
+  {
+   "id": "20b1c88f",
+   "otisk": "f4b7785b",
+   "cs": "Od"
+  },
+  {
+   "id": "78eb99b6",
+   "otisk": "a373bea7",
+   "cs": "Doručená pošta"
+  },
+  {
+   "id": "0838241d",
+   "otisk": "5b5bee7b",
+   "cs": "Koncepty"
+  },
+  {
+   "id": "33c6585f",
+   "otisk": "18aac431",
+   "cs": "Odesláno"
+  },
+  {
+   "id": "e1cad422",
+   "otisk": "ebb62370",
+   "cs": "Paměťová karta"
+  },
+  {
+   "id": "1f2827c8",
+   "otisk": "19f4c437",
+   "cs": "Zbývá %1 min"
+  },
+  {
+   "id": "a52f9150",
+   "otisk": "6f0a49eb",
+   "cs": "Přesunout do složky [Doručená pošta]"
+  },
+  {
+   "id": "b75ac37f",
+   "otisk": "647c3b98",
+   "cs": "V tomto systému můžete posílat a přijímat e-maily.\nChcete-li e-mail používat, přidejte e-mailový účet."
+  },
+  {
+   "id": "2b6adc49",
+   "otisk": "d0a712db",
+   "cs": "Nebyly nalezeny žádné výsledky."
+  },
+  {
+   "id": "14acb80c",
+   "otisk": "e2f62712",
+   "cs": "Nejsou zde žádné zprávy."
+  },
+  {
+   "id": "a38f1291",
+   "otisk": "795a14b1",
+   "cs": "Neodesílají se žádné zprávy."
+  },
+  {
+   "id": "2d833e2c",
+   "otisk": "84e02187",
+   "cs": "Žádné další zprávy."
+  },
+  {
+   "id": "123eb8b3",
+   "otisk": "ee840fa6",
+   "cs": "Pošta k odeslání"
+  },
+  {
+   "id": "5e72cab8",
+   "otisk": "aea80133",
+   "cs": "Hledat"
+  },
+  {
+   "id": "95954687",
+   "otisk": "ba0fbc91",
+   "cs": "Zbývá %1 s"
+  },
+  {
+   "id": "0a644ee1",
+   "otisk": "738fd2e7",
+   "cs": "Přesunout do"
+  },
+  {
+   "id": "ed3441bf",
+   "otisk": "a9a2df40",
+   "cs": "Nastavení"
+  },
+  {
+   "id": "b01f80f4",
+   "otisk": "c98f3fa1",
+   "cs": "Předmět"
+  },
+  {
+   "id": "c81dd9fd",
+   "otisk": "4fa3cf06",
+   "cs": "Komu"
+  },
+  {
+   "id": "d16b1cfd",
+   "otisk": "0b9c41a9",
+   "cs": "Koš"
+  }
+ ]
+}

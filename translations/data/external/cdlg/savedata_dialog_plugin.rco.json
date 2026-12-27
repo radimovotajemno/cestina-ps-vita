@@ -1,0 +1,141 @@
+{
+ "file": "data/external/cdlg/savedata_dialog_plugin.rco",
+ "crc32": "1bc7ec04",
+ "strings": [
+  {
+   "id": "856d442c",
+   "otisk": "82381e0f",
+   "cs": "Chcete odstraňování zrušit?"
+  },
+  {
+   "id": "40f5de7e",
+   "otisk": "a1d3d2cd",
+   "cs": "Chcete načítání zrušit?"
+  },
+  {
+   "id": "8f12f051",
+   "otisk": "d25efd1f",
+   "cs": "Chcete ukládání zrušit?"
+  },
+  {
+   "id": "c0dc8778",
+   "otisk": "2ed007ee",
+   "cs": "Odstranění dokončeno."
+  },
+  {
+   "id": "6e27aea7",
+   "otisk": "08122dbf",
+   "cs": "Chcete tato uložená data odstranit?"
+  },
+  {
+   "id": "05fb0ff1",
+   "otisk": "92fda88f",
+   "cs": "Podrobnosti"
+  },
+  {
+   "id": "168c16f5",
+   "otisk": "12bc2174",
+   "cs": "Aplikaci nelze dále používat.\nNení vložena žádná paměťová karta."
+  },
+  {
+   "id": "6c015092",
+   "otisk": "45b1d08b",
+   "cs": "Nejsou zde žádná uložená data."
+  },
+  {
+   "id": "1b884f44",
+   "otisk": "7420eee5",
+   "cs": "Nejsou zde žádná uložená data, která by tato aplikace mohla použít.\nPokud jsou uložená data, která chcete použít, na kartě PS Vita, vyberte na obrazovce LiveArea™ ikonu importu uložených dat."
+  },
+  {
+   "id": "f9106f83",
+   "otisk": "61cb0322",
+   "cs": "Soubor se nepodařilo uložit.\nNa paměťové kartě není dost volného místa. K uložení postupu v aplikaci musíte uvolnit alespoň %1.\n\nChcete-li uvolnit místo, pozastavte tuto aplikaci tlačítkem PS a odstraňte jiné aplikace nebo obsah."
+  },
+  {
+   "id": "1ac16f95",
+   "otisk": "c431cd14",
+   "cs": "Tuto operaci nelze provést.\nNení vložena žádná paměťová karta."
+  },
+  {
+   "id": "30db2375",
+   "otisk": "5297e945",
+   "cs": "Volné místo"
+  },
+  {
+   "id": "df5c87c2",
+   "otisk": "1dd39f9b",
+   "cs": "Načíst"
+  },
+  {
+   "id": "1fa2f412",
+   "otisk": "bcb51d74",
+   "cs": "Načítání dokončeno."
+  },
+  {
+   "id": "edaf5b81",
+   "otisk": "3842f2e5",
+   "cs": "Načítání..."
+  },
+  {
+   "id": "5bcb9248",
+   "otisk": "2efb3019",
+   "cs": "Na paměťové kartě není dost volného místa.\nChcete-li aplikaci dále používat, musíte uvolnit alespoň %1.\n\nPozastavte tuto aplikaci tlačítkem PS a odstraňte jiné aplikace nebo obsah."
+  },
+  {
+   "id": "0bb94aca",
+   "otisk": "3085b3e2",
+   "cs": "Název"
+  },
+  {
+   "id": "b2b0e85f",
+   "otisk": "9dc6b904",
+   "cs": "Nová uložená data"
+  },
+  {
+   "id": "3928b074",
+   "otisk": "6667ee34",
+   "cs": "Uložit"
+  },
+  {
+   "id": "d4124b4c",
+   "otisk": "de06717e",
+   "cs": "Uložení dokončeno."
+  },
+  {
+   "id": "e385ca9b",
+   "otisk": "75bacda5",
+   "cs": "Chcete data uložit?"
+  },
+  {
+   "id": "eb243c4c",
+   "otisk": "6740654f",
+   "cs": "Ukládání..."
+  },
+  {
+   "id": "461cab40",
+   "otisk": "429dfc99",
+   "cs": "Ukládání...\nNevypínejte systém ani neukončujte aplikaci."
+  },
+  {
+   "id": "29c686ec",
+   "otisk": "6c4d1020",
+   "cs": "Velikost"
+  },
+  {
+   "id": "a87f8405",
+   "otisk": "43bcfb28",
+   "cs": "Chcete tato uložená data načíst?"
+  },
+  {
+   "id": "5da6ca98",
+   "otisk": "a426da85",
+   "cs": "Chcete tato uložená data přepsat?"
+  },
+  {
+   "id": "bcd53a45",
+   "otisk": "0b793740",
+   "cs": "Aktualizováno"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "file": "data/external/cdlg/party_member_list_plugin.rco",
+ "crc32": "74dfdb68",
+ "strings": [
+  {
+   "id": "53269e99",
+   "otisk": "26df44e2",
+   "cs": "Nejsou zde žádní hráči."
+  },
+  {
+   "id": "6c37afe5",
+   "otisk": "f10fc84e",
+   "cs": "Nejsou zde žádní hráči.\nNepřipojili jste se k party."
+  },
+  {
+   "id": "59cab969",
+   "otisk": "edf968e6",
+   "cs": "Maximální počet hráčů, které lze vybrat: %1."
+  }
+ ]
+}

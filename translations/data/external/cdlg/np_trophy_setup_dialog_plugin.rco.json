@@ -1,0 +1,31 @@
+{
+ "file": "data/external/cdlg/np_trophy_setup_dialog_plugin.rco",
+ "crc32": "4ba7b225",
+ "strings": [
+  {
+   "id": "c67dc466",
+   "otisk": "16d5ce8e",
+   "cs": "Aplikaci se nepodařilo připravit ke spuštění."
+  },
+  {
+   "id": "e2a2ddcc",
+   "otisk": "215cc311",
+   "cs": "Na paměťové kartě není dost volného místa."
+  },
+  {
+   "id": "d1512f9b",
+   "otisk": "fd6e232f",
+   "cs": "Příprava ke spuštění aplikace..."
+  },
+  {
+   "id": "4b303aab",
+   "otisk": "5be19512",
+   "cs": "Není dost místa k uložení informací o trofejích.\nInformace o trofejích následující aplikace budou odstraněny. Chcete pokračovat?"
+  },
+  {
+   "id": "c667793a",
+   "otisk": "07ae16ac",
+   "cs": "* Tyto informace o trofejích nejsou uloženy na serveru."
+  }
+ ]
+}

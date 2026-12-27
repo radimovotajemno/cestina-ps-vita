@@ -1,0 +1,31 @@
+{
+ "file": "vsh/shell/livearea_plugin.rco",
+ "crc32": "762712a3",
+ "strings": [
+  {
+   "id": "e575fefd",
+   "otisk": "ee711094",
+   "cs": "Pokračovat"
+  },
+  {
+   "id": "4af406c4",
+   "otisk": "b82749e9",
+   "cs": "Aktivity jsou záznamy o tom, co jste vy a vaši přátelé dělali na produktech PlayStation® (například dokončené úrovně her, získané trofeje a zakoupené produkty). O těchto aktivitách si můžete s přáteli povídat.\nChcete-li funkci aktivit používat, zaregistrujte se do sítě PlayStation™Network."
+  },
+  {
+   "id": "f427480d",
+   "otisk": "ef96959e",
+   "cs": "Vložte kartu PS Vita s touto aplikací."
+  },
+  {
+   "id": "db6a2c26",
+   "otisk": "a4f968ad",
+   "cs": "Spustit"
+  },
+  {
+   "id": "bcd53a45",
+   "otisk": "0b793740",
+   "cs": "Aktualizováno"
+  }
+ ]
+}

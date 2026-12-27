@@ -1,0 +1,96 @@
+{
+ "file": "app/NPXS10015/system_settings_plugin.rco",
+ "crc32": "9ca267eb",
+ "strings": [
+  {
+   "id": "b2f3fee8",
+   "otisk": "ceabc35b",
+   "cs": "Usnadnění"
+  },
+  {
+   "id": "30f360f5",
+   "otisk": "5cc4bc66",
+   "cs": "Zařízení"
+  },
+  {
+   "id": "82fd3444",
+   "otisk": "d82e769e",
+   "cs": "Režim Letadlo"
+  },
+  {
+   "id": "56b94c39",
+   "otisk": "f538b5ec",
+   "cs": "Vypne všechny síťové funkce tohoto systému.\nZapněte na místech, kde je zakázáno používat zařízení vysílající rádiové vlny, například v letadle."
+  },
+  {
+   "id": "8655c932",
+   "otisk": "e3868eda",
+   "cs": "Datum a čas"
+  },
+  {
+   "id": "2f35efb3",
+   "otisk": "6119d602",
+   "cs": "Došlo k chybě.\nTento systém se vypne."
+  },
+  {
+   "id": "96a5263b",
+   "otisk": "2330b626",
+   "cs": "Formátovat"
+  },
+  {
+   "id": "3b761af1",
+   "otisk": "74055737",
+   "cs": "Jazyk"
+  },
+  {
+   "id": "403afc51",
+   "otisk": "eb4b88e0",
+   "cs": "Údaje o poloze"
+  },
+  {
+   "id": "5d9993a2",
+   "otisk": "491f58a3",
+   "cs": "Síť"
+  },
+  {
+   "id": "fc857382",
+   "otisk": "fadee5eb",
+   "cs": "Oznámení"
+  },
+  {
+   "id": "ae5236d0",
+   "otisk": "d44d6f73",
+   "cs": "Zabezpečení"
+  },
+  {
+   "id": "db96a164",
+   "otisk": "e0408896",
+   "cs": "Nastavení úspory energie"
+  },
+  {
+   "id": "ed3441bf",
+   "otisk": "a9a2df40",
+   "cs": "Nastavení"
+  },
+  {
+   "id": "e5ae58b8",
+   "otisk": "84409d32",
+   "cs": "Zvuk a displej"
+  },
+  {
+   "id": "6445d9d7",
+   "otisk": "413e5770",
+   "cs": "Systém"
+  },
+  {
+   "id": "7f8f9dbc",
+   "otisk": "d6ceb681",
+   "cs": "Aktualizace systému"
+  },
+  {
+   "id": "05996bc8",
+   "otisk": "a3f4628c",
+   "cs": "Motiv a pozadí"
+  }
+ ]
+}

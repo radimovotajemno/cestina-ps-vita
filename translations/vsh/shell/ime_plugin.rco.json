@@ -1,0 +1,131 @@
+{
+ "file": "vsh/shell/ime_plugin.rco",
+ "crc32": "2124600c",
+ "strings": [
+  {
+   "id": "baaa38f8",
+   "otisk": "1b1d2358",
+   "cs": "Odemkněte obrazovku zadáním přístupového kódu."
+  },
+  {
+   "id": "f4a1bece",
+   "otisk": "cff3217b",
+   "cs": "Čínština (zjednodušená)"
+  },
+  {
+   "id": "a14ba7b6",
+   "otisk": "789eec64",
+   "cs": "Čínština (tradiční)"
+  },
+  {
+   "id": "ccbeaf3d",
+   "otisk": "2d798516",
+   "cs": "Čínština (tradiční, Hongkong)"
+  },
+  {
+   "id": "6821f6f9",
+   "otisk": "4e0ce2e9",
+   "cs": "Čínština (tradiční, Tchaj-wan)"
+  },
+  {
+   "id": "49c27c58",
+   "otisk": "cc4a4df7",
+   "cs": "Němčina"
+  },
+  {
+   "id": "3d6973f3",
+   "otisk": "cc24294c",
+   "cs": "Dánština"
+  },
+  {
+   "id": "9a2e8d18",
+   "otisk": "de52226c",
+   "cs": "Angličtina (Velká Británie)"
+  },
+  {
+   "id": "0ff67b24",
+   "otisk": "8b8ac4e5",
+   "cs": "Angličtina (USA)"
+  },
+  {
+   "id": "a91f9530",
+   "otisk": "9238a58b",
+   "cs": "Španělština"
+  },
+  {
+   "id": "ca92ad66",
+   "otisk": "e2201aa8",
+   "cs": "Finština"
+  },
+  {
+   "id": "513f808d",
+   "otisk": "47765c81",
+   "cs": "Francouzština"
+  },
+  {
+   "id": "13920c03",
+   "otisk": "1d2ef0a3",
+   "cs": "Italština"
+  },
+  {
+   "id": "904c585a",
+   "otisk": "40ca7362",
+   "cs": "Japonština"
+  },
+  {
+   "id": "e8b1b5d7",
+   "otisk": "8890ec09",
+   "cs": "Korejština"
+  },
+  {
+   "id": "b1252afc",
+   "otisk": "2a5f09c3",
+   "cs": "Nizozemština"
+  },
+  {
+   "id": "5de49fac",
+   "otisk": "63f0c87d",
+   "cs": "Norština"
+  },
+  {
+   "id": "66063d05",
+   "otisk": "12b92154",
+   "cs": "Polština"
+  },
+  {
+   "id": "bf8c3fc0",
+   "otisk": "abd7a10f",
+   "cs": "Portugalština (Brazílie)"
+  },
+  {
+   "id": "f7936ab3",
+   "otisk": "b8a6a1f7",
+   "cs": "Portugalština (Portugalsko)"
+  },
+  {
+   "id": "b7343627",
+   "otisk": "526c995c",
+   "cs": "Ruština"
+  },
+  {
+   "id": "c37070ef",
+   "otisk": "724d3d82",
+   "cs": "Švédština"
+  },
+  {
+   "id": "b37f4301",
+   "otisk": "5a7226df",
+   "cs": "Turečtina"
+  },
+  {
+   "id": "cc1f4158",
+   "otisk": "7dc20454",
+   "cs": "Alt + Enter: Nový řádek"
+  },
+  {
+   "id": "1c0214af",
+   "otisk": "1b9ea843",
+   "cs": "Standardní (QWERTY)"
+  }
+ ]
+}

@@ -1,0 +1,1116 @@
+{
+ "file": "data/external/common/common_resource.rco",
+ "crc32": "63d63d62",
+ "strings": [
+  {
+   "id": "96da3f40",
+   "otisk": "215561c2",
+   "cs": "O službě PlayStation®Plus"
+  },
+  {
+   "id": "16613e50",
+   "otisk": "7a2ac8d6",
+   "cs": "Aktivity"
+  },
+  {
+   "id": "0f573462",
+   "otisk": "291f8c37",
+   "cs": "zakoupil(a) „%1“ v PlayStation®Store."
+  },
+  {
+   "id": "cff033dd",
+   "otisk": "0e26cbdb",
+   "cs": "získal(a) platinovou trofej v „%1“!"
+  },
+  {
+   "id": "c5ca08b9",
+   "otisk": "c801dd9d",
+   "cs": "získal(a) trofej v „%1“!"
+  },
+  {
+   "id": "86001c94",
+   "otisk": "dc3913fe",
+   "cs": "To se mi líbí"
+  },
+  {
+   "id": "3b7fb379",
+   "otisk": "8b7b7901",
+   "cs": "%1 – líbí se."
+  },
+  {
+   "id": "93748b2c",
+   "otisk": "07bf46ee",
+   "cs": "%1 a %2 – líbí se."
+  },
+  {
+   "id": "26e19230",
+   "otisk": "7257b3f9",
+   "cs": "Počet lidí, kterým se to líbí: %1."
+  },
+  {
+   "id": "f3046794",
+   "otisk": "a5aa3efc",
+   "cs": "hraje poprvé „%1“."
+  },
+  {
+   "id": "272a5fcd",
+   "otisk": "3f55b969",
+   "cs": "předobjednal(a) „%1“ v PlayStation®Store."
+  },
+  {
+   "id": "12194889",
+   "otisk": "9da6da26",
+   "cs": "předobjednal(a) „%1“ za zvýhodněnou cenu pro PlayStation®Plus."
+  },
+  {
+   "id": "0b682f67",
+   "otisk": "779f86ee",
+   "cs": "předobjednal(a) „%1“, dostupné výhradně v PlayStation®Plus."
+  },
+  {
+   "id": "93a35ccd",
+   "otisk": "7100b104",
+   "cs": "zakoupil(a) „%1“ za zvýhodněnou cenu pro PlayStation®Plus."
+  },
+  {
+   "id": "39b84bcb",
+   "otisk": "3ac4797c",
+   "cs": "zakoupil(a) „%1“, dostupné výhradně v PlayStation®Plus."
+  },
+  {
+   "id": "bdee67ba",
+   "otisk": "11240940",
+   "cs": "ohodnotil(a) „%1“ v PlayStation®Store. Počet hvězdiček: 1."
+  },
+  {
+   "id": "65771825",
+   "otisk": "f8054ef6",
+   "cs": "ohodnotil(a) „%1“ v PlayStation®Store. Počet hvězdiček: %2."
+  },
+  {
+   "id": "9553b3f9",
+   "otisk": "ddc8a0a4",
+   "cs": "získal(a) „%1“ v PlayStation®Store zdarma."
+  },
+  {
+   "id": "9194bfeb",
+   "otisk": "ce90d8c6",
+   "cs": "získal(a) „%1“ jako výhodu členství PlayStation®Plus."
+  },
+  {
+   "id": "d84b37b5",
+   "otisk": "5cf5d09c",
+   "cs": "získal(a) „%1“, dostupné výhradně v PlayStation®Plus."
+  },
+  {
+   "id": "4d8b3b0c",
+   "otisk": "ff06a3eb",
+   "cs": "Použít na vše"
+  },
+  {
+   "id": "64e52b14",
+   "otisk": "bfe20083",
+   "cs": "Baterie je téměř vybitá.\nPřipojte napájecí adaptér."
+  },
+  {
+   "id": "47e9fb6a",
+   "otisk": "8c901560",
+   "cs": "Tato stránka používá údaje o poloze.\nChcete pokračovat?"
+  },
+  {
+   "id": "adcd9adf",
+   "otisk": "aefbdef3",
+   "cs": "Zrušit"
+  },
+  {
+   "id": "59cf92e5",
+   "otisk": "ee1061a0",
+   "cs": "Certifikát"
+  },
+  {
+   "id": "45285d4b",
+   "otisk": "0f22c809",
+   "cs": "Komentáře: %1"
+  },
+  {
+   "id": "38c3968c",
+   "otisk": "01beae27",
+   "cs": "Potvrdit"
+  },
+  {
+   "id": "9dcc19eb",
+   "otisk": "b5e1c452",
+   "cs": "Připojit k PC"
+  },
+  {
+   "id": "b9650c36",
+   "otisk": "1b4d3674",
+   "cs": "Připojování...\nČekejte prosím."
+  },
+  {
+   "id": "3f2e6408",
+   "otisk": "7d9bf4e0",
+   "cs": "Kopírovat"
+  },
+  {
+   "id": "13ec7ef2",
+   "otisk": "5aa0bce7",
+   "cs": "Vyjmout"
+  },
+  {
+   "id": "0c3042a3",
+   "otisk": "f47554d3",
+   "cs": "dubna"
+  },
+  {
+   "id": "b2cb0348",
+   "otisk": "e05cdc14",
+   "cs": "srpna"
+  },
+  {
+   "id": "9ba1e9fe",
+   "otisk": "4f9d553a",
+   "cs": "prosince"
+  },
+  {
+   "id": "6f86bd4f",
+   "otisk": "c832daf1",
+   "cs": "února"
+  },
+  {
+   "id": "21485e31",
+   "otisk": "bea70ca7",
+   "cs": "ledna"
+  },
+  {
+   "id": "5fe3c9a3",
+   "otisk": "683bf75f",
+   "cs": "července"
+  },
+  {
+   "id": "f647f67e",
+   "otisk": "c1523df1",
+   "cs": "června"
+  },
+  {
+   "id": "719e729d",
+   "otisk": "1aa7d010",
+   "cs": "března"
+  },
+  {
+   "id": "c91c5681",
+   "otisk": "933a3368",
+   "cs": "května"
+  },
+  {
+   "id": "788a43d8",
+   "otisk": "a92bab0f",
+   "cs": "listopadu"
+  },
+  {
+   "id": "7fbfd68f",
+   "otisk": "34e88f17",
+   "cs": "října"
+  },
+  {
+   "id": "ca6c44cd",
+   "otisk": "df02feb2",
+   "cs": "září"
+  },
+  {
+   "id": "f1811d32",
+   "otisk": "13a881c4",
+   "cs": "Odstranit"
+  },
+  {
+   "id": "ae6156bd",
+   "otisk": "144af5f4",
+   "cs": "Tato aktivita bude odstraněna."
+  },
+  {
+   "id": "a4d8b748",
+   "otisk": "f285eada",
+   "cs": "Tento komentář bude odstraněn."
+  },
+  {
+   "id": "2a6ddb5b",
+   "otisk": "9a8866fa",
+   "cs": "Zobrazit certifikát"
+  },
+  {
+   "id": "9b260eef",
+   "otisk": "3a59589e",
+   "cs": "Nekopírovat"
+  },
+  {
+   "id": "306c5b4a",
+   "otisk": "0b7af226",
+   "cs": "Aplikaci Content Manager Assistant můžete stáhnout také z následujícího webu:"
+  },
+  {
+   "id": "073045e0",
+   "otisk": "3ac52f7c",
+   "cs": "získal(a) platinovou trofej ze sítě PlayStation™Network v „%1“!"
+  },
+  {
+   "id": "f5f2e472",
+   "otisk": "33c0129e",
+   "cs": "získal(a) trofeje ze sítě PlayStation™Network v „%1“! Počet: %2."
+  },
+  {
+   "id": "084c2f87",
+   "otisk": "ce7b2e4e",
+   "cs": "získal(a) trofej ze sítě PlayStation™Network v „%1“!"
+  },
+  {
+   "id": "49e0f3ad",
+   "otisk": "c2d4709b",
+   "cs": "Chcete povolit moduly plug-in vložené na této stránce?"
+  },
+  {
+   "id": "bb3e6d51",
+   "otisk": "f5212778",
+   "cs": "Přejděte na domovskou obrazovku, vyberte [Nastavení] > [PlayStation™Network] > [Aktivace systému] a aktivujte tento systém."
+  },
+  {
+   "id": "1cc9d5b2",
+   "otisk": "d664f3bc",
+   "cs": "Tato aktivita již neexistuje."
+  },
+  {
+   "id": "a9fec161",
+   "otisk": "44087885",
+   "cs": "[Režim Letadlo] je zapnutý."
+  },
+  {
+   "id": "6ff4bfe4",
+   "otisk": "b34a13f1",
+   "cs": "Přístup tohoto účtu do sítě PlayStation™Network byl zakázán nebo dočasně pozastaven."
+  },
+  {
+   "id": "391ba5fa",
+   "otisk": "8d03af90",
+   "cs": "Přístup tohoto systému do sítě PlayStation™Network byl zakázán nebo dočasně pozastaven."
+  },
+  {
+   "id": "fd293287",
+   "otisk": "8a8ebf12",
+   "cs": "Zabezpečení stránky nelze ověřit.\nCN certifikátu poskytnutého serverem neodpovídá názvu hostitele.\n\nChcete stránku zobrazit?"
+  },
+  {
+   "id": "eabdf968",
+   "otisk": "1adcf2a2",
+   "cs": "Zabezpečení stránky nelze ověřit.\n\nChcete stránku zobrazit?"
+  },
+  {
+   "id": "482464cd",
+   "otisk": "e15ddb51",
+   "cs": "Zabezpečení stránky nelze ověřit.\nCertifikát poskytnutý serverem je neplatný.\n\nChcete stránku zobrazit?"
+  },
+  {
+   "id": "eed49a5b",
+   "otisk": "2989370f",
+   "cs": "Zabezpečení stránky nelze ověřit.\nTento systém nemá kořenový certifikát CA poskytnutý serverem.\n\nChcete stránku zobrazit?"
+  },
+  {
+   "id": "279c428d",
+   "otisk": "9ea5eae3",
+   "cs": "Zabezpečení stránky nelze ověřit.\nPlatnost certifikátu poskytnutého serverem vypršela nebo ještě nezačala.\n\nChcete stránku zobrazit?"
+  },
+  {
+   "id": "76c6ff19",
+   "otisk": "aca1e143",
+   "cs": "K zařízení se nepodařilo připojit."
+  },
+  {
+   "id": "4ecf42ba",
+   "otisk": "908316eb",
+   "cs": "[Připojit k internetu] je vypnuto."
+  },
+  {
+   "id": "ef8264a0",
+   "otisk": "8d2a4066",
+   "cs": "K počítači se nepodařilo připojit.\nNa počítači se vytváří databáze pro tento systém."
+  },
+  {
+   "id": "b28eeb5d",
+   "otisk": "0d14a8b6",
+   "cs": "K počítači se nepodařilo připojit.\nZkontrolujte, zda je na počítači spuštěna aplikace Content Manager Assistant.\nPokud je spuštěna, zobrazuje se v oznamovací oblasti její ikona."
+  },
+  {
+   "id": "a1eb3f2f",
+   "otisk": "a794f9af",
+   "cs": "K systému PS3™ se nepodařilo připojit."
+  },
+  {
+   "id": "59d5975f",
+   "otisk": "97f7e106",
+   "cs": "K serveru se nepodařilo připojit."
+  },
+  {
+   "id": "139c1684",
+   "otisk": "e7cb549b",
+   "cs": "K serveru se nepodařilo připojit.\nDošlo k chybě DNS."
+  },
+  {
+   "id": "f529c1fd",
+   "otisk": "2a7681cb",
+   "cs": "K serveru nebo zařízení se nepodařilo připojit."
+  },
+  {
+   "id": "5eb9a66f",
+   "otisk": "b47221e8",
+   "cs": "Připojení k serveru bylo ukončeno."
+  },
+  {
+   "id": "56911dd9",
+   "otisk": "b514f375",
+   "cs": "Připojení k serveru nebo zařízení bylo ukončeno."
+  },
+  {
+   "id": "c7a9289f",
+   "otisk": "bb7b4e52",
+   "cs": "Soubor je poškozen. Aplikaci nelze dále používat.\nUkončete ji prosím."
+  },
+  {
+   "id": "0176210c",
+   "otisk": "f5b81245",
+   "cs": "Data jsou poškozena."
+  },
+  {
+   "id": "7f37e762",
+   "otisk": "e2b40cd6",
+   "cs": "Databáze je poškozena.\nTento systém se restartuje."
+  },
+  {
+   "id": "611188eb",
+   "otisk": "3cfdec38",
+   "cs": "Databáze je poškozena.\nRestartujte tento systém."
+  },
+  {
+   "id": "439a4511",
+   "otisk": "e58c2b4a",
+   "cs": "Server DNS nelze použít.\nServer DNS není nastaven. Pokud jste při nastavení připojení k internetu zvolili [Ručně] v části [Nastavení adresy IP] nebo [Nastavení DNS], ověřte, zda jsou správně nastaveny [Primární DNS] a [Sekundární DNS]. V ostatních případech systém možná ještě nezískal adresu IP."
+  },
+  {
+   "id": "95a908a1",
+   "otisk": "2e6acaaa",
+   "cs": "Server DNS nelze použít.\nServer DNS neodpověděl v časovém limitu. Pokud jste při nastavení připojení k internetu zvolili [Ručně] v části [Nastavení adresy IP] nebo [Nastavení DNS], ověřte, zda jsou správně nastaveny [Primární DNS] a [Sekundární DNS]."
+  },
+  {
+   "id": "e9fb03bc",
+   "otisk": "1fddd043",
+   "cs": "Stažení se nezdařilo."
+  },
+  {
+   "id": "65e8c179",
+   "otisk": "af907d6a",
+   "cs": "Došlo k závažné chybě.\nObraťte se na technickou podporu."
+  },
+  {
+   "id": "42d4c19b",
+   "otisk": "8f22283f",
+   "cs": "K použití této funkce se musíte přihlásit do sítě PlayStation™Network."
+  },
+  {
+   "id": "c8fad0b6",
+   "otisk": "f4a10463",
+   "cs": "Soubor je poškozen."
+  },
+  {
+   "id": "929ba9ce",
+   "otisk": "d490e758",
+   "cs": "K internetu se nepodařilo připojit."
+  },
+  {
+   "id": "94802d34",
+   "otisk": "6e58d250",
+   "cs": "K internetu se nepodařilo připojit.\nSystém je připojen v režimu ad hoc."
+  },
+  {
+   "id": "ef8e7795",
+   "otisk": "c2e32048",
+   "cs": "Došlo k chybě JavaScriptu."
+  },
+  {
+   "id": "88a7e424",
+   "otisk": "74663586",
+   "cs": "Soubor se nepodařilo načíst."
+  },
+  {
+   "id": "963be1c9",
+   "otisk": "5c67ae09",
+   "cs": "Načtení se nezdařilo."
+  },
+  {
+   "id": "c1dcf0fa",
+   "otisk": "ef904439",
+   "cs": "Pro přihlášení musíte znovu přijmout podmínky služby / uživatelskou smlouvu a zásady ochrany osobních údajů."
+  },
+  {
+   "id": "fb8f2d1c",
+   "otisk": "3fefa0c3",
+   "cs": "S přihlášením vám musí pomoci držitel přidruženého hlavního účtu.\n\n＜Poznámka pro rodiče nebo zákonného zástupce＞\nAby se držitel podřízeného účtu mohl přihlásit, musíte svým hlavním účtem znovu přijmout podmínky služby / uživatelskou smlouvu a zásady ochrany osobních údajů."
+  },
+  {
+   "id": "dc60454c",
+   "otisk": "90dde035",
+   "cs": "K síti se nepodařilo připojit."
+  },
+  {
+   "id": "c51aa4a4",
+   "otisk": "86244b05",
+   "cs": "Došlo k chybě."
+  },
+  {
+   "id": "62db7093",
+   "otisk": "a083bc40",
+   "cs": "Došlo k chybě.\nUkončete aplikaci a spusťte ji znovu."
+  },
+  {
+   "id": "4cc21c81",
+   "otisk": "052a26e6",
+   "cs": "Počítač byl odpojen."
+  },
+  {
+   "id": "e6446368",
+   "otisk": "277aa7ed",
+   "cs": "Systém PS3™ byl odpojen."
+  },
+  {
+   "id": "7ebe508c",
+   "otisk": "4c063c9e",
+   "cs": "Ukončete veškerý software spuštěný v systému PS3™."
+  },
+  {
+   "id": "72a1b782",
+   "otisk": "e2ea1d51",
+   "cs": "Síť PlayStation™Network je přetížená."
+  },
+  {
+   "id": "31b24123",
+   "otisk": "0ba354e1",
+   "cs": "Síť PlayStation™Network již není k dispozici."
+  },
+  {
+   "id": "cbda11bd",
+   "otisk": "fe2cd937",
+   "cs": "K síti PlayStation™Network se nepodařilo připojit v časovém limitu."
+  },
+  {
+   "id": "43e94314",
+   "otisk": "4d91543d",
+   "cs": "V síti PlayStation™Network právě probíhá údržba."
+  },
+  {
+   "id": "5a036228",
+   "otisk": "4ab12899",
+   "cs": "Soubor se nepodařilo uložit."
+  },
+  {
+   "id": "adaf0eba",
+   "otisk": "a44e9342",
+   "cs": "K serveru se nepodařilo připojit v časovém limitu."
+  },
+  {
+   "id": "cfa85a67",
+   "otisk": "31b9c175",
+   "cs": "Server je momentálně mimo provoz kvůli údržbě."
+  },
+  {
+   "id": "a5412fdd",
+   "otisk": "c6222d1f",
+   "cs": "K serveru nebo zařízení se nepodařilo připojit v časovém limitu."
+  },
+  {
+   "id": "afaab7e2",
+   "otisk": "e5a9bde2",
+   "cs": "Musíte se přihlásit účtem, který je propojen s tímto systémem."
+  },
+  {
+   "id": "df801fbc",
+   "otisk": "80852860",
+   "cs": "Komunikace přes SSL se nezdařila."
+  },
+  {
+   "id": "f91b07b7",
+   "otisk": "c3b902c5",
+   "cs": "Došlo k závažné chybě systémového softwaru.\nTento systém se restartuje."
+  },
+  {
+   "id": "a8cc07f6",
+   "otisk": "8907a7e6",
+   "cs": "Tato operace je dočasně nedostupná."
+  },
+  {
+   "id": "7817bd17",
+   "otisk": "d384253d",
+   "cs": "Tuto operaci nelze s vaším účtem (podřízený účet) provést."
+  },
+  {
+   "id": "77df1981",
+   "otisk": "7aa00be7",
+   "cs": "Tato služba je přetížená."
+  },
+  {
+   "id": "57f1e4c6",
+   "otisk": "659c57a7",
+   "cs": "Tato služba již není k dispozici."
+  },
+  {
+   "id": "d679b275",
+   "otisk": "b33cd88b",
+   "cs": "U této služby právě probíhá údržba."
+  },
+  {
+   "id": "de4aac03",
+   "otisk": "3da5554f",
+   "cs": "Tuto službu nelze s vaším účtem (podřízený účet) používat."
+  },
+  {
+   "id": "546e63c5",
+   "otisk": "41777cc7",
+   "cs": "Tato služba není ve vaší zemi/oblasti k dispozici."
+  },
+  {
+   "id": "7d59bf0c",
+   "otisk": "bc57eb62",
+   "cs": "K serveru se nepodařilo připojit.\nPřistupovali jste k němu příliš často, a přístup je proto omezen. Zkuste to prosím později."
+  },
+  {
+   "id": "3893a86a",
+   "otisk": "a3a9aa04",
+   "cs": "Nejste přihlášeni do sítě PlayStation™Network."
+  },
+  {
+   "id": "c5199337",
+   "otisk": "51e405ab",
+   "cs": "Váš účet nemá použití funkce aktivit povoleno."
+  },
+  {
+   "id": "c85be980",
+   "otisk": "e864c2f8",
+   "cs": "Tato funkce je k dispozici výhradně členům PlayStation®Plus.\n\nPředplaťte si PlayStation®Plus a užívejte si řadu výhod, které členství přináší."
+  },
+  {
+   "id": "ffc2faab",
+   "otisk": "16b220c1",
+   "cs": "Síťové připojení bylo ukončeno."
+  },
+  {
+   "id": "2657a2dc",
+   "otisk": "d558ade1",
+   "cs": "Připojení k síti PlayStation™Network bylo ukončeno."
+  },
+  {
+   "id": "fd709328",
+   "otisk": "2685d2b8",
+   "cs": "[Wi-Fi] je vypnuto."
+  },
+  {
+   "id": "d7d2840b",
+   "otisk": "820dbdf0",
+   "cs": "Přihlašovací ID nebo heslo není správné.\n\nPokud máte zapnuté dvoustupňové ověření, musíte do pole [Heslo] zadat heslo pro nastavení zařízení. Zkontrolujte, zda vám na mobilní telefon přišla textová zpráva o účtu Sony Entertainment Network."
+  },
+  {
+   "id": "7b505bd4",
+   "otisk": "d84acc72",
+   "cs": "Platnost vypršela"
+  },
+  {
+   "id": "1c2c0e54",
+   "otisk": "aa79e23d",
+   "cs": "Platnost do"
+  },
+  {
+   "id": "048e6010",
+   "otisk": "385cc5cf",
+   "cs": "K Facebooku se nepodařilo přihlásit."
+  },
+  {
+   "id": "b992eebc",
+   "otisk": "a99851d4",
+   "cs": "Zapomněli jste heslo?"
+  },
+  {
+   "id": "68e39af7",
+   "otisk": "29e0479c",
+   "cs": "pátek"
+  },
+  {
+   "id": "2bd3b846",
+   "otisk": "c5b38849",
+   "cs": "Přejít do PlayStation®Store"
+  },
+  {
+   "id": "d89d9fdf",
+   "otisk": "d08ce297",
+   "cs": "Skryté trofeje: %1"
+  },
+  {
+   "id": "93a15826",
+   "otisk": "31beeadf",
+   "cs": "Skrytá trofej"
+  },
+  {
+   "id": "e07e110a",
+   "otisk": "1ddd076a",
+   "cs": "Nainstalovat Content Manager Assistant"
+  },
+  {
+   "id": "b8ed3566",
+   "otisk": "d1a1f673",
+   "cs": "Nainstalujte do počítače aplikaci Content Manager Assistant.\nMůžete ji stáhnout z následujícího webu."
+  },
+  {
+   "id": "bb8e69d5",
+   "otisk": "7272075f",
+   "cs": "Dokončete na počítači instalaci aplikace Content Manager Assistant."
+  },
+  {
+   "id": "02923abf",
+   "otisk": "f12a2809",
+   "cs": "Datum vydání"
+  },
+  {
+   "id": "73ce01e5",
+   "otisk": "4d25192b",
+   "cs": "Vydal"
+  },
+  {
+   "id": "682acd82",
+   "otisk": "3d4fd65b",
+   "cs": "Vydáno pro"
+  },
+  {
+   "id": "3399c6ff",
+   "otisk": "85ea12bb",
+   "cs": "Nová stránka se otevře v jiném okně.\nChcete pokračovat?"
+  },
+  {
+   "id": "7d0776ad",
+   "otisk": "3842f2e5",
+   "cs": "Načítání..."
+  },
+  {
+   "id": "d009c150",
+   "otisk": "f47554d3",
+   "cs": "Duben"
+  },
+  {
+   "id": "e079953f",
+   "otisk": "e05cdc14",
+   "cs": "Srpen"
+  },
+  {
+   "id": "0cba8389",
+   "otisk": "4f9d553a",
+   "cs": "Prosinec"
+  },
+  {
+   "id": "7bb0f6e9",
+   "otisk": "c832daf1",
+   "cs": "Únor"
+  },
+  {
+   "id": "f960dae6",
+   "otisk": "bea70ca7",
+   "cs": "Leden"
+  },
+  {
+   "id": "205f3fef",
+   "otisk": "683bf75f",
+   "cs": "Červenec"
+  },
+  {
+   "id": "21797786",
+   "otisk": "c1523df1",
+   "cs": "Červen"
+  },
+  {
+   "id": "37b2a27b",
+   "otisk": "1aa7d010",
+   "cs": "Březen"
+  },
+  {
+   "id": "ff249c2c",
+   "otisk": "933a3368",
+   "cs": "Květen"
+  },
+  {
+   "id": "c31aeaa8",
+   "otisk": "a92bab0f",
+   "cs": "Listopad"
+  },
+  {
+   "id": "3f2324a3",
+   "otisk": "34e88f17",
+   "cs": "Říjen"
+  },
+  {
+   "id": "748e8ffa",
+   "otisk": "df02feb2",
+   "cs": "Září"
+  },
+  {
+   "id": "13d52c74",
+   "otisk": "575375a5",
+   "cs": "pondělí"
+  },
+  {
+   "id": "4494c5de",
+   "otisk": "a28908b0",
+   "cs": "Více"
+  },
+  {
+   "id": "a060aed9",
+   "otisk": "b893e04c",
+   "cs": "Ne"
+  },
+  {
+   "id": "f7b00e5d",
+   "otisk": "c11df919",
+   "cs": "Zatím žádné aktivity."
+  },
+  {
+   "id": "eea137f3",
+   "otisk": "7351b46e",
+   "cs": "„%1“ nelze najít.\nChcete hledat v PlayStation®Store?"
+  },
+  {
+   "id": "92232d9e",
+   "otisk": "e718471a",
+   "cs": "Nepřipojeno.\nMusíte vybrat nebo uložit přístupový bod."
+  },
+  {
+   "id": "9584c25a",
+   "otisk": "192d00ec",
+   "cs": "Během používání této aplikace může být funkce mobilní sítě vypnuta."
+  },
+  {
+   "id": "cbce97b7",
+   "otisk": "85e9d796",
+   "cs": "Během používání této aplikace mohou být síťové funkce vypnuty."
+  },
+  {
+   "id": "0989e4ab",
+   "otisk": "f5c31065",
+   "cs": "Před 1 hodinou"
+  },
+  {
+   "id": "93d80be7",
+   "otisk": "cdac488b",
+   "cs": "Před 1 minutou"
+  },
+  {
+   "id": "813136d5",
+   "otisk": "1caa8876",
+   "cs": "Přepsat"
+  },
+  {
+   "id": "5f5790c1",
+   "otisk": "e0823bbe",
+   "cs": "Vložit"
+  },
+  {
+   "id": "e027c6b3",
+   "otisk": "af710879",
+   "cs": "Ukončete veškerý software spuštěný v systému PS3™."
+  },
+  {
+   "id": "ef8b3350",
+   "otisk": "cc4fff35",
+   "cs": "Vaše heslo již není platné.\nMusíte ho změnit."
+  },
+  {
+   "id": "46f815eb",
+   "otisk": "198267c2",
+   "cs": "Heslo"
+  },
+  {
+   "id": "29a8044e",
+   "otisk": "892b8c53",
+   "cs": "Budete přesměrováni na nešifrovanou stránku.\nChcete pokračovat?"
+  },
+  {
+   "id": "bc69061a",
+   "otisk": "0eeea976",
+   "cs": "K zobrazení stránky je nutné znovu odeslat zadané údaje.\nChcete pokračovat?"
+  },
+  {
+   "id": "c90da54d",
+   "otisk": "5c244aa0",
+   "cs": "sobota"
+  },
+  {
+   "id": "35c6dbdc",
+   "otisk": "764e0170",
+   "cs": "Uložit nové"
+  },
+  {
+   "id": "969ebb29",
+   "otisk": "f2b01fe4",
+   "cs": "Vybrat vše"
+  },
+  {
+   "id": "7d946c1f",
+   "otisk": "e83f2914",
+   "cs": "Po dokončení instalace vyberte [Připojit k PC]."
+  },
+  {
+   "id": "072ac741",
+   "otisk": "39d074fd",
+   "cs": "Vybrat"
+  },
+  {
+   "id": "c321c694",
+   "otisk": "78d26ac1",
+   "cs": "Odeslat"
+  },
+  {
+   "id": "b608aff2",
+   "otisk": "47bbeb9f",
+   "cs": "Odesílání..."
+  },
+  {
+   "id": "87f2130b",
+   "otisk": "85394ba6",
+   "cs": "Sériové číslo"
+  },
+  {
+   "id": "db2420f4",
+   "otisk": "5b3f6ed2",
+   "cs": "Byli jste odhlášeni ze sítě PlayStation™Network."
+  },
+  {
+   "id": "27b537bd",
+   "otisk": "77dbf21b",
+   "cs": "Zaregistrovat se"
+  },
+  {
+   "id": "bdccff2e",
+   "otisk": "7dc87158",
+   "cs": "Stav připojení k internetu ověřte u svého poskytovatele internetu."
+  },
+  {
+   "id": "67a9d53d",
+   "otisk": "dec99b53",
+   "cs": "Pokud se nelze připojit k síti PlayStation™Network, zkontrolujte její stav na webu společnosti Sony Interactive Entertainment pro vaši oblast."
+  },
+  {
+   "id": "3d75d774",
+   "otisk": "a764785c",
+   "cs": "Pokud se nelze připojit k serveru mimo síť PlayStation™Network, zkontrolujte stav daného serveru."
+  },
+  {
+   "id": "1de6d678",
+   "otisk": "85d1fb13",
+   "cs": "Aplikaci musíte znovu stáhnout ze seznamu [Download List] v [PS Store]."
+  },
+  {
+   "id": "0aa1805a",
+   "otisk": "ab080f6c",
+   "cs": "Restartujte přístupový bod (bezdrátový router)."
+  },
+  {
+   "id": "430c46ac",
+   "otisk": "10855ef7",
+   "cs": "Restartujte tento systém."
+  },
+  {
+   "id": "06c0a07a",
+   "otisk": "e72c945f",
+   "cs": "Resetujte přístupový bod a znovu se k němu připojte: na domovské obrazovce vyberte [Nastavení] > [Síť] > [Nastavení Wi-Fi]. Podrobnosti najdete v návodu k přístupovému bodu."
+  },
+  {
+   "id": "ef8f2ad5",
+   "otisk": "b9112ebe",
+   "cs": "Resetujte přístupový bod a znovu se k němu připojte: na domovské obrazovce vyberte [Nastavení] > [Síť] > [Nastavení připojení k internetu]. Podrobnosti najdete v návodu k přístupovému bodu."
+  },
+  {
+   "id": "be3193ab",
+   "otisk": "421ce4ea",
+   "cs": "Stav připojení k internetu zkontrolujete, když na domovské obrazovce vyberete [Nastavení] > [Síť] > [Test připojení k internetu]."
+  },
+  {
+   "id": "a1802098",
+   "otisk": "80692888",
+   "cs": "Aktualizujte firmware přístupového bodu na nejnovější verzi. Podrobnosti najdete v návodu k přístupovému bodu."
+  },
+  {
+   "id": "970b3dde",
+   "otisk": "bbff4d4a",
+   "cs": "Zkontrolujte, zda je spuštěna aplikace Content Manager Assistant.\nPokud je spuštěna, zobrazuje se v oznamovací oblasti její ikona."
+  },
+  {
+   "id": "d5914d6c",
+   "otisk": "930d452a",
+   "cs": "Zastavit JavaScript na této stránce"
+  },
+  {
+   "id": "b155eb5e",
+   "otisk": "695dd705",
+   "cs": "Už se mi nelíbí"
+  },
+  {
+   "id": "5b1457ad",
+   "otisk": "492ccaab",
+   "cs": "Nahlásit"
+  },
+  {
+   "id": "0d47d642",
+   "otisk": "ed102975",
+   "cs": "Připojit se k PlayStation®Plus"
+  },
+  {
+   "id": "22cebd61",
+   "otisk": "33cfd095",
+   "cs": "Doporučené kroky"
+  },
+  {
+   "id": "5288d158",
+   "otisk": "69194687",
+   "cs": "Doporučené kroky (PC)"
+  },
+  {
+   "id": "9a721774",
+   "otisk": "74de35f8",
+   "cs": "Doporučené kroky (systém PS3™)"
+  },
+  {
+   "id": "d5660b7c",
+   "otisk": "1d968771",
+   "cs": "neděle"
+  },
+  {
+   "id": "e8e8c3d2",
+   "otisk": "20eab1ad",
+   "cs": "Musíte aktualizovat systémový software."
+  },
+  {
+   "id": "6578516f",
+   "otisk": "f44061c7",
+   "cs": "Musíte aktualizovat systémový software tohoto systému."
+  },
+  {
+   "id": "300be5e1",
+   "otisk": "06aea879",
+   "cs": "čtvrtek"
+  },
+  {
+   "id": "b6398a70",
+   "otisk": "ac6463a3",
+   "cs": "Bronzová"
+  },
+  {
+   "id": "783fee2e",
+   "otisk": "a298a7fd",
+   "cs": "Zlatá"
+  },
+  {
+   "id": "73394904",
+   "otisk": "cf9bd3ab",
+   "cs": "Platinová"
+  },
+  {
+   "id": "9e13a191",
+   "otisk": "1edf915a",
+   "cs": "Stříbrná"
+  },
+  {
+   "id": "2f0c3670",
+   "otisk": "7f32071c",
+   "cs": "Zkuste následující."
+  },
+  {
+   "id": "eee47b91",
+   "otisk": "d8e729ff",
+   "cs": "Nainstalujte do počítače aplikaci Content Manager Assistant.\nPo výběru [Nainstalovat Content Manager Assistant] začne na počítači instalace."
+  },
+  {
+   "id": "6d9606f6",
+   "otisk": "7c92b316",
+   "cs": "úterý"
+  },
+  {
+   "id": "70b7cb99",
+   "otisk": "9caaf351",
+   "cs": "Na domovské obrazovce tohoto systému vyberte [Nastavení] > [Systém] a vypněte [Napájení přes USB]."
+  },
+  {
+   "id": "546d7c0e",
+   "otisk": "73114497",
+   "cs": "Aktualizujte na počítači aplikaci Content Manager Assistant."
+  },
+  {
+   "id": "54b013f8",
+   "otisk": "1430f529",
+   "cs": "Aktualizujte systémový software systému PS3™."
+  },
+  {
+   "id": "6c2b7e72",
+   "otisk": "81a4153e",
+   "cs": "Aktualizovat systémový software"
+  },
+  {
+   "id": "4a10cc39",
+   "otisk": "3276fd9b",
+   "cs": "Uživatelské jméno"
+  },
+  {
+   "id": "f3c900e6",
+   "otisk": "a67676fe",
+   "cs": "Počet dní: %1"
+  },
+  {
+   "id": "0370a5c7",
+   "otisk": "66995e87",
+   "cs": "Před %1 dny"
+  },
+  {
+   "id": "3a2a7190",
+   "otisk": "db082633",
+   "cs": "Před %1 h"
+  },
+  {
+   "id": "a6d44f10",
+   "otisk": "6fcf6ebd",
+   "cs": "Před %1 min"
+  },
+  {
+   "id": "e0c1d39e",
+   "otisk": "1e2ed55b",
+   "cs": "Před %1 měs."
+  },
+  {
+   "id": "632b6733",
+   "otisk": "75b3e91e",
+   "cs": "Čekejte prosím..."
+  },
+  {
+   "id": "b15c7c1e",
+   "otisk": "f993ce67",
+   "cs": "středa"
+  },
+  {
+   "id": "c29786d5",
+   "otisk": "b8881dcc",
+   "cs": "K používání této aplikace je nutná Wi-Fi."
+  },
+  {
+   "id": "43a87c3c",
+   "otisk": "9327d96e",
+   "cs": "K této akci je nutná Wi-Fi."
+  },
+  {
+   "id": "e7504941",
+   "otisk": "4a9df0b3",
+   "cs": "Napsat komentář"
+  },
+  {
+   "id": "18a9da04",
+   "otisk": "da714102",
+   "cs": "Ano"
+  }
+ ]
+}

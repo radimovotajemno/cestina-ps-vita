@@ -1,0 +1,81 @@
+{
+ "file": "vsh/import_savedata/import_savedata_plugin.rco",
+ "crc32": "01e0d321",
+ "strings": [
+  {
+   "id": "dbd996d0",
+   "otisk": "59b043e9",
+   "cs": "Následující aplikace se ukončí."
+  },
+  {
+   "id": "1b884f44",
+   "otisk": "7420eee5",
+   "cs": "Nejsou zde žádná uložená data, která by tato aplikace mohla použít.\nPokud jsou uložená data, která chcete použít, na kartě PS Vita, vyberte na obrazovce LiveArea™ ikonu importu uložených dat."
+  },
+  {
+   "id": "f022d7c1",
+   "otisk": "1a6a5bed",
+   "cs": "K provedení této operace musíte do systému vložit paměťovou kartu."
+  },
+  {
+   "id": "9a7f2947",
+   "otisk": "e3b5585a",
+   "cs": "Chcete-li používat uložená data z jiných aplikací, musíte do tohoto systému vložit paměťovou kartu."
+  },
+  {
+   "id": "96f41016",
+   "otisk": "9c45888b",
+   "cs": "Karta PS Vita byla vyjmuta."
+  },
+  {
+   "id": "11b4b2cb",
+   "otisk": "556abfcb",
+   "cs": "Importováno:"
+  },
+  {
+   "id": "e09b09fe",
+   "otisk": "81253363",
+   "cs": "Na paměťové kartě jsou dříve importovaná uložená data z jiné aplikace.\nSystém přepíše následující uložená data.\nChcete pokračovat?"
+  },
+  {
+   "id": "f5d58b09",
+   "otisk": "ac1ce5f7",
+   "cs": "Importování...\nČekejte prosím."
+  },
+  {
+   "id": "3babf33c",
+   "otisk": "b4953a63",
+   "cs": "Na paměťové kartě není dost volného místa.\nJe potřeba ještě alespoň %1."
+  },
+  {
+   "id": "f427480d",
+   "otisk": "ef96959e",
+   "cs": "Vložte kartu PS Vita s touto aplikací."
+  },
+  {
+   "id": "6212544a",
+   "otisk": "bbe63721",
+   "cs": "Na kartě PS Vita nebyla nalezena uložená data, která by tato aplikace mohla použít."
+  },
+  {
+   "id": "beaccc29",
+   "otisk": "77f9a99b",
+   "cs": "Uložená data z jiné aplikace lze nyní používat.\nSpusťte tuto aplikaci."
+  },
+  {
+   "id": "a32deccc",
+   "otisk": "2b737db0",
+   "cs": "Na kartě PS Vita byla nalezena uložená data, která tato aplikace může použít.\nChcete je importovat?"
+  },
+  {
+   "id": "9c9f529b",
+   "otisk": "08e2c17e",
+   "cs": "Tato aplikace může používat uložená data z jiných aplikací."
+  },
+  {
+   "id": "d9d6ccda",
+   "otisk": "cc390883",
+   "cs": "* Pokud jsou uložená data, která chcete použít, na kartě PS Vita, vložte ji a vyberte [OK]."
+  }
+ ]
+}

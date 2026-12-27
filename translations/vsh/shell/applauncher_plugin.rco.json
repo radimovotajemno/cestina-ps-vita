@@ -1,0 +1,331 @@
+{
+ "file": "vsh/shell/applauncher_plugin.rco",
+ "crc32": "4c448fa9",
+ "strings": [
+  {
+   "id": "6f6bb579",
+   "otisk": "0faad6af",
+   "cs": "Platnost této aplikace vyprší za %1 min."
+  },
+  {
+   "id": "b64c92fb",
+   "otisk": "66cb8bab",
+   "cs": "Aplikace byla aktualizována."
+  },
+  {
+   "id": "aa2c6d2a",
+   "otisk": "ac3a8b6e",
+   "cs": "Zpět"
+  },
+  {
+   "id": "e1a6c0f1",
+   "otisk": "696e5cd8",
+   "cs": "Vyberte pozadí stránky."
+  },
+  {
+   "id": "d8d28dad",
+   "otisk": "f39f3237",
+   "cs": "Vytvořit složku"
+  },
+  {
+   "id": "de6ef897",
+   "otisk": "b8bc69c6",
+   "cs": "Tato aplikace bude odstraněna.\n\nChcete-li odstranit její uložená data, vyberte na domovské obrazovce [Správce obsahu]."
+  },
+  {
+   "id": "73a4cfc1",
+   "otisk": "553f5828",
+   "cs": "Tato aplikace bude odstraněna.\n\nChcete-li odstranit její uložená a doplňková data, vyberte na domovské obrazovce [Správce obsahu]."
+  },
+  {
+   "id": "98bb2925",
+   "otisk": "f3064d99",
+   "cs": "Karta PS Vita s touto aplikací není vložena.\nOdstraní se ikona, ostatní data však zůstanou zachována."
+  },
+  {
+   "id": "bd0dd6f9",
+   "otisk": "79581d82",
+   "cs": "Tato aplikace a všechna související data včetně uložených dat budou odstraněna."
+  },
+  {
+   "id": "2f039495",
+   "otisk": "82465182",
+   "cs": "Všechna data související s touto aplikací včetně uložených dat budou odstraněna."
+  },
+  {
+   "id": "6e27aea7",
+   "otisk": "08122dbf",
+   "cs": "Chcete tato uložená data odstranit?"
+  },
+  {
+   "id": "43ec15d9",
+   "otisk": "8016b133",
+   "cs": "Zobrazit instalátor aplikací"
+  },
+  {
+   "id": "18c0105a",
+   "otisk": "618582c0",
+   "cs": "Splňuje podmínky"
+  },
+  {
+   "id": "b7f752b8",
+   "otisk": "017a0e4d",
+   "cs": "Potvrdit"
+  },
+  {
+   "id": "c1223b2b",
+   "otisk": "7954c2bb",
+   "cs": "Na domovské obrazovce vyberte [Nastavení] > [PlayStation™Network] > [Aktivace systému], aktivujte tento systém a poté aplikaci nainstalujte. Nainstalujete ji výběrem příslušného oznámení v seznamu oznámení."
+  },
+  {
+   "id": "d0f637b3",
+   "otisk": "a0161f51",
+   "cs": "Tento obsah se nepodařilo odstranit."
+  },
+  {
+   "id": "33045a31",
+   "otisk": "dce87bbe",
+   "cs": "Soubor na kartě PS Vita je poškozen."
+  },
+  {
+   "id": "338dfc50",
+   "otisk": "ae884395",
+   "cs": "K použití aplikace na této kartě PS Vita musíte vložit paměťovou kartu."
+  },
+  {
+   "id": "4c148ead",
+   "otisk": "a2ada1ad",
+   "cs": "Na paměťové kartě je stejná aplikace.\nChcete-li používat aplikaci na kartě PS Vita, odstraňte stejnou aplikaci z paměťové karty a kartu PS Vita vložte znovu."
+  },
+  {
+   "id": "94c9a0ba",
+   "otisk": "b37ae8ae",
+   "cs": "Aplikaci na této kartě PS Vita nelze použít.\nIkona stejné aplikace je již nainstalována."
+  },
+  {
+   "id": "77f396a2",
+   "otisk": "4c2da8ce",
+   "cs": "Instalace se nezdařila."
+  },
+  {
+   "id": "43562173",
+   "otisk": "c5f63cdf",
+   "cs": "Ikona stejné aplikace je již nainstalována.\nChcete-li tuto aplikaci nainstalovat, zkontrolujte, zda není vložena karta PS Vita s touto aplikací, a odstraňte ikonu aplikace z domovské obrazovky. Aplikaci nainstalujete výběrem příslušného oznámení v seznamu oznámení."
+  },
+  {
+   "id": "b30bdc23",
+   "otisk": "fd625a86",
+   "cs": "Nejsou zde žádná data."
+  },
+  {
+   "id": "45cef25c",
+   "otisk": "1f104673",
+   "cs": "Není vložena žádná karta PS Vita."
+  },
+  {
+   "id": "888126ca",
+   "otisk": "8832dab3",
+   "cs": "Stejná aplikace je i na paměťové kartě.\nChcete ji z paměťové karty odstranit a používat místo ní aplikaci na kartě PS Vita?\nDoplňková data a uložená data budete moci používat i nadále."
+  },
+  {
+   "id": "78d452f9",
+   "otisk": "6490b92c",
+   "cs": "Aplikaci se nepodařilo spustit."
+  },
+  {
+   "id": "37b4d36a",
+   "otisk": "d533430b",
+   "cs": "Tento soubor není s tímto systémem kompatibilní."
+  },
+  {
+   "id": "ec7f98d1",
+   "otisk": "8bb01538",
+   "cs": "Složky"
+  },
+  {
+   "id": "96f41016",
+   "otisk": "9c45888b",
+   "cs": "Karta PS Vita byla vyjmuta."
+  },
+  {
+   "id": "02bc18cc",
+   "otisk": "e1dc8643",
+   "cs": "Počet aplikací v tomto systému: %1. Domovská obrazovka jich může zobrazit nejvýše %2. Chcete-li zobrazit chybějící aplikace, odstraňte některé (počet: %3) a systém restartujte."
+  },
+  {
+   "id": "d90c6dbc",
+   "otisk": "9be38186",
+   "cs": "Některé aplikace nejsou zobrazeny. Domovská obrazovka může zobrazit nejvýše 100 aplikací a složek.\nChcete-li zobrazit další, přesuňte aplikace do složek. Poté systém restartujte."
+  },
+  {
+   "id": "a0ae6fe3",
+   "otisk": "545eb133",
+   "cs": "Některé aplikace nejsou zobrazeny. Domovská obrazovka může zobrazit nejvýše 100 aplikací.\nChcete-li zobrazit další, přejděte do režimu úprav, vytvořte složky a přesuňte do nich aplikace. Poté systém restartujte."
+  },
+  {
+   "id": "5f460356",
+   "otisk": "1b0fe947",
+   "cs": "Některé aplikace nejsou zobrazeny.\nZobrazíte je restartováním tohoto systému."
+  },
+  {
+   "id": "eabb577a",
+   "otisk": "42b9c767",
+   "cs": "Nesplňuje podmínky"
+  },
+  {
+   "id": "87a898a2",
+   "otisk": "98fff1b9",
+   "cs": "Informace"
+  },
+  {
+   "id": "2a862367",
+   "otisk": "6484bc9a",
+   "cs": "Instalace..."
+  },
+  {
+   "id": "0d4cc6ba",
+   "otisk": "eb059d1a",
+   "cs": "Instalace aktualizace..."
+  },
+  {
+   "id": "ed93a379",
+   "otisk": "0f204e1f",
+   "cs": "Informace o duševním vlastnictví"
+  },
+  {
+   "id": "3c165504",
+   "otisk": "9109e00f",
+   "cs": "Úroveň %1"
+  },
+  {
+   "id": "e2a2ddcc",
+   "otisk": "215cc311",
+   "cs": "Na paměťové kartě není dost volného místa."
+  },
+  {
+   "id": "e205deb0",
+   "otisk": "e1dc2356",
+   "cs": "Nabídka"
+  },
+  {
+   "id": "74347e49",
+   "otisk": "bdf79aa7",
+   "cs": "Režim přesunu"
+  },
+  {
+   "id": "0bb94aca",
+   "otisk": "3085b3e2",
+   "cs": "Název"
+  },
+  {
+   "id": "3d12adf2",
+   "otisk": "961e319c",
+   "cs": "Historie je prázdná."
+  },
+  {
+   "id": "97546463",
+   "otisk": "80d728c4",
+   "cs": "Bez časového omezení"
+  },
+  {
+   "id": "8b69cf2f",
+   "otisk": "48f0bcef",
+   "cs": "Žádné"
+  },
+  {
+   "id": "113068c8",
+   "otisk": "7de7d981",
+   "cs": "Otevřít"
+  },
+  {
+   "id": "672aaf09",
+   "otisk": "17355e78",
+   "cs": "Rodičovská kontrola"
+  },
+  {
+   "id": "c75a2636",
+   "otisk": "7944c57a",
+   "cs": "Napájení"
+  },
+  {
+   "id": "c398a7a7",
+   "otisk": "40e878c5",
+   "cs": "Balíček PSM Runtime"
+  },
+  {
+   "id": "b7077687",
+   "otisk": "327878fc",
+   "cs": "Maximální počet aplikací na domovské obrazovce: %1. Odstraňte alespoň jednu aplikaci a kartu PS Vita vložte znovu."
+  },
+  {
+   "id": "9b75504e",
+   "otisk": "d9e3a522",
+   "cs": "Domovská obrazovka může zobrazit nejvýše 100 aplikací a složek.\nChcete-li zobrazit další, přesuňte aplikace do složek. Poté kartu PS Vita vložte znovu."
+  },
+  {
+   "id": "4502afc3",
+   "otisk": "3cc8e33f",
+   "cs": "Domovská obrazovka může zobrazit nejvýše 100 aplikací.\nChcete-li zobrazit další, přejděte do režimu úprav, vytvořte složky a přesuňte do nich aplikace. Poté kartu PS Vita vložte znovu."
+  },
+  {
+   "id": "26fcb046",
+   "otisk": "64b6a966",
+   "cs": "Nejprve musíte ukončit spuštěnou hru."
+  },
+  {
+   "id": "5747ec79",
+   "otisk": "b8cf7a6c",
+   "cs": "Zbývající čas"
+  },
+  {
+   "id": "29c686ec",
+   "otisk": "6c4d1020",
+   "cs": "Velikost"
+  },
+  {
+   "id": "40d2b66c",
+   "otisk": "4c01cf0e",
+   "cs": "Začátek"
+  },
+  {
+   "id": "e20b7ebe",
+   "otisk": "2d936f7f",
+   "cs": "Chcete tato doplňková data odstranit?"
+  },
+  {
+   "id": "d37ac965",
+   "otisk": "fad67eec",
+   "cs": "Chcete odstranit uložená data této aplikace?\nOdstraní se i uložená data této aplikace u všech ostatních účtů."
+  },
+  {
+   "id": "f6f78373",
+   "otisk": "95a2e704",
+   "cs": "Chcete tuto opravu odstranit?"
+  },
+  {
+   "id": "d9856323",
+   "otisk": "fbad8e85",
+   "cs": "Získávání trofejí"
+  },
+  {
+   "id": "3db0979d",
+   "otisk": "d9d7457e",
+   "cs": "Historie aktualizací"
+  },
+  {
+   "id": "bcd53a45",
+   "otisk": "0b793740",
+   "cs": "Aktualizováno"
+  },
+  {
+   "id": "2a6326f2",
+   "otisk": "8e2bf89f",
+   "cs": "Verze"
+  },
+  {
+   "id": "ec28b1fe",
+   "otisk": "0c544fab",
+   "cs": "Verze %1"
+  }
+ ]
+}

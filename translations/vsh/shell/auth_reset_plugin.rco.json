@@ -1,0 +1,41 @@
+{
+ "file": "vsh/shell/auth_reset_plugin.rco",
+ "crc32": "88c9f33d",
+ "strings": [
+  {
+   "id": "dfb65cb7",
+   "otisk": "5f7648f7",
+   "cs": "Zapomněli jste přístupový kód?"
+  },
+  {
+   "id": "8fec3b0d",
+   "otisk": "d9767236",
+   "cs": "Obnovit tento systém"
+  },
+  {
+   "id": "03b30e8e",
+   "otisk": "124fcf26",
+   "cs": "Nastavení se vrátí na výchozí hodnoty a všechna data v úložišti systému budou odstraněna.\nOpravdu chcete pokračovat?"
+  },
+  {
+   "id": "141c70c5",
+   "otisk": "2e106611",
+   "cs": "Obnovení dokončeno.\nTento systém se restartuje."
+  },
+  {
+   "id": "6de6166d",
+   "otisk": "52c9ec80",
+   "cs": "Obnovování...\nNevypínejte systém."
+  },
+  {
+   "id": "2efa0c22",
+   "otisk": "e3e2f0d2",
+   "cs": "Pokud přístupový kód zapomenete, budete muset k odemknutí obrazovky tento systém obnovit."
+  },
+  {
+   "id": "ad2e8ab4",
+   "otisk": "e9a54fac",
+   "cs": "Obrazovku nelze odemknout.\nZkuste to prosím později."
+  }
+ ]
+}

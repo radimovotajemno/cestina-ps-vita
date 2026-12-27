@@ -1,0 +1,31 @@
+{
+ "file": "data/external/cdlg/sysupchk_plugin.rco",
+ "crc32": "5512e91a",
+ "strings": [
+  {
+   "id": "e279f399",
+   "otisk": "0c7f5d2c",
+   "cs": "Aktuální verze:"
+  },
+  {
+   "id": "e8e8c3d2",
+   "otisk": "20eab1ad",
+   "cs": "Musíte aktualizovat systémový software."
+  },
+  {
+   "id": "6b6bd4e3",
+   "otisk": "44771fbb",
+   "cs": "Musíte aktualizovat systémový software na verzi %1 nebo novější."
+  },
+  {
+   "id": "6578516f",
+   "otisk": "f44061c7",
+   "cs": "Musíte aktualizovat systémový software tohoto systému."
+  },
+  {
+   "id": "6c2b7e72",
+   "otisk": "81a4153e",
+   "cs": "Aktualizovat systémový software"
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "file": "data/external/cdlg/photoimport_dialog_plugin.rco",
+ "crc32": "b55874c6",
+ "strings": [
+  {
+   "id": "6d110058",
+   "otisk": "5cc06d84",
+   "cs": "Vše"
+  },
+  {
+   "id": "5f8f2e48",
+   "otisk": "7940b717",
+   "cs": "Aplikace"
+  },
+  {
+   "id": "30272b9d",
+   "otisk": "496add2e",
+   "cs": "Podle měsíce"
+  },
+  {
+   "id": "98955b30",
+   "otisk": "0b947ad8",
+   "cs": "Obrázky z fotoaparátu"
+  },
+  {
+   "id": "c1dd3600",
+   "otisk": "0a54baba",
+   "cs": "K paměťové kartě nelze získat přístup."
+  },
+  {
+   "id": "dc27698f",
+   "otisk": "7e65fe1b",
+   "cs": "Není vložena žádná paměťová karta."
+  },
+  {
+   "id": "092d7dd1",
+   "otisk": "1cd8b8dd",
+   "cs": "Galerie"
+  },
+  {
+   "id": "bbd8bf8d",
+   "otisk": "699a11ba",
+   "cs": "Dub %1"
+  },
+  {
+   "id": "76468e60",
+   "otisk": "93cbda12",
+   "cs": "Srp %1"
+  },
+  {
+   "id": "c2b296ee",
+   "otisk": "cba3e4b3",
+   "cs": "Pro %1"
+  },
+  {
+   "id": "f642b1d3",
+   "otisk": "963ec120",
+   "cs": "Úno %1"
+  },
+  {
+   "id": "1eff148d",
+   "otisk": "f1e5a4b4",
+   "cs": "Led %1"
+  },
+  {
+   "id": "663d7a91",
+   "otisk": "324017e2",
+   "cs": "Čvc %1"
+  },
+  {
+   "id": "a2297245",
+   "otisk": "ac1e4840",
+   "cs": "Čvn %1"
+  },
+  {
+   "id": "c80025f8",
+   "otisk": "b60bc4cf",
+   "cs": "Bře %1"
+  },
+  {
+   "id": "bc307937",
+   "otisk": "91ea0864",
+   "cs": "Kvě %1"
+  },
+  {
+   "id": "1d05886c",
+   "otisk": "82da57b6",
+   "cs": "Lis %1"
+  },
+  {
+   "id": "d78554c3",
+   "otisk": "b84a08b9",
+   "cs": "Říj %1"
+  },
+  {
+   "id": "98aebd42",
+   "otisk": "09e905d7",
+   "cs": "Zář %1"
+  },
+  {
+   "id": "57c985df",
+   "otisk": "45f74b06",
+   "cs": "Nejsou zde žádné obrázky."
+  },
+  {
+   "id": "e386b09e",
+   "otisk": "ed99a80f",
+   "cs": "Nejsou zde žádné playlisty."
+  },
+  {
+   "id": "8b69cf2f",
+   "otisk": "48f0bcef",
+   "cs": "Žádné"
+  },
+  {
+   "id": "f274f688",
+   "otisk": "4d897d71",
+   "cs": "Ostatní"
+  },
+  {
+   "id": "93777e84",
+   "otisk": "bd3d96b2",
+   "cs": "Fotky"
+  },
+  {
+   "id": "63e80e43",
+   "otisk": "59c87040",
+   "cs": "Playlisty"
+  },
+  {
+   "id": "7189b694",
+   "otisk": "5b10d649",
+   "cs": "Snímek obrazovky"
+  },
+  {
+   "id": "632b6733",
+   "otisk": "75b3e91e",
+   "cs": "Čekejte prosím..."
+  }
+ ]
+}

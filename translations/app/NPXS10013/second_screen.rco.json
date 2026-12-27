@@ -1,0 +1,51 @@
+{
+ "file": "app/NPXS10013/second_screen.rco",
+ "crc32": "bb54f951",
+ "strings": [
+  {
+   "id": "2fb5e079",
+   "otisk": "9528c467",
+   "cs": "Připojení k systému PS4™ se přeruší.\nChcete pokračovat?"
+  },
+  {
+   "id": "b52cbcf5",
+   "otisk": "c144f858",
+   "cs": "K systému PS4™ se nepodařilo připojit."
+  },
+  {
+   "id": "dc11191d",
+   "otisk": "31eb8e63",
+   "cs": "Připojení k systému PS4™ bylo ztraceno."
+  },
+  {
+   "id": "526227f6",
+   "otisk": "c844b14f",
+   "cs": "Stránku nelze zobrazit.\nChcete-li ji zobrazit, zkuste ukončit následující aplikaci."
+  },
+  {
+   "id": "319bd43b",
+   "otisk": "3ec5412e",
+   "cs": "Tato obrazovka se momentálně nepoužívá."
+  },
+  {
+   "id": "83e8e2f1",
+   "otisk": "e91ca73d",
+   "cs": "Obrazovku ze systému PS4™ nelze zobrazit."
+  },
+  {
+   "id": "9354dfa7",
+   "otisk": "4ff4753d",
+   "cs": "Zkusit znovu"
+  },
+  {
+   "id": "43ea310f",
+   "otisk": "131eda10",
+   "cs": "Přejetí: procházet"
+  },
+  {
+   "id": "b686dc24",
+   "otisk": "b5751ac2",
+   "cs": "Klepnutí: potvrdit"
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "file": "vsh/shell/power_manage_plugin.rco",
+ "crc32": "8dff61fd",
+ "strings": [
+  {
+   "id": "63d6eafd",
+   "otisk": "9ff080fc",
+   "cs": "Baterie ovladače %1 je téměř vybitá."
+  },
+  {
+   "id": "c83c86a8",
+   "otisk": "109a1cc7",
+   "cs": "Zadejte aktuální přístupový kód."
+  },
+  {
+   "id": "9259fdd8",
+   "otisk": "06aff18b",
+   "cs": "Zadejte přístupový kód rodičovské kontroly."
+  },
+  {
+   "id": "baaa38f8",
+   "otisk": "1b1d2358",
+   "cs": "Odemkněte obrazovku zadáním přístupového kódu."
+  },
+  {
+   "id": "386afa71",
+   "otisk": "6065ffcf",
+   "cs": "Přístupový kód není správný."
+  },
+  {
+   "id": "a07755bf",
+   "otisk": "176d9286",
+   "cs": "Přístupový kód není správný.\nZadejte ho znovu.\n(Zbývá pokusů: %1)"
+  },
+  {
+   "id": "4ba5296b",
+   "otisk": "9ef2e250",
+   "cs": "Obrazovku nelze odemknout, dokud neuplyne určitá doba.\nZkuste to prosím později."
+  },
+  {
+   "id": "d7729d8f",
+   "otisk": "e91b71c0",
+   "cs": "Přístupové kódy se neshodují."
+  },
+  {
+   "id": "13bd7346",
+   "otisk": "dc69142a",
+   "cs": "Zařízení USB již nelze dále napájet.\nOdpojte ho."
+  },
+  {
+   "id": "816ba07f",
+   "otisk": "4b136a22",
+   "cs": "Systém je přehřátý. Přejde do pohotovostního režimu."
+  },
+  {
+   "id": "fa617a89",
+   "otisk": "8ded0c2d",
+   "cs": "Vypnout"
+  },
+  {
+   "id": "544d19aa",
+   "otisk": "90ac720c",
+   "cs": "Všechny aplikace se ukončí a systém se vypne. Tuto možnost vyberte, než odpojíte napájecí kabel.\n\nPři příštím použití zapnete tento systém stisknutím jeho tlačítka napájení."
+  },
+  {
+   "id": "91108228",
+   "otisk": "79a5ab68",
+   "cs": "Stiskněte tlačítko PS."
+  },
+  {
+   "id": "03a07570",
+   "otisk": "cdab4700",
+   "cs": "Zadejte nový přístupový kód znovu."
+  },
+  {
+   "id": "431e5b32",
+   "otisk": "ee255b64",
+   "cs": "Zadejte přístupový kód znovu."
+  },
+  {
+   "id": "2cd8ffb3",
+   "otisk": "370abf98",
+   "cs": "Nastavte nový přístupový kód."
+  },
+  {
+   "id": "1dfc949b",
+   "otisk": "747dbb39",
+   "cs": "Nastavte přístupový kód rodičovské kontroly."
+  },
+  {
+   "id": "8bd6afe9",
+   "otisk": "0c090c0a",
+   "cs": "Nastavte přístupový kód k odemykání obrazovky."
+  },
+  {
+   "id": "6186ab04",
+   "otisk": "f76cd1b2",
+   "cs": "Pohotovostní režim"
+  },
+  {
+   "id": "b1894295",
+   "otisk": "7004d4ca",
+   "cs": "Při příštím použití tento systém rychle zapnete. Můžete také nabíjet bezdrátový ovladač. Když je systém v pohotovostním režimu, neodpojujte napájecí kabel.\n\nSystém znovu zapnete stisknutím tlačítka PS na bezdrátovém ovladači."
+  },
+  {
+   "id": "d826fadb",
+   "otisk": "af1c2dfc",
+   "cs": "Toto zařízení není podporováno."
+  },
+  {
+   "id": "d38dfcda",
+   "otisk": "42612fa8",
+   "cs": "Další bezdrátové ovladače nelze připojit."
+  }
+ ]
+}

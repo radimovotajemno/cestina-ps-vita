@@ -1,0 +1,106 @@
+{
+ "file": "data/external/cdlg/companion_dialog_plugin.rco",
+ "crc32": "23bab234",
+ "strings": [
+  {
+   "id": "aa2c6d2a",
+   "otisk": "ac3a8b6e",
+   "cs": "Zpět"
+  },
+  {
+   "id": "f584d3d2",
+   "otisk": "e4ebf4d4",
+   "cs": "Připojování k systému PS4™..."
+  },
+  {
+   "id": "386afa71",
+   "otisk": "6065ffcf",
+   "cs": "Přístupový kód není správný."
+  },
+  {
+   "id": "6e34f330",
+   "otisk": "bc2e766c",
+   "cs": "K systému PS4™ se nepodařilo připojit v časovém limitu."
+  },
+  {
+   "id": "51bde75d",
+   "otisk": "12a1f23c",
+   "cs": "Systém PS4™ se nepodařilo zaregistrovat."
+  },
+  {
+   "id": "faab5b27",
+   "otisk": "70a09da8",
+   "cs": "Číslo není správné."
+  },
+  {
+   "id": "8b81a07c",
+   "otisk": "d9d0da26",
+   "cs": "Bylo zadáno číslo pro jiného uživatele.\nPřihlaste se do systému PS4™ pod svým účtem, vyberte [Settings] > [Remote Play Connection Settings] > [Add Device] a v tomto systému zadejte číslo z obrazovky systému PS4™."
+  },
+  {
+   "id": "b8f37b13",
+   "otisk": "66ace336",
+   "cs": "V pohotovostním režimu"
+  },
+  {
+   "id": "790ccc4f",
+   "otisk": "c35baf3f",
+   "cs": "Zadejte přístupový kód pro přihlášení do systému PS4™."
+  },
+  {
+   "id": "8a5d28c3",
+   "otisk": "b66a7381",
+   "cs": "Do systému PS4™ se nepodařilo přihlásit."
+  },
+  {
+   "id": "7315d978",
+   "otisk": "26222ff6",
+   "cs": "Do systému PS4™ se nepodařilo přihlásit.\nV systému PS4™ mohou být současně přihlášeni jen 4 lidé."
+  },
+  {
+   "id": "97fa5c30",
+   "otisk": "ed0eccf2",
+   "cs": "Zapnuto"
+  },
+  {
+   "id": "48c77813",
+   "otisk": "673da989",
+   "cs": "V systému PS4™ vyberte [Settings] > [Remote Play Connection Settings] > [Add Device] a zobrazené číslo zadejte do následujícího pole."
+  },
+  {
+   "id": "2225e0f2",
+   "otisk": "7753153c",
+   "cs": "Registrovat"
+  },
+  {
+   "id": "f83d2b89",
+   "otisk": "c1aee482",
+   "cs": "Registrace..."
+  },
+  {
+   "id": "97adecd1",
+   "otisk": "a7647e54",
+   "cs": "Hledání systému PS4™..."
+  },
+  {
+   "id": "2042087f",
+   "otisk": "ecd63059",
+   "cs": "Systém PS4™ nelze najít."
+  },
+  {
+   "id": "4ddf4c2e",
+   "otisk": "f18986a4",
+   "cs": "Vyberte systém PS4™, ke kterému se chcete připojit."
+  },
+  {
+   "id": "e5f5677c",
+   "otisk": "5e4f8209",
+   "cs": "Zapínání systému PS4™..."
+  },
+  {
+   "id": "e9742534",
+   "otisk": "5bc7939e",
+   "cs": "Aktualizujte systémový software systému PS4™."
+  }
+ ]
+}

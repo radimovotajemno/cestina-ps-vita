@@ -1,0 +1,261 @@
+{
+ "file": "app/NPXS10015/telephony_settings_plugin.rco",
+ "crc32": "3591ef58",
+ "strings": [
+  {
+   "id": "c66c4838",
+   "otisk": "a3b70f6f",
+   "cs": "Nastavení APN"
+  },
+  {
+   "id": "0101b30f",
+   "otisk": "8bd8b179",
+   "cs": "Nastaví název přístupového bodu (APN), uživatelské jméno a heslo pro síť, ke které se chcete připojit. Podrobnosti vám sdělí mobilní operátor."
+  },
+  {
+   "id": "90eb777f",
+   "otisk": "a8c3d5b8",
+   "cs": "Automaticky"
+  },
+  {
+   "id": "856d442c",
+   "otisk": "82381e0f",
+   "cs": "Chcete odstraňování zrušit?"
+  },
+  {
+   "id": "61cdcc09",
+   "otisk": "7fb1376c",
+   "cs": "Změnit PIN"
+  },
+  {
+   "id": "47611287",
+   "otisk": "97fb760d",
+   "cs": "Vymazat vše"
+  },
+  {
+   "id": "bbd16c99",
+   "otisk": "b523e6bc",
+   "cs": "Datový roaming"
+  },
+  {
+   "id": "ae9d9440",
+   "otisk": "93b4d27a",
+   "cs": "[Datový roaming] se zapne.\n\nV závislosti na vaší smlouvě vám mohou být účtovány poplatky za roaming. Podrobnosti vám sdělí mobilní operátor."
+  },
+  {
+   "id": "226ffbe6",
+   "otisk": "6b030b7d",
+   "cs": "Nastavení APN bude odstraněno."
+  },
+  {
+   "id": "563ced8e",
+   "otisk": "2e1c0a26",
+   "cs": "Vybraná sdělení budou odstraněna."
+  },
+  {
+   "id": "9485b54c",
+   "otisk": "3d04289c",
+   "cs": "Zadejte aktuální PIN."
+  },
+  {
+   "id": "f0ea9421",
+   "otisk": "ee80936d",
+   "cs": "Zadejte PIN."
+  },
+  {
+   "id": "9828bc94",
+   "otisk": "2e629f63",
+   "cs": "Zadejte kód PUK."
+  },
+  {
+   "id": "c9406000",
+   "otisk": "231f7eda",
+   "cs": "Zadejte kód k odblokování SIM."
+  },
+  {
+   "id": "82ec9074",
+   "otisk": "1012c0c8",
+   "cs": "Zadejte kód k odemknutí SIM."
+  },
+  {
+   "id": "ce7f88be",
+   "otisk": "86c491c2",
+   "cs": "K vybranému operátorovi se nepodařilo připojit."
+  },
+  {
+   "id": "ca075200",
+   "otisk": "fe19e5b2",
+   "cs": "PIN se nepodařilo odemknout.\nObraťte se na svého mobilního operátora."
+  },
+  {
+   "id": "999697ae",
+   "otisk": "d55d022b",
+   "cs": "Některá sdělení se nepodařilo odstranit."
+  },
+  {
+   "id": "71633739",
+   "otisk": "fd69f1e3",
+   "cs": "K použití této funkce je nutné zřídit AT&T DataConnect Pass.\nNa domovské obrazovce vyberte [Mobilní operátor] a pokračujte v nastavení."
+  },
+  {
+   "id": "517155e8",
+   "otisk": "3c9afdde",
+   "cs": "Nejsou k dispozici žádní operátoři."
+  },
+  {
+   "id": "a48b2f66",
+   "otisk": "ef35958c",
+   "cs": "Není vložena karta SIM.\nChcete-li používat mobilní síť, vypněte tento systém, vložte kartu SIM a systém znovu zapněte."
+  },
+  {
+   "id": "8cc4d534",
+   "otisk": "0f5107c5",
+   "cs": "PIN není správný.\nZadejte ho znovu."
+  },
+  {
+   "id": "445a88bc",
+   "otisk": "dc1a5ea1",
+   "cs": "PIN je zablokován.\nK odblokování je nutné zadat kód PUK."
+  },
+  {
+   "id": "4cd50841",
+   "otisk": "ea6f2cbe",
+   "cs": "PIN se neshoduje."
+  },
+  {
+   "id": "a4cfffec",
+   "otisk": "8d6c1248",
+   "cs": "Kód PUK není správný. Zadejte ho znovu."
+  },
+  {
+   "id": "b903a54a",
+   "otisk": "360cfd81",
+   "cs": "Vložená karta SIM není s tímto systémem kompatibilní.\n\nChcete-li používat mobilní síť, vypněte tento systém, vložte kompatibilní kartu SIM a systém znovu zapněte."
+  },
+  {
+   "id": "b724db71",
+   "otisk": "2e500dda",
+   "cs": "Kód k odblokování SIM není správný.\nZadejte ho znovu."
+  },
+  {
+   "id": "8b921bb8",
+   "otisk": "e4d68c13",
+   "cs": "Zámek SIM tohoto systému se nepodařilo zrušit.\nFunkce mobilní sítě byla trvale vypnuta."
+  },
+  {
+   "id": "dc4b45ba",
+   "otisk": "cbbffc78",
+   "cs": "Kód k odemknutí SIM není správný.\nZadejte ho znovu."
+  },
+  {
+   "id": "dbe5717d",
+   "otisk": "3f297e3d",
+   "cs": "Mobilní sítě již nelze používat.\nKe zrušení zámku SIM tohoto systému je nutné zadat kód k odblokování SIM."
+  },
+  {
+   "id": "d5ad2bba",
+   "otisk": "b898aa05",
+   "cs": "Aktualizace firmwaru"
+  },
+  {
+   "id": "17f0ebdf",
+   "otisk": "57da220d",
+   "cs": "Zamknout kartu SIM"
+  },
+  {
+   "id": "13709032",
+   "otisk": "2ace16ee",
+   "cs": "Pokud toto nastavení zapnete, karta SIM se zamkne."
+  },
+  {
+   "id": "8361a949",
+   "otisk": "d9ebef7f",
+   "cs": "Ručně"
+  },
+  {
+   "id": "7c3576e5",
+   "otisk": "a2e79a93",
+   "cs": "Mobilní síť"
+  },
+  {
+   "id": "6243e941",
+   "otisk": "b86f9109",
+   "cs": "Když není k dispozici Wi-Fi, systém se připojí přes mobilní síť. Pokud toto nastavení vypnete, nebude možné se přes mobilní síť připojit."
+  },
+  {
+   "id": "bf3527eb",
+   "otisk": "4e0e270e",
+   "cs": "Nastavení mobilní sítě"
+  },
+  {
+   "id": "abbf7526",
+   "otisk": "b07f10ab",
+   "cs": "Nejsou zde žádná sdělení."
+  },
+  {
+   "id": "72209fa4",
+   "otisk": "26769863",
+   "cs": "Nepřipojeno.\n[Režim Letadlo] je zapnutý."
+  },
+  {
+   "id": "f2584271",
+   "otisk": "05c366fa",
+   "cs": "Sdělení operátora"
+  },
+  {
+   "id": "3ad1333a",
+   "otisk": "3ca247b6",
+   "cs": "Připojit se můžete, jen pokud má váš operátor s vybraným operátorem roamingovou smlouvu.\nV závislosti na vaší smlouvě vám mohou být účtovány poplatky za roaming. Podrobnosti vám sdělí mobilní operátor."
+  },
+  {
+   "id": "4d1b3b12",
+   "otisk": "9a8c3da8",
+   "cs": "Nastavení operátora"
+  },
+  {
+   "id": "4ee58314",
+   "otisk": "67cbe3a9",
+   "cs": "Určuje způsob připojení k operátorovi. Při volbě [Automaticky] systém vybere z dostupných operátorů sám. Při volbě [Ručně] si operátora vyberete."
+  },
+  {
+   "id": "19bb4234",
+   "otisk": "5a6e26e6",
+   "cs": "Předplacená"
+  },
+  {
+   "id": "1f4ab35c",
+   "otisk": "a37ab6a3",
+   "cs": "Zadejte nový PIN znovu."
+  },
+  {
+   "id": "2e3af5a3",
+   "otisk": "f3b95aa8",
+   "cs": "Nastavit ručně"
+  },
+  {
+   "id": "aae9e15d",
+   "otisk": "8ab7e307",
+   "cs": "Nastavte nový PIN (4 až 8 číslic)."
+  },
+  {
+   "id": "f2cc31fb",
+   "otisk": "6818a383",
+   "cs": "Nastavení karty SIM"
+  },
+  {
+   "id": "12f2ba1c",
+   "otisk": "3de26f36",
+   "cs": "Zbývá pokusů: %1"
+  },
+  {
+   "id": "faf8800d",
+   "otisk": "bc1bdf58",
+   "cs": "★ Zrušit zámek SIM tohoto systému"
+  },
+  {
+   "id": "43691a5d",
+   "otisk": "753602dc",
+   "cs": "Zámek SIM byl zrušen.\nChcete-li používat mobilní síť, restartujte tento systém."
+  }
+ ]
+}

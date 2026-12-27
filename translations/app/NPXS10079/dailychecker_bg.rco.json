@@ -1,0 +1,26 @@
+{
+ "file": "app/NPXS10079/dailychecker_bg.rco",
+ "crc32": "b43e2330",
+ "strings": [
+  {
+   "id": "e9fb03bc",
+   "otisk": "1fddd043",
+   "cs": "Stažení se nezdařilo."
+  },
+  {
+   "id": "1783055c",
+   "otisk": "1c6a2dc0",
+   "cs": "Předobjednaný obsah si nyní můžete stáhnout."
+  },
+  {
+   "id": "4352a51b",
+   "otisk": "7740a419",
+   "cs": "Informace o trofejích byly synchronizovány se serverem."
+  },
+  {
+   "id": "a3417efa",
+   "otisk": "2fd4d9d6",
+   "cs": "Uložená data byla nahrána do online úložiště."
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "file": "app/NPXS10073/email_bg_plugin.rco",
+ "crc32": "ce9a1e54",
+ "strings": [
+  {
+   "id": "383c9b4d",
+   "otisk": "5e17c206",
+   "cs": "Máte nové zprávy."
+  },
+  {
+   "id": "13e4ae66",
+   "otisk": "0bfafe69",
+   "cs": "Máte 1 nepřečtenou zprávu."
+  },
+  {
+   "id": "0a2acc48",
+   "otisk": "13fcb40f",
+   "cs": "Počet nepřečtených zpráv: %1."
+  }
+ ]
+}

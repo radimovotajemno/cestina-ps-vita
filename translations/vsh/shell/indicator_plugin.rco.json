@@ -1,0 +1,256 @@
+{
+ "file": "vsh/shell/indicator_plugin.rco",
+ "crc32": "2c87ba7e",
+ "strings": [
+  {
+   "id": "b769bd20",
+   "otisk": "c33cd5c7",
+   "cs": "Aplikace byla přidána na domovskou obrazovku."
+  },
+  {
+   "id": "c195603f",
+   "otisk": "37ef64bf",
+   "cs": "Zvuk chatu aplikace [Party] byl vypnut."
+  },
+  {
+   "id": "938a03b0",
+   "otisk": "720fbbda",
+   "cs": "Zvuk chatu aplikace [Party] byl zapnut."
+  },
+  {
+   "id": "95c00005",
+   "otisk": "faca5dd7",
+   "cs": "Baterie je téměř vybitá."
+  },
+  {
+   "id": "ae9cea4d",
+   "otisk": "fc0a6876",
+   "cs": "Chcete kopírování zrušit?"
+  },
+  {
+   "id": "8973c036",
+   "otisk": "b2716079",
+   "cs": "Chcete toto stahování zrušit?"
+  },
+  {
+   "id": "a1f6b06b",
+   "otisk": "c3492e6e",
+   "cs": "Chcete tuto instalaci zrušit?\nPokud ji zrušíte, odstraní se i soubory, které pro ni byly staženy."
+  },
+  {
+   "id": "dc0cc888",
+   "otisk": "1e665054",
+   "cs": "Obsah byl přidán do [%1]."
+  },
+  {
+   "id": "8ea127db",
+   "otisk": "be210c67",
+   "cs": "Kopírování dokončeno."
+  },
+  {
+   "id": "8e351533",
+   "otisk": "0f6d776d",
+   "cs": "Odstranit vše"
+  },
+  {
+   "id": "af9b2409",
+   "otisk": "d4bcd930",
+   "cs": "Oznámení budou odstraněna."
+  },
+  {
+   "id": "79ffd62e",
+   "otisk": "d32ee333",
+   "cs": "Ke stažení tohoto obsahu je nutné připojení Wi-Fi."
+  },
+  {
+   "id": "3daa9cbd",
+   "otisk": "f9d0dcdf",
+   "cs": "Čekání na stažení..."
+  },
+  {
+   "id": "431f4d56",
+   "otisk": "66546b9e",
+   "cs": "Stahování dokončeno."
+  },
+  {
+   "id": "02139f28",
+   "otisk": "6a81abaf",
+   "cs": "Stahování..."
+  },
+  {
+   "id": "9997ed01",
+   "otisk": "29781091",
+   "cs": "Některé položky obsahu se nepodařilo zkopírovat."
+  },
+  {
+   "id": "77f396a2",
+   "otisk": "4c2da8ce",
+   "cs": "Instalace se nezdařila."
+  },
+  {
+   "id": "806b7bb4",
+   "otisk": "bd196a24",
+   "cs": "%1 je nyní online."
+  },
+  {
+   "id": "667dd236",
+   "otisk": "b0eedda6",
+   "cs": "Tip"
+  },
+  {
+   "id": "501258e7",
+   "otisk": "022658a2",
+   "cs": "Čekání na instalaci..."
+  },
+  {
+   "id": "36328571",
+   "otisk": "491eb94e",
+   "cs": "Instalace dokončena."
+  },
+  {
+   "id": "2a862367",
+   "otisk": "6484bc9a",
+   "cs": "Instalace..."
+  },
+  {
+   "id": "c01f4922",
+   "otisk": "fd438013",
+   "cs": "Neplatná SIM"
+  },
+  {
+   "id": "45118bfd",
+   "otisk": "ad8ddad1",
+   "cs": "Líbí se: %1"
+  },
+  {
+   "id": "bb947386",
+   "otisk": "6c86f09c",
+   "cs": "Obrazovka LiveArea™ byla obnovena."
+  },
+  {
+   "id": "ecdd2148",
+   "otisk": "95d2a4f8",
+   "cs": "Zamčená SIM"
+  },
+  {
+   "id": "1f2827c8",
+   "otisk": "19f4c437",
+   "cs": "Zbývá %1 min"
+  },
+  {
+   "id": "0b40173f",
+   "otisk": "95f50b64",
+   "cs": "Hudba"
+  },
+  {
+   "id": "a3c092ea",
+   "otisk": "5c86023b",
+   "cs": "Síť vypnuta"
+  },
+  {
+   "id": "187da0f4",
+   "otisk": "3a0a302c",
+   "cs": "Nejsou zde žádná oznámení."
+  },
+  {
+   "id": "c0d915a8",
+   "otisk": "466fa81a",
+   "cs": "Bez signálu"
+  },
+  {
+   "id": "8e43e62f",
+   "otisk": "aff0409b",
+   "cs": "Bez SIM"
+  },
+  {
+   "id": "1fdd00d9",
+   "otisk": "506884d5",
+   "cs": "Někdo okomentoval aktivitu uživatele %1."
+  },
+  {
+   "id": "c4466df5",
+   "otisk": "8ea64bdc",
+   "cs": "Někdo okomentoval vaši aktivitu."
+  },
+  {
+   "id": "f6e39738",
+   "otisk": "df8aaa1f",
+   "cs": "Vaše aktivita se někomu líbí a okomentoval ji."
+  },
+  {
+   "id": "c9daff06",
+   "otisk": "5e17602f",
+   "cs": "Vaše aktivita se někomu líbí."
+  },
+  {
+   "id": "a006b75e",
+   "otisk": "78ab6ed6",
+   "cs": "Pozastavit vše"
+  },
+  {
+   "id": "5e8bf0ea",
+   "otisk": "cdd8b9ef",
+   "cs": "Pozastavit"
+  },
+  {
+   "id": "b29438d3",
+   "otisk": "cb665803",
+   "cs": "Pozastaveno"
+  },
+  {
+   "id": "b112fdea",
+   "otisk": "2e349691",
+   "cs": "Fotka"
+  },
+  {
+   "id": "0104a04b",
+   "otisk": "762cae3d",
+   "cs": "Obnovit vše"
+  },
+  {
+   "id": "bfc5a69f",
+   "otisk": "e6c80714",
+   "cs": "Obnovit"
+  },
+  {
+   "id": "95954687",
+   "otisk": "ba0fbc91",
+   "cs": "Zbývá %1 s"
+  },
+  {
+   "id": "0c1f8d33",
+   "otisk": "70e001c5",
+   "cs": "Získali jste trofej!"
+  },
+  {
+   "id": "2ebf0133",
+   "otisk": "2cfa50b8",
+   "cs": "Počet přátel v party: %1."
+  },
+  {
+   "id": "4b2101a3",
+   "otisk": "58449b25",
+   "cs": "%1 je v party."
+  },
+  {
+   "id": "724c252a",
+   "otisk": "329a43b1",
+   "cs": "%1 se připojuje k party."
+  },
+  {
+   "id": "d4df4c79",
+   "otisk": "b17d77bf",
+   "cs": "Videa"
+  },
+  {
+   "id": "2947f738",
+   "otisk": "bf28ec46",
+   "cs": "Čekání na kopírování..."
+  },
+  {
+   "id": "185ad731",
+   "otisk": "fc023502",
+   "cs": "Máte žádosti o přátelství."
+  }
+ ]
+}

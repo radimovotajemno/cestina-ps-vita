@@ -1,0 +1,61 @@
+{
+ "file": "app/NPXS10008/trophy_plugin.rco",
+ "crc32": "9f8d80da",
+ "strings": [
+  {
+   "id": "1a84ff81",
+   "otisk": "d9b40bd2",
+   "cs": "Informace o trofejích se nepodařilo obnovit."
+  },
+  {
+   "id": "667dd236",
+   "otisk": "b0eedda6",
+   "cs": "Tip"
+  },
+  {
+   "id": "e2a2ddcc",
+   "otisk": "215cc311",
+   "cs": "Na paměťové kartě není dost volného místa."
+  },
+  {
+   "id": "db741a68",
+   "otisk": "0af8d9a3",
+   "cs": "Systém\nPS Vita"
+  },
+  {
+   "id": "2eabc991",
+   "otisk": "71cf209b",
+   "cs": "Systém\nPS TV"
+  },
+  {
+   "id": "9416f876",
+   "otisk": "aae19bf6",
+   "cs": "Synchronizace se serverem se nezdařila."
+  },
+  {
+   "id": "fe3b7b44",
+   "otisk": "3af6e2d6",
+   "cs": "Synchronizace informací o trofejích se serverem..."
+  },
+  {
+   "id": "c5ba0edd",
+   "otisk": "2e32764c",
+   "cs": "Synchronizace..."
+  },
+  {
+   "id": "691957a3",
+   "otisk": "dcd3c2a3",
+   "cs": "Tuto operaci nelze provést."
+  },
+  {
+   "id": "a6ecb032",
+   "otisk": "8f41f801",
+   "cs": "Zobrazí se informace o trofejích uložené na serveru sítě PlayStation™Network."
+  },
+  {
+   "id": "4d6aec73",
+   "otisk": "0b7e0823",
+   "cs": "Zobrazí se informace o trofejích uložené v tomto systému."
+  }
+ ]
+}

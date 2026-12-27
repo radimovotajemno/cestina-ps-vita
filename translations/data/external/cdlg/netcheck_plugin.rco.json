@@ -1,0 +1,41 @@
+{
+ "file": "data/external/cdlg/netcheck_plugin.rco",
+ "crc32": "51bbaa81",
+ "strings": [
+  {
+   "id": "4c07677e",
+   "otisk": "fbb00109",
+   "cs": "Připojování v režimu ad hoc...\nČekejte prosím."
+  },
+  {
+   "id": "4f1234e4",
+   "otisk": "8f53a703",
+   "cs": "Připojením v režimu ad hoc se ukončí připojení k internetu.\nChcete pokračovat?"
+  },
+  {
+   "id": "c42f213a",
+   "otisk": "3573e7f1",
+   "cs": "Připojením k internetu se ukončí připojení v režimu ad hoc.\nChcete pokračovat?"
+  },
+  {
+   "id": "ce443d25",
+   "otisk": "5401b936",
+   "cs": "Připojování k síti PlayStation™Network...\nČekejte prosím."
+  },
+  {
+   "id": "c5c27bf9",
+   "otisk": "3d4bfdb9",
+   "cs": "Tento obsah není k dispozici kvůli věkovému omezení."
+  },
+  {
+   "id": "a1c23453",
+   "otisk": "1d1eac4f",
+   "cs": "Zaregistrujte se do sítě PlayStation™Network."
+  },
+  {
+   "id": "db05b3a9",
+   "otisk": "43b1d432",
+   "cs": "Chcete zapnout [Wi-Fi], abyste mohli používat síťové funkce?"
+  }
+ ]
+}

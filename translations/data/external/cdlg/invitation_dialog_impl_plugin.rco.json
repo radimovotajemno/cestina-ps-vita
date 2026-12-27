@@ -1,0 +1,241 @@
+{
+ "file": "data/external/cdlg/invitation_dialog_impl_plugin.rco",
+ "crc32": "b47a5046",
+ "strings": [
+  {
+   "id": "f92c8d5d",
+   "otisk": "4031be2f",
+   "cs": "Přidat příjemce"
+  },
+  {
+   "id": "0cce0f53",
+   "otisk": "0a3513c4",
+   "cs": "Přidat"
+  },
+  {
+   "id": "5bd535d1",
+   "otisk": "c8d66064",
+   "cs": "Již použito"
+  },
+  {
+   "id": "e5278fa5",
+   "otisk": "f628a2b3",
+   "cs": "K této herní relaci se nyní nelze připojit.\nZkuste to prosím později."
+  },
+  {
+   "id": "08502e93",
+   "otisk": "4e8e99e2",
+   "cs": "Vytvářená zpráva bude odstraněna.\nChcete pokračovat?"
+  },
+  {
+   "id": "415cd0ee",
+   "otisk": "66ffa994",
+   "cs": "Odesláno ze systému PS3™."
+  },
+  {
+   "id": "e2119c23",
+   "otisk": "ac7b45a9",
+   "cs": "Upravit"
+  },
+  {
+   "id": "fb4ce0a0",
+   "otisk": "537fb7b2",
+   "cs": "Uplynulý čas"
+  },
+  {
+   "id": "8c111a52",
+   "otisk": "6b53a504",
+   "cs": "Uplynulý čas: %1"
+  },
+  {
+   "id": "5705c250",
+   "otisk": "51436f18",
+   "cs": "Zadejte online ID."
+  },
+  {
+   "id": "b84276b7",
+   "otisk": "35cb0cca",
+   "cs": "Zablokovaného hráče nelze přidat mezi příjemce."
+  },
+  {
+   "id": "1dd3ce6e",
+   "otisk": "b0f650f8",
+   "cs": "Hráče nelze pozvat, protože herní relace skončila."
+  },
+  {
+   "id": "f2eb0383",
+   "otisk": "2fa30018",
+   "cs": "Všechny informace nelze zobrazit.\nZpráva je příliš velká."
+  },
+  {
+   "id": "c13237b6",
+   "otisk": "7afe109a",
+   "cs": "K herní relaci se nepodařilo připojit.\nHerní relace neexistuje."
+  },
+  {
+   "id": "07e31811",
+   "otisk": "ea023f89",
+   "cs": "Dochází systémová paměť."
+  },
+  {
+   "id": "9a7fba71",
+   "otisk": "39a08105",
+   "cs": "Maximální počet souborů, které lze ke zprávě připojit: %1."
+  },
+  {
+   "id": "0ff29fe2",
+   "otisk": "b741436a",
+   "cs": "Soubor, který chcete odeslat, byl odstraněn."
+  },
+  {
+   "id": "83c60fd3",
+   "otisk": "6bd9c695",
+   "cs": "Přiložený soubor je příliš velký."
+  },
+  {
+   "id": "74d14c19",
+   "otisk": "a74e2468",
+   "cs": "Následující online ID není registrováno.\nZkontrolujte, zda jste zadali správné online ID."
+  },
+  {
+   "id": "5514ba2d",
+   "otisk": "a60e3ac2",
+   "cs": "Obnovení se nezdařilo."
+  },
+  {
+   "id": "2c7000cb",
+   "otisk": "0c9a2739",
+   "cs": "Zprávu se nepodařilo odeslat."
+  },
+  {
+   "id": "a4c7852c",
+   "otisk": "ad7f2549",
+   "cs": "Zprávu se nepodařilo odeslat.\nVaše složka [Odesláno] je plná."
+  },
+  {
+   "id": "9d708fcb",
+   "otisk": "f33e11ba",
+   "cs": "Zpráva je příliš velká."
+  },
+  {
+   "id": "f98e171f",
+   "otisk": "0edfffbb",
+   "cs": "Soubor není s touto aplikací kompatibilní."
+  },
+  {
+   "id": "e2c01ff5",
+   "otisk": "b96c39d9",
+   "cs": "Platnost do %1"
+  },
+  {
+   "id": "ea8cf14c",
+   "otisk": "808e188c",
+   "cs": "Přátelé"
+  },
+  {
+   "id": "48e362b4",
+   "otisk": "41e72e94",
+   "cs": "Přátelé přátel"
+  },
+  {
+   "id": "20b1c88f",
+   "otisk": "f4b7785b",
+   "cs": "Od"
+  },
+  {
+   "id": "d248462c",
+   "otisk": "3a40e917",
+   "cs": "Tato položka již není k dispozici."
+  },
+  {
+   "id": "94faf42e",
+   "otisk": "5fd7855c",
+   "cs": "Pouze pozvaní hráči"
+  },
+  {
+   "id": "8b86ccb8",
+   "otisk": "361ddd99",
+   "cs": "Připojit se k této herní relaci"
+  },
+  {
+   "id": "02e6c9f9",
+   "otisk": "9ddf84cd",
+   "cs": "Zprávy"
+  },
+  {
+   "id": "8cef111b",
+   "otisk": "ff8ed1c9",
+   "cs": "Dostali jste pozvánku."
+  },
+  {
+   "id": "e38abdc6",
+   "otisk": "c51f2f40",
+   "cs": "Zadejte 3 až 16 znaků."
+  },
+  {
+   "id": "f95c5e43",
+   "otisk": "b3b7b591",
+   "cs": "Můžete použít písmena, číslice, spojovníky (-) a podtržítka (_)."
+  },
+  {
+   "id": "780f5c22",
+   "otisk": "3ece3906",
+   "cs": "První znak musí být písmeno."
+  },
+  {
+   "id": "ac30f199",
+   "otisk": "28d6c9c3",
+   "cs": "Hráči: %1"
+  },
+  {
+   "id": "06fa09e9",
+   "otisk": "57a7d0a2",
+   "cs": "Hráči v herní relaci"
+  },
+  {
+   "id": "cdb7acfa",
+   "otisk": "e033297d",
+   "cs": "K této herní relaci se z tohoto systému nelze připojit."
+  },
+  {
+   "id": "61e9a49c",
+   "otisk": "5d30523f",
+   "cs": "Zadejte online ID znovu tak, aby splňovalo následující podmínky:"
+  },
+  {
+   "id": "3a77cd27",
+   "otisk": "1e8c713a",
+   "cs": "Historie společného hraní"
+  },
+  {
+   "id": "f26e241b",
+   "otisk": "ddf9698d",
+   "cs": "Spustit tuto hru"
+  },
+  {
+   "id": "388564a6",
+   "otisk": "9e98eed9",
+   "cs": "Stav"
+  },
+  {
+   "id": "44660cec",
+   "otisk": "3a1a214e",
+   "cs": "Hráč"
+  },
+  {
+   "id": "c81dd9fd",
+   "otisk": "4fa3cf06",
+   "cs": "Komu"
+  },
+  {
+   "id": "bcd53a45",
+   "otisk": "0b793740",
+   "cs": "Aktualizováno"
+  },
+  {
+   "id": "77343dcb",
+   "otisk": "9a9476a1",
+   "cs": "Zobrazit vše"
+  }
+ ]
+}

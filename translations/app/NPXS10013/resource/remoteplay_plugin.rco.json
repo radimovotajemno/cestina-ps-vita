@@ -1,0 +1,476 @@
+{
+ "file": "app/NPXS10013/resource/remoteplay_plugin.rco",
+ "crc32": "a2d747b6",
+ "strings": [
+  {
+   "id": "aa2c6d2a",
+   "otisk": "ac3a8b6e",
+   "cs": "Zpět"
+  },
+  {
+   "id": "1face41e",
+   "otisk": "05964439",
+   "cs": "Nápověda k tlačítkům"
+  },
+  {
+   "id": "e353ec32",
+   "otisk": "7da64831",
+   "cs": "Změnit systém PS4™ pro připojení přes Remote Play"
+  },
+  {
+   "id": "100dd3c1",
+   "otisk": "bad7b147",
+   "cs": "Kontrola prostředí připojení..."
+  },
+  {
+   "id": "f39d4a5b",
+   "otisk": "94d106ca",
+   "cs": "Tato ikona se zobrazí, když hrozí ztráta připojení k systému PS4™."
+  },
+  {
+   "id": "35a04d38",
+   "otisk": "459e16d8",
+   "cs": "Jiná zařízení v síti možná využívají velkou část šířky pásma. Odpojte je od sítě nebo počkejte, až dokončí přenos dat."
+  },
+  {
+   "id": "4d747edf",
+   "otisk": "8ba8e1a0",
+   "cs": "Připojte systém PS4™ k síti kabelem LAN."
+  },
+  {
+   "id": "6ca0957c",
+   "otisk": "86507541",
+   "cs": "Připojte tento systém k síti kabelem LAN."
+  },
+  {
+   "id": "85bf8b57",
+   "otisk": "6380e54d",
+   "cs": "Rychlost síťového připojení možná není dostatečná."
+  },
+  {
+   "id": "be2b5918",
+   "otisk": "979ce454",
+   "cs": "Síť je možná dočasně přetížená."
+  },
+  {
+   "id": "152b02a3",
+   "otisk": "eaf372bd",
+   "cs": "Zkontrolujte, zda mezi systémem PS4™ a přístupovým bodem nejsou překážky."
+  },
+  {
+   "id": "9a310d9e",
+   "otisk": "e1f0f785",
+   "cs": "Přesuňte tento systém a přístupový bod blíž k sobě."
+  },
+  {
+   "id": "b25f2a56",
+   "otisk": "9a98db4c",
+   "cs": "Zkontrolujte, zda mezi tímto systémem a přístupovým bodem nejsou překážky."
+  },
+  {
+   "id": "6f24ee1e",
+   "otisk": "4b24bdc6",
+   "cs": "Přesuňte tento systém a systém PS4™ blíž k sobě."
+  },
+  {
+   "id": "d676e0f2",
+   "otisk": "5f8bedf7",
+   "cs": "Pokud je systém PS4™ daleko, může být připojení k němu obtížné."
+  },
+  {
+   "id": "4194a8d4",
+   "otisk": "1f69af83",
+   "cs": "Zavřít"
+  },
+  {
+   "id": "c6259e0f",
+   "otisk": "0fefddff",
+   "cs": "Připojit přímo k systému PS4™"
+  },
+  {
+   "id": "6031d8e1",
+   "otisk": "3fd73b03",
+   "cs": "V systému PS4™ zapněte [Settings] > [Remote Play Connection Settings] > [Connect Directly with PS Vita/PS TV]."
+  },
+  {
+   "id": "f584d3d2",
+   "otisk": "e4ebf4d4",
+   "cs": "Připojování k systému PS4™..."
+  },
+  {
+   "id": "2fb5e079",
+   "otisk": "9528c467",
+   "cs": "Připojení k systému PS4™ se přeruší.\nChcete pokračovat?"
+  },
+  {
+   "id": "0a09b87d",
+   "otisk": "6d98040b",
+   "cs": "Zobrazovat odezvu dotyku"
+  },
+  {
+   "id": "af33fd2b",
+   "otisk": "4874eb46",
+   "cs": "Zobrazit panel nástrojů"
+  },
+  {
+   "id": "b52cbcf5",
+   "otisk": "c144f858",
+   "cs": "K systému PS4™ se nepodařilo připojit."
+  },
+  {
+   "id": "090911d8",
+   "otisk": "4c776036",
+   "cs": "K systému PS4™ se nepodařilo připojit.\nV systému PS4™ vyberte v části [Settings] > [Sound and Screen] > [Video Output Settings] > [Resolution] vyšší nastavení než [480p]."
+  },
+  {
+   "id": "48bcb2d8",
+   "otisk": "f65b3ab5",
+   "cs": "K systému PS4™ se nepodařilo připojit.\nRemote Play v systému PS4™ používá jiný uživatel."
+  },
+  {
+   "id": "6085c5ab",
+   "otisk": "db741906",
+   "cs": "Pokud je číslo správné, tento způsob připojení nelze použít. Vyberte [Připojit přímo k systému PS4™]."
+  },
+  {
+   "id": "ca30f49e",
+   "otisk": "5dbedfd9",
+   "cs": "K systému PS4™ se nepodařilo připojit. Ověřte, zda je zadané číslo správné."
+  },
+  {
+   "id": "333b0e52",
+   "otisk": "fdf4dba6",
+   "cs": "K systému PS4™ se nepodařilo připojit.\nV systému PS4™ zapněte [Settings] > [Remote Play Connection Settings] > [Enable Remote Play]."
+  },
+  {
+   "id": "d590c428",
+   "otisk": "fd733658",
+   "cs": "Pokud je číslo nesprávné, vyberte [Zpět] a zadejte správné."
+  },
+  {
+   "id": "dc11191d",
+   "otisk": "31eb8e63",
+   "cs": "Připojení k systému PS4™ bylo ztraceno."
+  },
+  {
+   "id": "47992a84",
+   "otisk": "568119aa",
+   "cs": "Zadané číslo není správné."
+  },
+  {
+   "id": "386afa71",
+   "otisk": "6065ffcf",
+   "cs": "Přístupový kód není správný."
+  },
+  {
+   "id": "6e34f330",
+   "otisk": "bc2e766c",
+   "cs": "K systému PS4™ se nepodařilo připojit v časovém limitu."
+  },
+  {
+   "id": "227d1584",
+   "otisk": "a43f5e53",
+   "cs": "V systému PS4™ došlo k chybě.\nRestartujte ho."
+  },
+  {
+   "id": "51bde75d",
+   "otisk": "12a1f23c",
+   "cs": "Systém PS4™ se nepodařilo zaregistrovat."
+  },
+  {
+   "id": "6055c967",
+   "otisk": "1202f0a4",
+   "cs": "K systému PS4™ se nepodařilo připojit.\nBylo dosaženo maximálního počtu ovladačů, které lze v systému PS4™ zaregistrovat."
+  },
+  {
+   "id": "ee20d599",
+   "otisk": "017a248f",
+   "cs": "Obnovení se nezdařilo."
+  },
+  {
+   "id": "46635cfd",
+   "otisk": "95c21da5",
+   "cs": "Rychlost připojení k internetu momentálně nestačí ke spuštění Remote Play."
+  },
+  {
+   "id": "faab5b27",
+   "otisk": "70a09da8",
+   "cs": "Číslo není správné."
+  },
+  {
+   "id": "8b81a07c",
+   "otisk": "d9d0da26",
+   "cs": "Bylo zadáno číslo pro jiného uživatele.\nPřihlaste se do systému PS4™ pod svým účtem, vyberte [Settings] > [Remote Play Connection Settings] > [Add Device] a v tomto systému zadejte číslo z obrazovky systému PS4™."
+  },
+  {
+   "id": "831a3070",
+   "otisk": "91a24e12",
+   "cs": "Snímková frekvence"
+  },
+  {
+   "id": "9f9f473c",
+   "otisk": "56658f6b",
+   "cs": "＜Tipy＞"
+  },
+  {
+   "id": "4c718dcb",
+   "otisk": "4eb190b5",
+   "cs": "Obrazovka LiveArea™"
+  },
+  {
+   "id": "790ccc4f",
+   "otisk": "c35baf3f",
+   "cs": "Zadejte přístupový kód pro přihlášení do systému PS4™."
+  },
+  {
+   "id": "8a5d28c3",
+   "otisk": "b66a7381",
+   "cs": "Do systému PS4™ se nepodařilo přihlásit."
+  },
+  {
+   "id": "7315d978",
+   "otisk": "26222ff6",
+   "cs": "Do systému PS4™ se nepodařilo přihlásit.\nV systému PS4™ mohou být současně přihlášeni jen 4 lidé."
+  },
+  {
+   "id": "52b5a6f2",
+   "otisk": "6682bda5",
+   "cs": "Po připojení k systému PS4™ můžete používat více ovladačů (nejvýše %1). Na ovladači, který chcete přidat, stiskněte tlačítko PS."
+  },
+  {
+   "id": "1efc6cbe",
+   "otisk": "c9a6113a",
+   "cs": "Další"
+  },
+  {
+   "id": "7b96d4ba",
+   "otisk": "8d3a16f6",
+   "cs": "Normální"
+  },
+  {
+   "id": "6f574ee3",
+   "otisk": "eb6c0457",
+   "cs": "Zadané číslo:"
+  },
+  {
+   "id": "0ec554e3",
+   "otisk": "eef0897c",
+   "cs": "Aktuální obrazovku systému PS4™ nelze přes Remote Play zobrazit.\nDomovskou obrazovku systému PS4™ zobrazíte klepnutím na tlačítko PS na panelu nástrojů."
+  },
+  {
+   "id": "2430cf21",
+   "otisk": "139fad31",
+   "cs": "Aktuální obrazovku systému PS4™ nelze přes Remote Play zobrazit.\nDomovskou obrazovku systému PS4™ zobrazíte výběrem tlačítka PS na panelu nástrojů."
+  },
+  {
+   "id": "a595b1ff",
+   "otisk": "3b2ee3d6",
+   "cs": "Systém PS4™"
+  },
+  {
+   "id": "01373780",
+   "otisk": "fdf84692",
+   "cs": "Kterou funkci chcete k připojení k systému PS4™ použít?"
+  },
+  {
+   "id": "6ba484ad",
+   "otisk": "36bcbde0",
+   "cs": "Systém PS4™ se nepodařilo najít. Musíte ho v tomto systému zaregistrovat ručně.\n\nV systému PS4™ vyberte [Settings] > [Remote Play Connection Settings] > [Add Device] a zobrazené číslo zadejte do následujícího pole."
+  },
+  {
+   "id": "b4a10fed",
+   "otisk": "0bd7b6b3",
+   "cs": "Do následujícího pole zadejte číslo z obrazovky [Add Device] systému PS4™."
+  },
+  {
+   "id": "bc87ed8a",
+   "otisk": "c7386686",
+   "cs": "Vyberte [Zpět] a zadejte číslo znovu, nebo vyberte [Připojit přímo k systému PS4™]* a připojte tento systém přímo k systému PS4™."
+  },
+  {
+   "id": "f1ac99a1",
+   "otisk": "b0db857f",
+   "cs": "* Tento systém můžete připojit přímo k systému PS4™ přes Wi-Fi, i když nemáte router."
+  },
+  {
+   "id": "48c77813",
+   "otisk": "673da989",
+   "cs": "V systému PS4™ vyberte [Settings] > [Remote Play Connection Settings] > [Add Device] a zobrazené číslo zadejte do následujícího pole."
+  },
+  {
+   "id": "d91f9568",
+   "otisk": "39c0be13",
+   "cs": "Vysoká"
+  },
+  {
+   "id": "299d43c4",
+   "otisk": "9635f6f1",
+   "cs": "Zadní dotyková plocha"
+  },
+  {
+   "id": "2225e0f2",
+   "otisk": "7753153c",
+   "cs": "Registrovat"
+  },
+  {
+   "id": "f83d2b89",
+   "otisk": "c1aee482",
+   "cs": "Registrace..."
+  },
+  {
+   "id": "811aa9d3",
+   "otisk": "510db2a9",
+   "cs": "K systému PS4™ se nepodařilo připojit.\nChcete-li spustit Remote Play, ukončete v systému PS4™ aplikace a funkce, které s ním nelze používat."
+  },
+  {
+   "id": "1c85af7f",
+   "otisk": "5695f543",
+   "cs": "Nastavte plynulost obrazu pro Remote Play.\nPři rychlém připojení k systému PS4™ zkuste [Vysoká]. Pokud však vyberete [Vysoká], nahrávání hry v systému PS4™ se během Remote Play pozastaví."
+  },
+  {
+   "id": "e8b6f4fd",
+   "otisk": "c08f4df2",
+   "cs": "Kvalita obrazu pro Remote Play"
+  },
+  {
+   "id": "80474c3a",
+   "otisk": "127f91d4",
+   "cs": "Obrazovku systému PS4™ lze zobrazit v tomto systému a systém PS4™ jím ovládat."
+  },
+  {
+   "id": "37f2eabe",
+   "otisk": "f81aa2df",
+   "cs": "Nastavte rozlišení obrazu pro Remote Play.\nPokud obraz nebo zvuk vypadává, zkuste [Nízké (360p)]."
+  },
+  {
+   "id": "c35f8ede",
+   "otisk": "c5181a94",
+   "cs": "Nastavte rozlišení obrazu pro Remote Play.\nPokud obraz nebo zvuk vypadává, zkuste [Standardní (540p)]."
+  },
+  {
+   "id": "fdd7cb70",
+   "otisk": "dd4a03f2",
+   "cs": "Chcete-li se připojit k jinému systému PS4™, než ke kterému jste se přes Remote Play připojovali dříve, vyberte [Změnit systém PS4™ pro připojení přes Remote Play]."
+  },
+  {
+   "id": "6b00579a",
+   "otisk": "bf155c8c",
+   "cs": "Když je systém PS4™ vypnutý, nelze se připojit."
+  },
+  {
+   "id": "3135fecf",
+   "otisk": "1124b249",
+   "cs": "K systému PS4™ se můžete připojit, i když je v klidovém režimu. V systému PS4™ zapněte [Settings] > [Power Save Settings] > [Set Functions Available in Rest Mode] > [Enable Turning On PS4 from Network]."
+  },
+  {
+   "id": "eb91d9b3",
+   "otisk": "9b20fa5e",
+   "cs": "Pro připojení přes internet vyberte v systému PS4™ [Settings] > [PlayStation™Network / Account Management] > [Activate as Your Primary PS4] > [Activate]."
+  },
+  {
+   "id": "750df758",
+   "otisk": "1646c8eb",
+   "cs": "Rozlišení"
+  },
+  {
+   "id": "24f1bcfb",
+   "otisk": "8709dc7f",
+   "cs": "Vysoké (720p)"
+  },
+  {
+   "id": "a62e5364",
+   "otisk": "1d5ea81d",
+   "cs": "Nízké (360p)"
+  },
+  {
+   "id": "d33c9f72",
+   "otisk": "bdd306e6",
+   "cs": "Standardní (540p)"
+  },
+  {
+   "id": "cd11dfe0",
+   "otisk": "9ca1e947",
+   "cs": "Obnovením nastavení se nastavení této aplikace vrátí na výchozí hodnoty."
+  },
+  {
+   "id": "e7e11348",
+   "otisk": "c9f91df0",
+   "cs": "Obnovit nastavení"
+  },
+  {
+   "id": "c87291ee",
+   "otisk": "2db5504d",
+   "cs": "Obnovit"
+  },
+  {
+   "id": "cc9c1df9",
+   "otisk": "58cbea27",
+   "cs": "Obnovení dokončeno."
+  },
+  {
+   "id": "9adc864b",
+   "otisk": "f538d4a2",
+   "cs": "Hledání bylo přeskočeno. Systém PS4™ musíte v tomto systému zaregistrovat ručně.\n\nV systému PS4™ vyberte [Settings] > [Remote Play Connection Settings] > [Add Device] a zobrazené číslo zadejte do následujícího pole."
+  },
+  {
+   "id": "97adecd1",
+   "otisk": "a7647e54",
+   "cs": "Hledání systému PS4™..."
+  },
+  {
+   "id": "19551ec9",
+   "otisk": "949d7e6e",
+   "cs": "Hledání v okolí..."
+  },
+  {
+   "id": "b91f0aa8",
+   "otisk": "eefe01d8",
+   "cs": "Hledání přes internet..."
+  },
+  {
+   "id": "fd5bbc5d",
+   "otisk": "cf1e2a24",
+   "cs": "Nalezení systému PS4™ může trvat několik minut."
+  },
+  {
+   "id": "60d63f97",
+   "otisk": "72467381",
+   "cs": "Druhá obrazovka"
+  },
+  {
+   "id": "bea9da2d",
+   "otisk": "1579e0c2",
+   "cs": "Když v systému PS4™ hrajete hru, která podporuje funkci druhé obrazovky, můžete tento systém používat jako druhou obrazovku systému PS4™."
+  },
+  {
+   "id": "ed3441bf",
+   "otisk": "a9a2df40",
+   "cs": "Nastavení"
+  },
+  {
+   "id": "9fbe6d0c",
+   "otisk": "947d01ac",
+   "cs": "Přeskočit"
+  },
+  {
+   "id": "9918811e",
+   "otisk": "1f4e3b76",
+   "cs": "Standardní"
+  },
+  {
+   "id": "641e7e4e",
+   "otisk": "5122879c",
+   "cs": "Dotyková obrazovka"
+  },
+  {
+   "id": "e5f5677c",
+   "otisk": "5e4f8209",
+   "cs": "Zapínání systému PS4™..."
+  },
+  {
+   "id": "e9742534",
+   "otisk": "5bc7939e",
+   "cs": "Aktualizujte systémový software systému PS4™."
+  }
+ ]
+}

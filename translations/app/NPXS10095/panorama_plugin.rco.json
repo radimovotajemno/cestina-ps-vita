@@ -1,0 +1,206 @@
+{
+ "file": "app/NPXS10095/panorama_plugin.rco",
+ "crc32": "d4468b36",
+ "strings": [
+  {
+   "id": "db8748f7",
+   "otisk": "701d06a0",
+   "cs": "Chcete vytváření panoramatického obrázku zrušit?"
+  },
+  {
+   "id": "1d268490",
+   "otisk": "13eb6180",
+   "cs": "Vytváření panoramatického obrázku..."
+  },
+  {
+   "id": "0ea63fb7",
+   "otisk": "521c2191",
+   "cs": "Panoramatický obrázek se nepodařilo vytvořit."
+  },
+  {
+   "id": "07e31811",
+   "otisk": "ea023f89",
+   "cs": "Dochází systémová paměť."
+  },
+  {
+   "id": "c1dd3600",
+   "otisk": "0a54baba",
+   "cs": "K paměťové kartě nelze získat přístup."
+  },
+  {
+   "id": "0937bb56",
+   "otisk": "a3e5ca2f",
+   "cs": "K používání této aplikace potřebujete paměťovou kartu.\nS paměťovou kartou můžete fotit fotoaparátem tohoto systému a importovat obrázky ze systému PS3™ nebo počítače."
+  },
+  {
+   "id": "1f2b913e",
+   "otisk": "5975a108",
+   "cs": "Údaje o poloze se nepodařilo získat.\nPřipojte tento systém k internetu a vyberte [Zkusit znovu].\n\nÚdaje o poloze nelze získat v oblastech bez služeb určování polohy přes Wi-Fi."
+  },
+  {
+   "id": "a249fc93",
+   "otisk": "577cfbad",
+   "cs": "Údaje o poloze se nepodařilo získat.\nPřipojte tento systém k internetu nebo jděte ven na místo s minimálním rušením a vyberte [Zkusit znovu].\nBez připojení k internetu může získání údajů o poloze trvat několik minut."
+  },
+  {
+   "id": "c51aa4a4",
+   "otisk": "86244b05",
+   "cs": "Došlo k chybě."
+  },
+  {
+   "id": "35f8e580",
+   "otisk": "66ce4279",
+   "cs": "Tento obrázek nelze zobrazit."
+  },
+  {
+   "id": "640ee6a7",
+   "otisk": "59c05d30",
+   "cs": "Obrázek se nepodařilo uložit."
+  },
+  {
+   "id": "ee40d220",
+   "otisk": "f13c0f97",
+   "cs": "Orientace tohoto systému není správná."
+  },
+  {
+   "id": "667764e6",
+   "otisk": "0c5e1faf",
+   "cs": "Volný"
+  },
+  {
+   "id": "8453d3dc",
+   "otisk": "3d6f7c5a",
+   "cs": "Vytvořte panoramatický obrázek z fotek pořízených v libovolném pořadí. Maximální počet fotek: %1."
+  },
+  {
+   "id": "3c32f323",
+   "otisk": "d1f43efa",
+   "cs": "Některé fotky nebyly použity, protože se nepřekrývaly s ostatními."
+  },
+  {
+   "id": "05a18db7",
+   "otisk": "1be49b45",
+   "cs": "＜Tipy pro focení＞"
+  },
+  {
+   "id": "8892a798",
+   "otisk": "f465d64f",
+   "cs": "Zarovnejte záběr do rámečku a držte systém v klidu, dokud se fotka nepořídí."
+  },
+  {
+   "id": "1b2bcd44",
+   "otisk": "7f78703d",
+   "cs": "Okraje fotek překryjte asi o 1/3."
+  },
+  {
+   "id": "eb8df0b6",
+   "otisk": "63c1d52f",
+   "cs": "Vodorovný (360°)"
+  },
+  {
+   "id": "c0f71cb4",
+   "otisk": "08a3321b",
+   "cs": "Vytvořte vodorovný panoramatický obrázek. Maximální počet fotek: %1."
+  },
+  {
+   "id": "df706caa",
+   "otisk": "d826a8fd",
+   "cs": "Toto nastavení můžete změnit na domovské obrazovce výběrem [Nastavení] > [Údaje o poloze]."
+  },
+  {
+   "id": "7ebe715a",
+   "otisk": "187b1c96",
+   "cs": "K získání údajů o poloze musíte na domovské obrazovce vybrat [Nastavení] > [Síť] > [Nastavení Wi-Fi] a zapnout [Wi-Fi]."
+  },
+  {
+   "id": "e2a2ddcc",
+   "otisk": "215cc311",
+   "cs": "Na paměťové kartě není dost volného místa."
+  },
+  {
+   "id": "57c985df",
+   "otisk": "45f74b06",
+   "cs": "Nejsou zde žádné obrázky."
+  },
+  {
+   "id": "49e1fb6d",
+   "otisk": "d05b3700",
+   "cs": "Získávání údajů o poloze...\nČekejte prosím."
+  },
+  {
+   "id": "5e0b2912",
+   "otisk": "12fb79b8",
+   "cs": "Všesměrový"
+  },
+  {
+   "id": "36e40947",
+   "otisk": "581ed645",
+   "cs": "Vytvořte panoramatický obrázek všemi směry. Maximální počet fotek: %1."
+  },
+  {
+   "id": "05dd4218",
+   "otisk": "28a7d190",
+   "cs": "Panoramatický fotoaparát"
+  },
+  {
+   "id": "10b9d3f3",
+   "otisk": "9f1e4909",
+   "cs": "Panoramatické režimy"
+  },
+  {
+   "id": "93777e84",
+   "otisk": "bd3d96b2",
+   "cs": "Fotky"
+  },
+  {
+   "id": "73360d7f",
+   "otisk": "54c4572c",
+   "cs": "K pořízeným obrázkům můžete ukládat údaje o poloze.\nChcete této aplikaci povolit použití údajů o poloze?"
+  },
+  {
+   "id": "9354dfa7",
+   "otisk": "4ff4753d",
+   "cs": "Zkusit znovu"
+  },
+  {
+   "id": "3eba78d2",
+   "otisk": "ac410a39",
+   "cs": "Stiskněte tlačítko R."
+  },
+  {
+   "id": "9c264e13",
+   "otisk": "c30e5a39",
+   "cs": "Zarovnejte záběr do rámečku a stiskněte tlačítko R."
+  },
+  {
+   "id": "5f8198e0",
+   "otisk": "98b903cc",
+   "cs": "Okraje fotek překryjte asi o 1/3 a stiskněte tlačítko R."
+  },
+  {
+   "id": "682cab4d",
+   "otisk": "4eac6790",
+   "cs": "Zarovnejte záběr do rámečku."
+  },
+  {
+   "id": "b33de38c",
+   "otisk": "a085f607",
+   "cs": "Svislý"
+  },
+  {
+   "id": "7f406f43",
+   "otisk": "c27ab4bf",
+   "cs": "Vytvořte svislý panoramatický obrázek. Maximální počet fotek: %1."
+  },
+  {
+   "id": "394e64ba",
+   "otisk": "5ac1cfdc",
+   "cs": "Vysoký a široký"
+  },
+  {
+   "id": "ebb43374",
+   "otisk": "7ebc74c4",
+   "cs": "Vytvořte vysoký a široký panoramatický obrázek. Maximální počet fotek: %1."
+  }
+ ]
+}

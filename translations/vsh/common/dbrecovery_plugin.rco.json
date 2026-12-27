@@ -1,0 +1,166 @@
+{
+ "file": "vsh/common/dbrecovery_plugin.rco",
+ "crc32": "0440bd36",
+ "strings": [
+  {
+   "id": "7f1c4188",
+   "otisk": "fdaf9ec5",
+   "cs": "Pokud paměťovou kartu propojíte se svým účtem, budete ji moci používat jen v systémech PS Vita nebo PS TV, které jsou s vaším účtem propojeny.\nOpravdu chcete pokračovat?"
+  },
+  {
+   "id": "2f0fda04",
+   "otisk": "c9e6dda8",
+   "cs": "Tuto paměťovou kartu nelze v tomto systému použít."
+  },
+  {
+   "id": "4372f3e5",
+   "otisk": "55daf57c",
+   "cs": "Databáze je poškozena a bude znovu sestavena.\nSestavení může trvat několik hodin."
+  },
+  {
+   "id": "e1755737",
+   "otisk": "99f9f7f9",
+   "cs": "K vnitřní paměťové kartě nelze získat přístup.\nPřenos dat se zruší a tento systém se restartuje."
+  },
+  {
+   "id": "e31363fd",
+   "otisk": "61a9cd9d",
+   "cs": "K vyjímatelné paměťové kartě nelze získat přístup.\nTento systém se restartuje."
+  },
+  {
+   "id": "6208feb0",
+   "otisk": "2ff2728f",
+   "cs": "Došlo k chybě.\nNěkteré aplikace nelze zobrazit."
+  },
+  {
+   "id": "1fe56e02",
+   "otisk": "3b2da4ca",
+   "cs": "K použití této paměťové karty musíte aktualizovat systémový software.\n\nPokud ji však naformátujete, můžete ji v tomto systému používat. Kartu naformátujete, když na domovské obrazovce vyberete [Nastavení] > [Formátovat] > [Formátovat paměťovou kartu]."
+  },
+  {
+   "id": "bfc9f606",
+   "otisk": "f619290f",
+   "cs": "Všechna data na paměťové kartě budou odstraněna.\nOpravdu chcete pokračovat?"
+  },
+  {
+   "id": "7c91b1aa",
+   "otisk": "2330b626",
+   "cs": "Formátovat"
+  },
+  {
+   "id": "dbcd0c43",
+   "otisk": "aa924fe3",
+   "cs": "Formátování dokončeno.\nTento systém se restartuje."
+  },
+  {
+   "id": "a5b3c266",
+   "otisk": "75a7f33d",
+   "cs": "Formátování...\nNevyjímejte paměťovou kartu ani nevypínejte systém."
+  },
+  {
+   "id": "57d86071",
+   "otisk": "98aa6745",
+   "cs": "Místo pro ukládání dat tohoto systému se změní z vnitřní paměťové karty na vyjímatelnou paměťovou kartu."
+  },
+  {
+   "id": "eefd752a",
+   "otisk": "edc9cf4f",
+   "cs": "Když je vložena vyjímatelná paměťová karta, nelze používat vnitřní paměťovou kartu."
+  },
+  {
+   "id": "617c2203",
+   "otisk": "19a96b30",
+   "cs": "Pokud data nepřenesete, zůstanou na vnitřní paměťové kartě, ale dokud bude vložena vyjímatelná paměťová karta, nebude možné vnitřní kartu používat."
+  },
+  {
+   "id": "81faf791",
+   "otisk": "a876885b",
+   "cs": "Chcete přenést data z vnitřní paměťové karty na vyjímatelnou paměťovou kartu?"
+  },
+  {
+   "id": "682f4ddd",
+   "otisk": "d4bba8da",
+   "cs": "Pokud data přenesete, budou na vnitřní paměťové kartě odstraněna."
+  },
+  {
+   "id": "9d88b5c4",
+   "otisk": "a149d8d4",
+   "cs": "Je vložena nová vyjímatelná paměťová karta.\nMísto pro ukládání dat tohoto systému se změní z vnitřní paměťové karty na vyjímatelnou paměťovou kartu."
+  },
+  {
+   "id": "4598b9c1",
+   "otisk": "b9574589",
+   "cs": "Účet propojíte, když na domovské obrazovce vyberete [Nastavení] > [PlayStation™Network].\nPropojit ho můžete také připojením tohoto systému k systému PS3™ nebo počítači. V tom případě na domovské obrazovce vyberte [Správce obsahu]."
+  },
+  {
+   "id": "7ced4ec5",
+   "otisk": "35aca303",
+   "cs": "Paměťová karta vložená do systému je propojena s účtem Sony Entertainment Network.\nJe to vaše paměťová karta?"
+  },
+  {
+   "id": "ce7f15f5",
+   "otisk": "3b6b5017",
+   "cs": "Paměťová karta vložená do systému je propojena s následujícím účtem Sony Entertainment Network."
+  },
+  {
+   "id": "142ed955",
+   "otisk": "e1e39e21",
+   "cs": "Je vložena paměťová karta, která byla použita v jiném systému PS Vita nebo PS TV.\nChcete ji propojit se svým účtem Sony Entertainment Network?"
+  },
+  {
+   "id": "1f2827c8",
+   "otisk": "19f4c437",
+   "cs": "Zbývá %1 min"
+  },
+  {
+   "id": "daf4e0da",
+   "otisk": "5871d6f2",
+   "cs": "Chcete-li paměťovou kartu používat v tomto systému, musíte ji naformátovat.\nFormátováním odstraníte všechna data, která jsou na ní uložena."
+  },
+  {
+   "id": "75f9afc4",
+   "otisk": "f6fbf4cb",
+   "cs": "Paměťová karta vložená do tohoto systému je propojena s účtem Sony Entertainment Network.\nChcete-li ji v tomto systému používat, musíte ji naformátovat.\nFormátováním odstraníte všechna data, která jsou na ní uložena."
+  },
+  {
+   "id": "89413b60",
+   "otisk": "7a6cc1cd",
+   "cs": "Chcete-li tuto paměťovou kartu používat v tomto systému, propojte s ním následující účet a systém restartujte."
+  },
+  {
+   "id": "9b588507",
+   "otisk": "e7f067d8",
+   "cs": "Chcete-li tuto paměťovou kartu používat v tomto systému, propojte systém s účtem, se kterým je propojena karta, a systém restartujte."
+  },
+  {
+   "id": "1b0393b9",
+   "otisk": "cb8af3e1",
+   "cs": "Sestavování databáze...\nNevypínejte systém."
+  },
+  {
+   "id": "e9e96d14",
+   "otisk": "8e1633f0",
+   "cs": "Účet propojíte, když na domovské obrazovce vyberete [Nastavení] > [PlayStation™Network]."
+  },
+  {
+   "id": "95954687",
+   "otisk": "ba0fbc91",
+   "cs": "Zbývá %1 s"
+  },
+  {
+   "id": "c26807bb",
+   "otisk": "d198e7d0",
+   "cs": "Přenos dat...\nPo dokončení přenosu se tento systém automaticky restartuje."
+  },
+  {
+   "id": "bd7f478e",
+   "otisk": "e1d469f4",
+   "cs": "Aktualizace databáze...\nNevypínejte systém."
+  },
+  {
+   "id": "ea6b1df5",
+   "otisk": "77e170e6",
+   "cs": "Je to váš účet?"
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "file": "data/external/cdlg/contacts_list_plugin.rco",
+ "crc32": "125639bc",
+ "strings": [
+  {
+   "id": "3c990e33",
+   "otisk": "9be24155",
+   "cs": "Přijmout"
+  },
+  {
+   "id": "f040449e",
+   "otisk": "a7f4a6c7",
+   "cs": "Kdokoli"
+  },
+  {
+   "id": "3667ee95",
+   "otisk": "10903b23",
+   "cs": "Zablokován."
+  },
+  {
+   "id": "c00ed735",
+   "otisk": "267c4b9d",
+   "cs": "Zablokovaní hráči"
+  },
+  {
+   "id": "840b1b21",
+   "otisk": "e78acffe",
+   "cs": "Vymazat historii"
+  },
+  {
+   "id": "136b241d",
+   "otisk": "7e536e81",
+   "cs": "Historie bude vymazána."
+  },
+  {
+   "id": "8e351533",
+   "otisk": "0f6d776d",
+   "cs": "Odstranit vše"
+  },
+  {
+   "id": "05fb0ff1",
+   "otisk": "92fda88f",
+   "cs": "Podrobnosti"
+  },
+  {
+   "id": "aee0b551",
+   "otisk": "a1e30278",
+   "cs": "Nikdo"
+  },
+  {
+   "id": "f7b36199",
+   "otisk": "87bc6aa9",
+   "cs": "K použití této aplikace se musíte přihlásit do sítě PlayStation™Network."
+  },
+  {
+   "id": "5b08c8fb",
+   "otisk": "05907bab",
+   "cs": "Další stránky již nelze zobrazit."
+  },
+  {
+   "id": "70d869b7",
+   "otisk": "12bf2395",
+   "cs": "Žádosti o přátelství"
+  },
+  {
+   "id": "ea8cf14c",
+   "otisk": "808e188c",
+   "cs": "Přátelé"
+  },
+  {
+   "id": "48e362b4",
+   "otisk": "41e72e94",
+   "cs": "Přátelé přátel"
+  },
+  {
+   "id": "73f2af03",
+   "otisk": "c2b0ef20",
+   "cs": "Pouze přátelé"
+  },
+  {
+   "id": "3a9e0b1c",
+   "otisk": "d45d09ac",
+   "cs": "Když si přidáte přátele, můžete hrát s hráči odkudkoli. Přátelé si také mohou posílat zprávy a porovnávat trofeje.\nChcete-li funkci přátel používat, zaregistrujte se do sítě PlayStation™Network."
+  },
+  {
+   "id": "3bdab4d6",
+   "otisk": "bd55736b",
+   "cs": "Zatím žádní přátelé."
+  },
+  {
+   "id": "b43a8290",
+   "otisk": "296abd14",
+   "cs": "Když si přidáte přátele, můžete hrát s hráči odkudkoli. Přátelé si také mohou posílat zprávy a porovnávat trofeje."
+  },
+  {
+   "id": "3d12adf2",
+   "otisk": "961e319c",
+   "cs": "Historie je prázdná."
+  },
+  {
+   "id": "53269e99",
+   "otisk": "26df44e2",
+   "cs": "Nejsou zde žádní hráči."
+  },
+  {
+   "id": "75f6d671",
+   "otisk": "49c66cab",
+   "cs": "V historii společného hraní nejsou žádní hráči."
+  },
+  {
+   "id": "113068c8",
+   "otisk": "7de7d981",
+   "cs": "Otevřít"
+  },
+  {
+   "id": "e3b3c4c0",
+   "otisk": "f5e39c48",
+   "cs": "Hráno"
+  },
+  {
+   "id": "a1c23453",
+   "otisk": "1d1eac4f",
+   "cs": "Zaregistrujte se do sítě PlayStation™Network."
+  },
+  {
+   "id": "59cab969",
+   "otisk": "edf968e6",
+   "cs": "Maximální počet hráčů, které lze vybrat: %1."
+  },
+  {
+   "id": "dd3f9504",
+   "otisk": "e76617e2",
+   "cs": "Odeslat žádost o přátelství"
+  },
+  {
+   "id": "10b08b96",
+   "otisk": "f1df490d",
+   "cs": "Rozsah sdílení:"
+  },
+  {
+   "id": "3a77cd27",
+   "otisk": "1e8c713a",
+   "cs": "Historie společného hraní"
+  },
+  {
+   "id": "566822be",
+   "otisk": "7f2ec519",
+   "cs": "Přihlásit se"
+  },
+  {
+   "id": "12133a03",
+   "otisk": "2ddcd0aa",
+   "cs": "Čeká se na odpověď přítele."
+  },
+  {
+   "id": "b307063f",
+   "otisk": "57b6c3f7",
+   "cs": "S poznámkou"
+  },
+  {
+   "id": "185ad731",
+   "otisk": "fc023502",
+   "cs": "Máte žádosti o přátelství."
+  }
+ ]
+}

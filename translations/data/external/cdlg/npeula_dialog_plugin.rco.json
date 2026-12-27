@@ -1,0 +1,21 @@
+{
+ "file": "data/external/cdlg/npeula_dialog_plugin.rco",
+ "crc32": "ed242371",
+ "strings": [
+  {
+   "id": "ac29b742",
+   "otisk": "9be24155",
+   "cs": "Přijmout"
+  },
+  {
+   "id": "12d272f8",
+   "otisk": "4aee8ceb",
+   "cs": "Nepřijmout"
+  },
+  {
+   "id": "7bd1c964",
+   "otisk": "9ac95571",
+   "cs": "Podmínky služby a uživatelská smlouva / Zásady ochrany osobních údajů"
+  }
+ ]
+}

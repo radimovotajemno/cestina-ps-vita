@@ -1,0 +1,251 @@
+{
+ "file": "app/NPXS10015/accessibility_plugin.rco",
+ "crc32": "98722ac9",
+ "strings": [
+  {
+   "id": "1d282879",
+   "otisk": "80a6d0ed",
+   "cs": "Tučné písmo"
+  },
+  {
+   "id": "859f4d08",
+   "otisk": "8e97b693",
+   "cs": "Přiřazení tlačítek"
+  },
+  {
+   "id": "473041e3",
+   "otisk": "bf517611",
+   "cs": "Povolit vlastní přiřazení tlačítek"
+  },
+  {
+   "id": "7bf2ebdd",
+   "otisk": "44b14ce7",
+   "cs": "Upravit přiřazení tlačítek"
+  },
+  {
+   "id": "9126a897",
+   "otisk": "8895c39c",
+   "cs": "Zrušit přiblížení"
+  },
+  {
+   "id": "428af8ae",
+   "otisk": "7ebdd339",
+   "cs": "Vysoký kontrast"
+  },
+  {
+   "id": "274131ec",
+   "otisk": "0e106124",
+   "cs": "Upraví barvy textu a pozadí, aby byl obsah obrazovky zřetelnější."
+  },
+  {
+   "id": "4876dd81",
+   "otisk": "7167ed8e",
+   "cs": "Tuto funkci lze použít jen s ovladačem 1."
+  },
+  {
+   "id": "c6a58d88",
+   "otisk": "40e56dac",
+   "cs": "Invertovat barvy"
+  },
+  {
+   "id": "870c7ebe",
+   "otisk": "4f80ddbf",
+   "cs": "Větší písmo"
+  },
+  {
+   "id": "43d1e440",
+   "otisk": "eed38769",
+   "cs": "Přidat do rychlé nabídky"
+  },
+  {
+   "id": "9130aaec",
+   "otisk": "60af75e6",
+   "cs": "Přidá nastavení usnadnění do rychlé nabídky. Rychlou nabídku zobrazíte podržením tlačítka PS."
+  },
+  {
+   "id": "b2f3fee8",
+   "otisk": "ceabc35b",
+   "cs": "Usnadnění"
+  },
+  {
+   "id": "9e08779c",
+   "otisk": "75c839b6",
+   "cs": "Pokročilá nastavení"
+  },
+  {
+   "id": "5bc26d85",
+   "otisk": "fced325a",
+   "cs": "Černá"
+  },
+  {
+   "id": "86faeba1",
+   "otisk": "4fe01423",
+   "cs": "Modrá"
+  },
+  {
+   "id": "15bdf7ad",
+   "otisk": "f2b47440",
+   "cs": "Titulky"
+  },
+  {
+   "id": "d950dc02",
+   "otisk": "91d28f23",
+   "cs": "Barva pozadí"
+  },
+  {
+   "id": "3e0de4ce",
+   "otisk": "8498c6ea",
+   "cs": "Krytí pozadí"
+  },
+  {
+   "id": "28d49eeb",
+   "otisk": "87133be9",
+   "cs": "Barva okna"
+  },
+  {
+   "id": "55449e0c",
+   "otisk": "355f7c20",
+   "cs": "Krytí okna"
+  },
+  {
+   "id": "2532608a",
+   "otisk": "ec5c8b47",
+   "cs": "Znaky"
+  },
+  {
+   "id": "857029e9",
+   "otisk": "5740868d",
+   "cs": "Barva"
+  },
+  {
+   "id": "0173a9ee",
+   "otisk": "7d3654a5",
+   "cs": "Okraje"
+  },
+  {
+   "id": "e11c3727",
+   "otisk": "684e6626",
+   "cs": "Barva okrajů"
+  },
+  {
+   "id": "62a12883",
+   "otisk": "b61ed38e",
+   "cs": "Písmo"
+  },
+  {
+   "id": "3078c004",
+   "otisk": "074c1664",
+   "cs": "Krytí"
+  },
+  {
+   "id": "e33b54c7",
+   "otisk": "6c4d1020",
+   "cs": "Velikost"
+  },
+  {
+   "id": "d0b8eb98",
+   "otisk": "06b9db8a",
+   "cs": "Vtlačené"
+  },
+  {
+   "id": "8099dbda",
+   "otisk": "c4cd25b3",
+   "cs": "Se stínem"
+  },
+  {
+   "id": "e8ed8fc7",
+   "otisk": "48f0bcef",
+   "cs": "Žádné"
+  },
+  {
+   "id": "6461bfda",
+   "otisk": "bb2adeed",
+   "cs": "Vystouplé"
+  },
+  {
+   "id": "7611f335",
+   "otisk": "898adc69",
+   "cs": "Jednolité"
+  },
+  {
+   "id": "bfe9dcff",
+   "otisk": "537f2de5",
+   "cs": "Toto je ukázka textu."
+  },
+  {
+   "id": "d9c87bdd",
+   "otisk": "974c8107",
+   "cs": "Aby se změny nastavení projevily, systém ukončí všechny spuštěné aplikace.\nChcete pokračovat?"
+  },
+  {
+   "id": "af476d60",
+   "otisk": "95d0c8d2",
+   "cs": "Skryté titulky"
+  },
+  {
+   "id": "1d41314f",
+   "otisk": "01beae27",
+   "cs": "Potvrdit"
+  },
+  {
+   "id": "5e0779bf",
+   "otisk": "dc042818",
+   "cs": "Azurová"
+  },
+  {
+   "id": "ebaa36f5",
+   "otisk": "21749bea",
+   "cs": "Zobrazit skryté titulky podle nastavení obsahu"
+  },
+  {
+   "id": "9debe345",
+   "otisk": "41887d12",
+   "cs": "Písmo %1"
+  },
+  {
+   "id": "425703bc",
+   "otisk": "2cd50f76",
+   "cs": "Zelená"
+  },
+  {
+   "id": "22595488",
+   "otisk": "9f3dc370",
+   "cs": "Purpurová"
+  },
+  {
+   "id": "86d7a92c",
+   "otisk": "128a79f4",
+   "cs": "Přesunout"
+  },
+  {
+   "id": "66bc6045",
+   "otisk": "5f87e82e",
+   "cs": "Červená"
+  },
+  {
+   "id": "4bb61938",
+   "otisk": "a8dd2060",
+   "cs": "Resetovat"
+  },
+  {
+   "id": "cea7ad12",
+   "otisk": "270bf578",
+   "cs": "Zobrazit skryté titulky"
+  },
+  {
+   "id": "be354161",
+   "otisk": "87adb562",
+   "cs": "Bílá"
+  },
+  {
+   "id": "5f4c6b21",
+   "otisk": "f7f329d1",
+   "cs": "Žlutá"
+  },
+  {
+   "id": "79499dc9",
+   "otisk": "587e2c72",
+   "cs": "Přiblížení"
+  }
+ ]
+}

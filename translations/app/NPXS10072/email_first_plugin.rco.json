@@ -1,0 +1,81 @@
+{
+ "file": "app/NPXS10072/email_first_plugin.rco",
+ "crc32": "961151a0",
+ "strings": [
+  {
+   "id": "b03cb216",
+   "otisk": "cf53f7d7",
+   "cs": "Odstraňování poškozených dat v databázi e-mailové aplikace..."
+  },
+  {
+   "id": "72381ba8",
+   "otisk": "cca66531",
+   "cs": "E-mail"
+  },
+  {
+   "id": "1889ad91",
+   "otisk": "219e0a7d",
+   "cs": "Formátování databáze e-mailové aplikace dokončeno.\n\nChcete odstranit seznam kontaktů?"
+  },
+  {
+   "id": "1a959a70",
+   "otisk": "24addaab",
+   "cs": "Databáze e-mailové aplikace je poškozena.\nChcete ji naformátovat?"
+  },
+  {
+   "id": "5197acea",
+   "otisk": "72390d42",
+   "cs": "K používání této aplikace potřebujete paměťovou kartu."
+  },
+  {
+   "id": "80e88f53",
+   "otisk": "b4fb2715",
+   "cs": "Formátovat databázi e-mailové aplikace"
+  },
+  {
+   "id": "c016cc1b",
+   "otisk": "22974abe",
+   "cs": "Formátování databáze e-mailové aplikace...\nNevyjímejte paměťovou kartu ani nevypínejte systém."
+  },
+  {
+   "id": "e27eaa78",
+   "otisk": "2c67ccdc",
+   "cs": "Je vložena paměťová karta s databází e-mailové aplikace z jiného systému PS Vita nebo PS TV.\nChcete-li s touto paměťovou kartou používat [E-mail], musíte databázi na ní naformátovat.\nChcete databázi naformátovat?"
+  },
+  {
+   "id": "10cbbde6",
+   "otisk": "253ff051",
+   "cs": "Chcete-li s touto paměťovou kartou používat [E-mail], musíte databázi e-mailové aplikace uloženou na ní naformátovat."
+  },
+  {
+   "id": "e2a2ddcc",
+   "otisk": "215cc311",
+   "cs": "Na paměťové kartě není dost volného místa."
+  },
+  {
+   "id": "1f2827c8",
+   "otisk": "19f4c437",
+   "cs": "Zbývá %1 min"
+  },
+  {
+   "id": "9bbc0f9e",
+   "otisk": "a8b1b48e",
+   "cs": "Databázi je nutné znovu sestavit.\nMůže to chvíli trvat."
+  },
+  {
+   "id": "f0d8eaa1",
+   "otisk": "486f6662",
+   "cs": "Ukončete aplikaci a spusťte ji znovu."
+  },
+  {
+   "id": "89c2d46c",
+   "otisk": "e6124b92",
+   "cs": "Naformátujte databázi e-mailové aplikace."
+  },
+  {
+   "id": "95954687",
+   "otisk": "ba0fbc91",
+   "cs": "Zbývá %1 s"
+  }
+ ]
+}

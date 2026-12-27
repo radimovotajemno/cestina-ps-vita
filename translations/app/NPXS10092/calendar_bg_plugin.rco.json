@@ -1,0 +1,41 @@
+{
+ "file": "app/NPXS10092/calendar_bg_plugin.rco",
+ "crc32": "becdc13e",
+ "strings": [
+  {
+   "id": "5e377477",
+   "otisk": "20521130",
+   "cs": "Celý den"
+  },
+  {
+   "id": "b43853c8",
+   "otisk": "2f04f011",
+   "cs": "dop."
+  },
+  {
+   "id": "ee610c0d",
+   "otisk": "0553bc44",
+   "cs": "Blíží se dvě nebo více událostí."
+  },
+  {
+   "id": "2701888f",
+   "otisk": "d5c884d0",
+   "cs": "odp."
+  },
+  {
+   "id": "e25f7403",
+   "otisk": "a4b48f66",
+   "cs": "Události související s PlayStation®"
+  },
+  {
+   "id": "de64c427",
+   "otisk": "6ebf9371",
+   "cs": "Novinka!\nUdálosti související s PlayStation®"
+  },
+  {
+   "id": "7d9f4abf",
+   "otisk": "0356f68b",
+   "cs": "Zobrazit v aplikaci [Kalendář]"
+  }
+ ]
+}

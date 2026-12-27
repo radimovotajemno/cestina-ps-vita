@@ -1,0 +1,201 @@
+{
+ "file": "app/NPXS10015/bluetooth_settings_plugin.rco",
+ "crc32": "22e22369",
+ "strings": [
+  {
+   "id": "de911d67",
+   "otisk": "c6bd9428",
+   "cs": "Dálkový ovladač BD"
+  },
+  {
+   "id": "d8319f09",
+   "otisk": "0ef498a1",
+   "cs": "Funkce Bluetooth®"
+  },
+  {
+   "id": "15a8e44a",
+   "otisk": "dda6fd93",
+   "cs": "Zvukové zařízení"
+  },
+  {
+   "id": "7dc75496",
+   "otisk": "ddbfc26a",
+   "cs": "Název zařízení"
+  },
+  {
+   "id": "17c963b8",
+   "otisk": "bf5d40cc",
+   "cs": "Název zařízení: %1"
+  },
+  {
+   "id": "a53129c9",
+   "otisk": "ae507148",
+   "cs": "Nastavení zařízení Bluetooth®"
+  },
+  {
+   "id": "011143cb",
+   "otisk": "35a6c626",
+   "cs": "Zařízení Bluetooth®"
+  },
+  {
+   "id": "034e35b9",
+   "otisk": "3edf83df",
+   "cs": "Vstupní zařízení (HID)"
+  },
+  {
+   "id": "e78f890c",
+   "otisk": "a43f6b45",
+   "cs": "Profily"
+  },
+  {
+   "id": "2680d0fe",
+   "otisk": "3c89e22b",
+   "cs": "Pokud se zařízení Bluetooth®, ke kterému se chcete připojit, nenajde, postupujte podle návodu k zařízení."
+  },
+  {
+   "id": "21210d3e",
+   "otisk": "eff1fe1d",
+   "cs": "Typ"
+  },
+  {
+   "id": "3b713172",
+   "otisk": "f845dfc3",
+   "cs": "Zkontrolujte, zda je na zařízení Bluetooth® zobrazen následující klíč."
+  },
+  {
+   "id": "6b548fcb",
+   "otisk": "22a25c3a",
+   "cs": "Chcete toto zařízení Bluetooth® zaregistrovat?"
+  },
+  {
+   "id": "663ad18f",
+   "otisk": "4a26b0f3",
+   "cs": "Připojit"
+  },
+  {
+   "id": "da7e42d0",
+   "otisk": "880b7b89",
+   "cs": "Připojeno. (%1)"
+  },
+  {
+   "id": "500e7607",
+   "otisk": "f9000070",
+   "cs": "Připojování... (%1)"
+  },
+  {
+   "id": "41a5f13f",
+   "otisk": "17449d7c",
+   "cs": "Bezdrátový ovladač DUALSHOCK™4"
+  },
+  {
+   "id": "d2362a12",
+   "otisk": "51d3e03e",
+   "cs": "Bezdrátový ovladač pro systém PS3™"
+  },
+  {
+   "id": "8f0daa67",
+   "otisk": "462fe81d",
+   "cs": "Odpojit"
+  },
+  {
+   "id": "8de3f0db",
+   "otisk": "2ff8e424",
+   "cs": "Zadejte klíč zařízení Bluetooth®."
+  },
+  {
+   "id": "b4c9c269",
+   "otisk": "be84132f",
+   "cs": "Zadejte na zařízení Bluetooth® následující klíč a do 30 sekund zadání potvrďte."
+  },
+  {
+   "id": "165439c8",
+   "otisk": "dde573a2",
+   "cs": "K zařízení Bluetooth® se nepodařilo připojit."
+  },
+  {
+   "id": "240a5f0a",
+   "otisk": "2c447dd3",
+   "cs": "K zařízení Bluetooth® se nepodařilo připojit.\nMaximální počet uložených zařízení Bluetooth® v tomto systému: %1."
+  },
+  {
+   "id": "2435ef48",
+   "otisk": "8ce82149",
+   "cs": "K zařízení Bluetooth® se nepodařilo připojit.\nMaximální počet současně připojených zařízení Bluetooth®: %1."
+  },
+  {
+   "id": "72d8ecb4",
+   "otisk": "65b280f9",
+   "cs": "K zařízení Bluetooth® se nepodařilo připojit.\nMaximální počet současně připojených zařízení Bluetooth® tohoto typu: %1."
+  },
+  {
+   "id": "2643fd75",
+   "otisk": "f2380aa6",
+   "cs": "K zařízení Bluetooth® se nepodařilo připojit v časovém limitu."
+  },
+  {
+   "id": "6d350b5e",
+   "otisk": "7d25182e",
+   "cs": "Nenalezen žádný profil podporovaný tímto systémem."
+  },
+  {
+   "id": "ec65cf7e",
+   "otisk": "2233ff5e",
+   "cs": "Klíč možná není správný nebo zařízení Bluetooth® připojení zrušilo."
+  },
+  {
+   "id": "456aa650",
+   "otisk": "8341f3ff",
+   "cs": "Upřednostnit mikrofon zařízení Bluetooth®"
+  },
+  {
+   "id": "b7a7f615",
+   "otisk": "d9993f22",
+   "cs": "Mikrofon zařízení Bluetooth® bude mít přednost před mikrofonem tohoto systému."
+  },
+  {
+   "id": "5d9993a2",
+   "otisk": "491f58a3",
+   "cs": "Síť"
+  },
+  {
+   "id": "bfdc7c76",
+   "otisk": "48355a21",
+   "cs": "Nepřipojeno."
+  },
+  {
+   "id": "72209fa4",
+   "otisk": "26769863",
+   "cs": "Nepřipojeno.\n[Režim Letadlo] je zapnutý."
+  },
+  {
+   "id": "3f059e52",
+   "otisk": "6435d43f",
+   "cs": "Nepřipojeno.\nNejsou registrována žádná zařízení Bluetooth®."
+  },
+  {
+   "id": "6cafade5",
+   "otisk": "f26e7a15",
+   "cs": "Připojte se stisknutím libovolného tlačítka na zařízení Bluetooth®."
+  },
+  {
+   "id": "39faba98",
+   "otisk": "a8dffc35",
+   "cs": "Klíč: %1"
+  },
+  {
+   "id": "3ef40b46",
+   "otisk": "ad58ad8d",
+   "cs": "Vyhledávání..."
+  },
+  {
+   "id": "b8a55b5e",
+   "otisk": "7ff7f63d",
+   "cs": "Neznámé"
+  },
+  {
+   "id": "942a6e2d",
+   "otisk": "dea06912",
+   "cs": "Bezdrátové ovladače"
+  }
+ ]
+}

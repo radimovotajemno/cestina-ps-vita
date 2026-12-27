@@ -1,0 +1,216 @@
+{
+ "file": "app/NPXS10021/tel_reg_plugin.rco",
+ "crc32": "bcbd19c0",
+ "strings": [
+  {
+   "id": "aa2c6d2a",
+   "otisk": "ac3a8b6e",
+   "cs": "Zpět"
+  },
+  {
+   "id": "82ab838f",
+   "otisk": "53a0cc10",
+   "cs": "Rušení...\nČekejte prosím."
+  },
+  {
+   "id": "4194a8d4",
+   "otisk": "1f69af83",
+   "cs": "Zavřít"
+  },
+  {
+   "id": "18ced72c",
+   "otisk": "98aa9efe",
+   "cs": "Přejít na web operátora"
+  },
+  {
+   "id": "8847deb2",
+   "otisk": "7cf4a200",
+   "cs": "Přístup k podrobnostem o vašem účtu"
+  },
+  {
+   "id": "e98e892b",
+   "otisk": "2ba837e6",
+   "cs": "Přejít na web AT&T"
+  },
+  {
+   "id": "cbb24a2c",
+   "otisk": "f407cccb",
+   "cs": "Přejít na web Rogers"
+  },
+  {
+   "id": "577ee702",
+   "otisk": "1deaf3e9",
+   "cs": "Kvůli připojení k webu operátora budete odpojeni od aktuální sítě.\nChcete pokračovat?"
+  },
+  {
+   "id": "27bb2147",
+   "otisk": "ace5c788",
+   "cs": "Připojování k webu operátora..."
+  },
+  {
+   "id": "f0ea9421",
+   "otisk": "ee80936d",
+   "cs": "Zadejte PIN."
+  },
+  {
+   "id": "fbfba8e3",
+   "otisk": "93a004cd",
+   "cs": "Tato aplikace není kompatibilní s kartou SIM, která je v tomto systému vložena.\nChcete-li tuto kartu SIM používat, vyberte na domovské obrazovce [Nastavení] > [Síť] > [Nastavení mobilní sítě] > [Nastavení APN] > [Nastavit ručně] a zadejte potřebné údaje."
+  },
+  {
+   "id": "ca075200",
+   "otisk": "fe19e5b2",
+   "cs": "PIN se nepodařilo odemknout.\nObraťte se na svého mobilního operátora."
+  },
+  {
+   "id": "93f3312b",
+   "otisk": "b52acb57",
+   "cs": "K webu operátora se nepodařilo připojit.\nMožná uplynula lhůta k obnovení a váš předplacený datový tarif byl zrušen. Podrobnosti najdete na webu operátora, pokud ho otevřete na počítači."
+  },
+  {
+   "id": "67bf8b17",
+   "otisk": "1c96a852",
+   "cs": "[Mobilní síť] je vypnuta."
+  },
+  {
+   "id": "55be9bf7",
+   "otisk": "68c345ab",
+   "cs": "Přístupový bod se nepodařilo najít."
+  },
+  {
+   "id": "a48b2f66",
+   "otisk": "ef35958c",
+   "cs": "Není vložena karta SIM.\nChcete-li používat mobilní síť, vypněte tento systém, vložte kartu SIM a systém znovu zapněte."
+  },
+  {
+   "id": "8cc4d534",
+   "otisk": "0f5107c5",
+   "cs": "PIN není správný.\nZadejte ho znovu."
+  },
+  {
+   "id": "445a88bc",
+   "otisk": "dc1a5ea1",
+   "cs": "PIN je zablokován.\nK odblokování je nutné zadat kód PUK."
+  },
+  {
+   "id": "f46a65a9",
+   "otisk": "8966061b",
+   "cs": "Mobilní síť se nepodařilo nastavit.\nZkuste to znovu na místě, kde je signál mobilní sítě."
+  },
+  {
+   "id": "b903a54a",
+   "otisk": "360cfd81",
+   "cs": "Vložená karta SIM není s tímto systémem kompatibilní.\n\nChcete-li používat mobilní síť, vypněte tento systém, vložte kompatibilní kartu SIM a systém znovu zapněte."
+  },
+  {
+   "id": "8eb94336",
+   "otisk": "74a780e8",
+   "cs": "Vyberte připojení:"
+  },
+  {
+   "id": "3ea0154a",
+   "otisk": "297a8d72",
+   "cs": "Mobilní síť můžete nastavit později."
+  },
+  {
+   "id": "44d0f983",
+   "otisk": "3cea980a",
+   "cs": "Chcete se připojit k webu mobilního operátora a nastavit používání mobilní sítě?"
+  },
+  {
+   "id": "3e4ce1d1",
+   "otisk": "0fe00551",
+   "cs": "Se systémem PlayStation®Vita můžete v síti AT&T Mobile Broadband Network používat PlayStation™Network, obohatit hraní her a procházet internet.\nChcete se nyní zaregistrovat ke službě AT&T Mobile Broadband?"
+  },
+  {
+   "id": "33d0b25c",
+   "otisk": "61e8855d",
+   "cs": "Vyberte název přístupového bodu (APN) mobilní sítě, kterou chcete používat."
+  },
+  {
+   "id": "79356603",
+   "otisk": "4a26b0f3",
+   "cs": "Připojit"
+  },
+  {
+   "id": "af425c05",
+   "otisk": "8554828d",
+   "cs": "Nepřipojovat"
+  },
+  {
+   "id": "fcaf8766",
+   "otisk": "b06d7ef4",
+   "cs": "Zaregistrovat se později / již mám tarif"
+  },
+  {
+   "id": "906a9696",
+   "otisk": "97f73b95",
+   "cs": "Zaregistrovat se nyní"
+  },
+  {
+   "id": "211ff518",
+   "otisk": "24db09f8",
+   "cs": "Na webu mobilního operátora můžete sledovat využití mobilní sítě a zobrazit nebo změnit podrobnosti svého tarifu."
+  },
+  {
+   "id": "df03ee7c",
+   "otisk": "e44177ae",
+   "cs": "Na webu AT&T si můžete zřídit AT&T DataConnect Pass nebo zobrazit podrobnosti svého tarifu."
+  },
+  {
+   "id": "ec186a3b",
+   "otisk": "3fb0d64f",
+   "cs": "Zůstaňte připojeni.\nAktivujte v tomto systému připojení Rogers."
+  },
+  {
+   "id": "e7aabe22",
+   "otisk": "a86cc38b",
+   "cs": "Mobilní operátor"
+  },
+  {
+   "id": "1efc6cbe",
+   "otisk": "c9a6113a",
+   "cs": "Další"
+  },
+  {
+   "id": "fa617a89",
+   "otisk": "8ded0c2d",
+   "cs": "Vypnout"
+  },
+  {
+   "id": "19bb4234",
+   "otisk": "5a6e26e6",
+   "cs": "Předplacená"
+  },
+  {
+   "id": "87ec1eb4",
+   "otisk": "91a9cf8a",
+   "cs": "Systém PlayStation®Vita umožňuje přenášet data přes mobilní síť.\nFunkci mobilní sítě systému PS Vita zapnete výběrem [Další]."
+  },
+  {
+   "id": "b4c8c319",
+   "otisk": "d66ea176",
+   "cs": "Systém PlayStation®Vita umožňuje přenášet data přes mobilní síť.\nProbíhá nastavení mobilní sítě..."
+  },
+  {
+   "id": "52d634ed",
+   "otisk": "ce4f2be9",
+   "cs": "Nastavit později"
+  },
+  {
+   "id": "35f4c5f6",
+   "otisk": "30200e71",
+   "cs": "Zapnutí mobilní sítě může trvat několik minut.\nNež ji začnete používat, několik minut počkejte."
+  },
+  {
+   "id": "12f2ba1c",
+   "otisk": "3de26f36",
+   "cs": "Zbývá pokusů: %1"
+  },
+  {
+   "id": "b8a55b5e",
+   "otisk": "7ff7f63d",
+   "cs": "Neznámé"
+  }
+ ]
+}

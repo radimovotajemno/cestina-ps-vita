@@ -1,0 +1,71 @@
+{
+ "file": "data/external/cdlg/contacts_near_plugin.rco",
+ "crc32": "9a65d31d",
+ "strings": [
+  {
+   "id": "b44f45fd",
+   "otisk": "e91639aa",
+   "cs": "Shoda hráčů"
+  },
+  {
+   "id": "2127c128",
+   "otisk": "7c10defa",
+   "cs": "Dosavadní objevy:"
+  },
+  {
+   "id": "3fcd675f",
+   "otisk": "3654be09",
+   "cs": "Počet setkání:"
+  },
+  {
+   "id": "cf1a4775",
+   "otisk": "fbea36a5",
+   "cs": "Hodnocení oblíbenosti"
+  },
+  {
+   "id": "95fcd201",
+   "otisk": "5f450a81",
+   "cs": "Vaše online ID momentálně není veřejné. \n\nPokud ho zveřejníte, budete moci nacházet herní předměty a zobrazovat další hráče v okolí.\nZveřejnění online ID můžete zvolit na obrazovce nastavení aplikace „near“. "
+  },
+  {
+   "id": "6b3c9232",
+   "otisk": "34cb361e",
+   "cs": "Místo posledního setkání:"
+  },
+  {
+   "id": "07d242f6",
+   "otisk": "dedd93c1",
+   "cs": "Poloha: %1"
+  },
+  {
+   "id": "a9b23af4",
+   "otisk": "b2dbc628",
+   "cs": "míle"
+  },
+  {
+   "id": "f940e866",
+   "otisk": "2761b953",
+   "cs": "mil"
+  },
+  {
+   "id": "6f56903f",
+   "otisk": "142a8a80",
+   "cs": "krát"
+  },
+  {
+   "id": "abb3b545",
+   "otisk": "fca616a3",
+   "cs": "Historie hraní"
+  },
+  {
+   "id": "f470bcce",
+   "otisk": "71feb86f",
+   "cs": "Nedávno navštívená místa:"
+  },
+  {
+   "id": "4302eb8f",
+   "otisk": "b390cbab",
+   "cs": "krát"
+  }
+ ]
+}

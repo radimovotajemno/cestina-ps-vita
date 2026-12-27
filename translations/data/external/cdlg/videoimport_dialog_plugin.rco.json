@@ -1,0 +1,116 @@
+{
+ "file": "data/external/cdlg/videoimport_dialog_plugin.rco",
+ "crc32": "6e96c29e",
+ "strings": [
+  {
+   "id": "6d110058",
+   "otisk": "5cc06d84",
+   "cs": "Vše"
+  },
+  {
+   "id": "61a83968",
+   "otisk": "9b3bedf8",
+   "cs": "Autorská práva"
+  },
+  {
+   "id": "1ee4acaf",
+   "otisk": "3e44baa1",
+   "cs": "Datum"
+  },
+  {
+   "id": "5409b2f6",
+   "otisk": "4e5768cb",
+   "cs": "Popis"
+  },
+  {
+   "id": "c1dd3600",
+   "otisk": "0a54baba",
+   "cs": "K paměťové kartě nelze získat přístup."
+  },
+  {
+   "id": "dc27698f",
+   "otisk": "7e65fe1b",
+   "cs": "Není vložena žádná paměťová karta."
+  },
+  {
+   "id": "0305cb59",
+   "otisk": "3efd859a",
+   "cs": "Použití tohoto obsahu není povoleno kvůli rodičovské kontrole."
+  },
+  {
+   "id": "ec7f98d1",
+   "otisk": "8bb01538",
+   "cs": "Složky"
+  },
+  {
+   "id": "87a898a2",
+   "otisk": "98fff1b9",
+   "cs": "Informace"
+  },
+  {
+   "id": "3c165504",
+   "otisk": "9109e00f",
+   "cs": "Úroveň %1"
+  },
+  {
+   "id": "0bb94aca",
+   "otisk": "3085b3e2",
+   "cs": "Název"
+  },
+  {
+   "id": "e386b09e",
+   "otisk": "ed99a80f",
+   "cs": "Nejsou zde žádné playlisty."
+  },
+  {
+   "id": "259a0c8e",
+   "otisk": "216cfbe0",
+   "cs": "Nejsou zde žádná videa."
+  },
+  {
+   "id": "8b69cf2f",
+   "otisk": "48f0bcef",
+   "cs": "Žádné"
+  },
+  {
+   "id": "f274f688",
+   "otisk": "4d897d71",
+   "cs": "Ostatní"
+  },
+  {
+   "id": "672aaf09",
+   "otisk": "17355e78",
+   "cs": "Rodičovská kontrola"
+  },
+  {
+   "id": "5a9f5b89",
+   "otisk": "65feb9cc",
+   "cs": "Délka přehrávání"
+  },
+  {
+   "id": "750df758",
+   "otisk": "1646c8eb",
+   "cs": "Rozlišení"
+  },
+  {
+   "id": "29c686ec",
+   "otisk": "6c4d1020",
+   "cs": "Velikost"
+  },
+  {
+   "id": "bcd53a45",
+   "otisk": "0b793740",
+   "cs": "Aktualizováno"
+  },
+  {
+   "id": "d4df4c79",
+   "otisk": "b17d77bf",
+   "cs": "Videa"
+  },
+  {
+   "id": "632b6733",
+   "otisk": "75b3e91e",
+   "cs": "Čekejte prosím..."
+  }
+ ]
+}

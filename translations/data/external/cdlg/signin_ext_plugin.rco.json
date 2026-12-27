@@ -1,0 +1,221 @@
+{
+ "file": "data/external/cdlg/signin_ext_plugin.rco",
+ "crc32": "550098cc",
+ "strings": [
+  {
+   "id": "ac29b742",
+   "otisk": "9be24155",
+   "cs": "Přijmout"
+  },
+  {
+   "id": "3887a5a3",
+   "otisk": "e899ab41",
+   "cs": "Opravit e-mailovou adresu"
+  },
+  {
+   "id": "976c1117",
+   "otisk": "37cdb48a",
+   "cs": "E-mailovou adresu můžete opravit následujícím postupem."
+  },
+  {
+   "id": "c0b25283",
+   "otisk": "94d4e435",
+   "cs": "Na počítači přejděte na následující web."
+  },
+  {
+   "id": "b956ea1f",
+   "otisk": "3b02d0c9",
+   "cs": "Přihlaste se jako „%1“."
+  },
+  {
+   "id": "02987e29",
+   "otisk": "cda77845",
+   "cs": "Datum narození"
+  },
+  {
+   "id": "7bdf597d",
+   "otisk": "085f9146",
+   "cs": "(e-mailová adresa)"
+  },
+  {
+   "id": "cfef0105",
+   "otisk": "df0443e3",
+   "cs": "Na adresu „%1“ byl odeslán e-mail.\nPodle pokynů ve zprávě změňte na počítači heslo."
+  },
+  {
+   "id": "4cc124e8",
+   "otisk": "ad4ba470",
+   "cs": "Pokud tato e-mailová adresa není platná, operaci zrušte."
+  },
+  {
+   "id": "afa4c918",
+   "otisk": "e3fdf98c",
+   "cs": "V tom případě si připravte platnou e-mailovou adresu a obraťte se na technickou podporu."
+  },
+  {
+   "id": "353bc01d",
+   "otisk": "1bb75c3c",
+   "cs": "Na adresu „%1“ byl odeslán e-mail.\nProces dokončete podle pokynů ve zprávě."
+  },
+  {
+   "id": "0966af96",
+   "otisk": "2ac41faf",
+   "cs": "Ze sítě PlayStation™Network bude na následující e-mailovou adresu odeslána zpráva.\nPodle pokynů ve zprávě změňte na počítači heslo."
+  },
+  {
+   "id": "21fe7d2c",
+   "otisk": "6970cade",
+   "cs": "Zadejte heslo, které splňuje následující podmínky."
+  },
+  {
+   "id": "305e6ddf",
+   "otisk": "0a3ce7d5",
+   "cs": "Zadané údaje nelze použít."
+  },
+  {
+   "id": "3acc69b1",
+   "otisk": "d2467065",
+   "cs": "E-mailová adresa nebyla ověřena. Na adresu „%1“ byl odeslán e-mail. Proces dokončete podle pokynů ve zprávě."
+  },
+  {
+   "id": "d25537e8",
+   "otisk": "568ec124",
+   "cs": "Zadali jste neplatný znak."
+  },
+  {
+   "id": "34055ab3",
+   "otisk": "56ec29bd",
+   "cs": "Podmínky služby / uživatelská smlouva a zásady ochrany osobních údajů se změnily.\nPro přihlášení je musíte znovu přijmout."
+  },
+  {
+   "id": "1ab1f233",
+   "otisk": "f24cb3cf",
+   "cs": "Tuto operaci nelze s vaším účtem (podřízený účet) provést. Musíte požádat držitele přidruženého hlavního účtu.\n\n＜Poznámka pro rodiče nebo zákonného zástupce＞\nPokud neznáte heslo podřízeného účtu, přihlaste se ke svému hlavnímu účtu ze systému PS3™ nebo z počítače na následujícím webu a heslo podřízeného účtu resetujte.\nhttps://store.playstation.com/login.gvm"
+  },
+  {
+   "id": "462fd403",
+   "otisk": "82817f2c",
+   "cs": "Přihlašovací ID (e-mailová adresa) není správné."
+  },
+  {
+   "id": "3b761af1",
+   "otisk": "74055737",
+   "cs": "Jazyk"
+  },
+  {
+   "id": "44ba1bef",
+   "otisk": "16452faa",
+   "cs": "Pokud nepřijmete podmínky služby / uživatelskou smlouvu a zásady ochrany osobních údajů, nemůžete síť PlayStation™Network používat.\n\nChcete přihlášení zrušit?"
+  },
+  {
+   "id": "1efc6cbe",
+   "otisk": "c9a6113a",
+   "cs": "Další"
+  },
+  {
+   "id": "12d272f8",
+   "otisk": "4aee8ceb",
+   "cs": "Nepřijmout"
+  },
+  {
+   "id": "5f310f23",
+   "otisk": "f59d042a",
+   "cs": "＜Upozornění＞"
+  },
+  {
+   "id": "8f322688",
+   "otisk": "fde623e5",
+   "cs": "Pokud na této obrazovce vyberete [OK], bude na adresu „%1“ odeslán e-mail.\nPodle pokynů ve zprávě změňte na počítači heslo."
+  },
+  {
+   "id": "ba366822",
+   "otisk": "aa3106f8",
+   "cs": "Zadejte heslo znovu"
+  },
+  {
+   "id": "fe9bc4db",
+   "otisk": "d3e95d5c",
+   "cs": "Zadejte alespoň osm znaků."
+  },
+  {
+   "id": "0d7f17e3",
+   "otisk": "8e21557a",
+   "cs": "* Použijte alespoň osm znaků, a to písmena i číslice"
+  },
+  {
+   "id": "bdc9ea3d",
+   "otisk": "39576824",
+   "cs": "Použijte alespoň jedno písmeno a jednu číslici."
+  },
+  {
+   "id": "60695fb3",
+   "otisk": "a5d09771",
+   "cs": "Nepoužívejte stejné písmeno nebo číslici třikrát či vícekrát za sebou."
+  },
+  {
+   "id": "33750881",
+   "otisk": "574d9cf0",
+   "cs": "Heslo je nutné zadat dvakrát správně."
+  },
+  {
+   "id": "6c6d342d",
+   "otisk": "966ae5a5",
+   "cs": "Rozlišují se malá a velká písmena."
+  },
+  {
+   "id": "a7da53ed",
+   "otisk": "7d9d418f",
+   "cs": "Nepoužívejte své přihlašovací ID (e-mailovou adresu) ani online ID."
+  },
+  {
+   "id": "9f38b5a5",
+   "otisk": "6d509554",
+   "cs": "Nepoužívejte heslo, které máte u jiných účtů a služeb."
+  },
+  {
+   "id": "9bf6dad5",
+   "otisk": "907c7c45",
+   "cs": "Nové heslo se musí lišit od předchozího."
+  },
+  {
+   "id": "970b278b",
+   "otisk": "f4b35bd2",
+   "cs": "Zadejte heslo znovu tak, aby splňovalo následující podmínky:"
+  },
+  {
+   "id": "436d3bb7",
+   "otisk": "f8d03de8",
+   "cs": "Obnovit"
+  },
+  {
+   "id": "3d421641",
+   "otisk": "10c49fd9",
+   "cs": "Vaše heslo bylo změněno."
+  },
+  {
+   "id": "e10acc33",
+   "otisk": "7c4806ca",
+   "cs": "Odeslat zprávu znovu"
+  },
+  {
+   "id": "fca21ae4",
+   "otisk": "f3c69e6b",
+   "cs": "Nastavte nové heslo."
+  },
+  {
+   "id": "c1c0718b",
+   "otisk": "26eef641",
+   "cs": "Přihlašovací ID"
+  },
+  {
+   "id": "7bd1c964",
+   "otisk": "9ac95571",
+   "cs": "Podmínky služby a uživatelská smlouva / Zásady ochrany osobních údajů"
+  },
+  {
+   "id": "8622f99b",
+   "otisk": "98e4ae95",
+   "cs": "RRRR"
+  }
+ ]
+}

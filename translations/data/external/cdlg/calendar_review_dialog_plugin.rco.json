@@ -1,0 +1,166 @@
+{
+ "file": "data/external/cdlg/calendar_review_dialog_plugin.rco",
+ "crc32": "f6d5fcfa",
+ "strings": [
+  {
+   "id": "5a7e8a00",
+   "otisk": "1291733d",
+   "cs": "Přidat do kalendáře"
+  },
+  {
+   "id": "a7cb4422",
+   "otisk": "3cda9fb3",
+   "cs": "Adresa"
+  },
+  {
+   "id": "5e377477",
+   "otisk": "20521130",
+   "cs": "Celý den"
+  },
+  {
+   "id": "5f8f2e48",
+   "otisk": "7940b717",
+   "cs": "Aplikace"
+  },
+  {
+   "id": "adcd9adf",
+   "otisk": "aefbdef3",
+   "cs": "Zrušit"
+  },
+  {
+   "id": "a3bbdc11",
+   "otisk": "82495134",
+   "cs": "Denně"
+  },
+  {
+   "id": "ddf56e78",
+   "otisk": "4e5768cb",
+   "cs": "Popis"
+  },
+  {
+   "id": "2764544d",
+   "otisk": "288d1821",
+   "cs": "Konec"
+  },
+  {
+   "id": "d3150b19",
+   "otisk": "9ca90bf5",
+   "cs": "Některé události se nepodařilo přidat."
+  },
+  {
+   "id": "3fa09698",
+   "otisk": "ae760f11",
+   "cs": "Přiložený soubor je poškozen."
+  },
+  {
+   "id": "6aad8393",
+   "otisk": "37875ac0",
+   "cs": "Úvodní nastavení aplikace [Kalendář] není dokončeno. Před provedením této operace vyberte na domovské obrazovce [Kalendář] a úvodní nastavení dokončete."
+  },
+  {
+   "id": "33e7232d",
+   "otisk": "3d4ef8b7",
+   "cs": "Další události již nelze přidat."
+  },
+  {
+   "id": "83c60fd3",
+   "otisk": "6bd9c695",
+   "cs": "Přiložený soubor je příliš velký."
+  },
+  {
+   "id": "566d82df",
+   "otisk": "bb964b91",
+   "cs": "Tento soubor se nepodařilo otevřít.\nPočet událostí v něm je vyšší než %1."
+  },
+  {
+   "id": "93f80621",
+   "otisk": "4555c7d1",
+   "cs": "Událost"
+  },
+  {
+   "id": "b38f59fa",
+   "otisk": "ec961572",
+   "cs": "Události"
+  },
+  {
+   "id": "e2a2ddcc",
+   "otisk": "215cc311",
+   "cs": "Na paměťové kartě není dost volného místa."
+  },
+  {
+   "id": "3c57293d",
+   "otisk": "8149d828",
+   "cs": "Měsíčně"
+  },
+  {
+   "id": "ba6188d7",
+   "otisk": "946e0b40",
+   "cs": "Upozornění"
+  },
+  {
+   "id": "3d5e5125",
+   "otisk": "fc4343ca",
+   "cs": "Vypnuto"
+  },
+  {
+   "id": "28436275",
+   "otisk": "3a7435c1",
+   "cs": "1 den předem"
+  },
+  {
+   "id": "c604c908",
+   "otisk": "c023f30d",
+   "cs": "1 hodinu předem"
+  },
+  {
+   "id": "b378861d",
+   "otisk": "569897e6",
+   "cs": "Místo"
+  },
+  {
+   "id": "1eb983be",
+   "otisk": "18eb79d9",
+   "cs": "Opakování"
+  },
+  {
+   "id": "224d912a",
+   "otisk": "e56685d8",
+   "cs": "Vyberte kalendář."
+  },
+  {
+   "id": "20f16cb2",
+   "otisk": "ab9474ae",
+   "cs": "Podle nastavení služby"
+  },
+  {
+   "id": "40d2b66c",
+   "otisk": "4c01cf0e",
+   "cs": "Začátek"
+  },
+  {
+   "id": "44660cec",
+   "otisk": "3a1a214e",
+   "cs": "Hráč"
+  },
+  {
+   "id": "d01913cf",
+   "otisk": "10232525",
+   "cs": "%1 min předem"
+  },
+  {
+   "id": "632b6733",
+   "otisk": "75b3e91e",
+   "cs": "Čekejte prosím..."
+  },
+  {
+   "id": "5381b1c0",
+   "otisk": "f533f334",
+   "cs": "Týdně"
+  },
+  {
+   "id": "3c76701d",
+   "otisk": "1ff0d75f",
+   "cs": "Ročně"
+  }
+ ]
+}

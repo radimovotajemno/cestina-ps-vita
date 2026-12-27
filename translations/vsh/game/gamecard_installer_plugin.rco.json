@@ -1,0 +1,71 @@
+{
+ "file": "vsh/game/gamecard_installer_plugin.rco",
+ "crc32": "afe87ccd",
+ "strings": [
+  {
+   "id": "08991d2b",
+   "otisk": "b9e1bdc9",
+   "cs": "Instalátor aplikací"
+  },
+  {
+   "id": "9d6d3e2a",
+   "otisk": "195f8615",
+   "cs": "Chcete-li instalátor aplikací zobrazit později, přejděte na domovské obrazovce do režimu úprav a v části [Informace] dané aplikace zapněte [Zobrazit instalátor aplikací]. Instalátor se zobrazí při příštím vložení karty PS Vita."
+  },
+  {
+   "id": "0ac5dfff",
+   "otisk": "d8b10e69",
+   "cs": "Příště nezobrazovat"
+  },
+  {
+   "id": "bd7dc5c6",
+   "otisk": "7dac9e58",
+   "cs": "Instalace se nezdařila.\nAplikaci pro tato doplňková data se nepodařilo najít."
+  },
+  {
+   "id": "f022d7c1",
+   "otisk": "1a6a5bed",
+   "cs": "K provedení této operace musíte do systému vložit paměťovou kartu."
+  },
+  {
+   "id": "1ac16f95",
+   "otisk": "c431cd14",
+   "cs": "Tuto operaci nelze provést.\nNení vložena žádná paměťová karta."
+  },
+  {
+   "id": "96f41016",
+   "otisk": "9c45888b",
+   "cs": "Karta PS Vita byla vyjmuta."
+  },
+  {
+   "id": "d9b20643",
+   "otisk": "1a533a0b",
+   "cs": "Kvůli instalaci doplňkových dat se následující aplikace ukončí.\nChcete pokračovat?"
+  },
+  {
+   "id": "2118e71c",
+   "otisk": "9786daca",
+   "cs": "Tato doplňková data jsou již nainstalována.\nChcete je nainstalovat znovu?"
+  },
+  {
+   "id": "2a862367",
+   "otisk": "6484bc9a",
+   "cs": "Instalace..."
+  },
+  {
+   "id": "3babf33c",
+   "otisk": "b4953a63",
+   "cs": "Na paměťové kartě není dost volného místa.\nJe potřeba ještě alespoň %1."
+  },
+  {
+   "id": "078a0dd6",
+   "otisk": "39547fde",
+   "cs": "Vyberte aplikaci, kterou chcete v tomto systému nainstalovat."
+  },
+  {
+   "id": "632b6733",
+   "otisk": "75b3e91e",
+   "cs": "Čekejte prosím..."
+  }
+ ]
+}

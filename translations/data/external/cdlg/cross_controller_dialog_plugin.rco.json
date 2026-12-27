@@ -1,0 +1,46 @@
+{
+ "file": "data/external/cdlg/cross_controller_dialog_plugin.rco",
+ "crc32": "b0e155e5",
+ "strings": [
+  {
+   "id": "3f0957dc",
+   "otisk": "9805872f",
+   "cs": "Je k dispozici nová verze aplikace.\nNa domovské obrazovce vyberte [Cross-Controller] a stáhněte aplikaci do tohoto systému znovu."
+  },
+  {
+   "id": "adcd9adf",
+   "otisk": "aefbdef3",
+   "cs": "Zrušit"
+  },
+  {
+   "id": "c51aa4a4",
+   "otisk": "86244b05",
+   "cs": "Došlo k chybě."
+  },
+  {
+   "id": "103d29bc",
+   "otisk": "ef9a1415",
+   "cs": "Musíte aktualizovat systémový software systému PS3™."
+  },
+  {
+   "id": "6578516f",
+   "otisk": "f44061c7",
+   "cs": "Musíte aktualizovat systémový software tohoto systému."
+  },
+  {
+   "id": "87c4f76c",
+   "otisk": "9c220a01",
+   "cs": "V systému PS3™ musíte aktualizovat následující software."
+  },
+  {
+   "id": "6c2b7e72",
+   "otisk": "81a4153e",
+   "cs": "Aktualizovat systémový software"
+  },
+  {
+   "id": "632b6733",
+   "otisk": "75b3e91e",
+   "cs": "Čekejte prosím..."
+  }
+ ]
+}

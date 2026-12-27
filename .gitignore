@@ -1,0 +1,13 @@
+# Soubory Sony a cizí repozitáře se necommitují
+/original/*
+!/original/.gitkeep
+/build/
+/vendor/
+
+# Python
+__pycache__/
+*.pyc
+
+# Systém
+.DS_Store
+Thumbs.db

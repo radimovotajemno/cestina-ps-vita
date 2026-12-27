@@ -1,0 +1,16 @@
+{
+ "file": "vsh/shell/livearea/content_manager.rco",
+ "crc32": "b9fde5c3",
+ "strings": [
+  {
+   "id": "4312e440",
+   "otisk": "08478c89",
+   "cs": "Kopírovat obsah"
+  },
+  {
+   "id": "f9149e84",
+   "otisk": "e4ab7741",
+   "cs": "Spravovat obsah na paměťové kartě"
+  }
+ ]
+}

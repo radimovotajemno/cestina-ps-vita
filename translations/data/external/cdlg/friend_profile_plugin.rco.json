@@ -1,0 +1,596 @@
+{
+ "file": "data/external/cdlg/friend_profile_plugin.rco",
+ "crc32": "d73ddd01",
+ "strings": [
+  {
+   "id": "0907fabd",
+   "otisk": "45aa7130",
+   "cs": "O mně"
+  },
+  {
+   "id": "3c990e33",
+   "otisk": "9be24155",
+   "cs": "Přijmout"
+  },
+  {
+   "id": "6c9cc668",
+   "otisk": "a74c6438",
+   "cs": "Aktivita"
+  },
+  {
+   "id": "f040449e",
+   "otisk": "a7f4a6c7",
+   "cs": "Kdokoli"
+  },
+  {
+   "id": "8e721668",
+   "otisk": "097098fb",
+   "cs": "Pokud tohoto hráče zablokujete, nebudete od něj moci dostávat zprávy.\nChcete pokračovat?"
+  },
+  {
+   "id": "0cf0f42c",
+   "otisk": "86da950b",
+   "cs": "Pokud tohoto hráče zablokujete, bude odebrán z přátel a nebudete od něj moci dostávat zprávy.\nChcete pokračovat?"
+  },
+  {
+   "id": "d3ac9c04",
+   "otisk": "d0f7a494",
+   "cs": "Zablokovat"
+  },
+  {
+   "id": "3667ee95",
+   "otisk": "10903b23",
+   "cs": "Zablokován."
+  },
+  {
+   "id": "5c11f724",
+   "otisk": "f88d4180",
+   "cs": "Zrušit žádost o přátelství"
+  },
+  {
+   "id": "fd55dd34",
+   "otisk": "27412353",
+   "cs": "Žádost o přátelství bude zrušena."
+  },
+  {
+   "id": "e5278fa5",
+   "otisk": "f628a2b3",
+   "cs": "K této herní relaci se nyní nelze připojit.\nZkuste to prosím později."
+  },
+  {
+   "id": "078246e7",
+   "otisk": "714e8d30",
+   "cs": "Kontrola stavu herní relace...\nČekejte prosím."
+  },
+  {
+   "id": "840b1b21",
+   "otisk": "e78acffe",
+   "cs": "Vymazat historii"
+  },
+  {
+   "id": "136b241d",
+   "otisk": "7e536e81",
+   "cs": "Historie bude vymazána."
+  },
+  {
+   "id": "83163a26",
+   "otisk": "61e79a53",
+   "cs": "Přidejte poznámku."
+  },
+  {
+   "id": "edc14d3b",
+   "otisk": "7e4975c5",
+   "cs": "Odstranit žádost"
+  },
+  {
+   "id": "05fb0ff1",
+   "otisk": "92fda88f",
+   "cs": "Podrobnosti"
+  },
+  {
+   "id": "aee0b551",
+   "otisk": "a1e30278",
+   "cs": "Nikdo"
+  },
+  {
+   "id": "119d3e63",
+   "otisk": "53ec6f5a",
+   "cs": "Upravit profil"
+  },
+  {
+   "id": "fb4ce0a0",
+   "otisk": "537fb7b2",
+   "cs": "Uplynulý čas"
+  },
+  {
+   "id": "5bd2476a",
+   "otisk": "f52c17c4",
+   "cs": "Přítele se nepodařilo přidat."
+  },
+  {
+   "id": "4b8dc85e",
+   "otisk": "6cec76be",
+   "cs": "Zablokování se nezdařilo."
+  },
+  {
+   "id": "78a2d8e3",
+   "otisk": "c3ce96f0",
+   "cs": "Další hráče již nelze zablokovat."
+  },
+  {
+   "id": "df3a52ee",
+   "otisk": "b48790ab",
+   "cs": "Žádost o přátelství se nepodařilo zrušit."
+  },
+  {
+   "id": "5b08c8fb",
+   "otisk": "05907bab",
+   "cs": "Další stránky již nelze zobrazit."
+  },
+  {
+   "id": "f30d6ae0",
+   "otisk": "d98caccd",
+   "cs": "Tato žádost o přátelství již byla zrušena."
+  },
+  {
+   "id": "e26d5d0c",
+   "otisk": "16c2cbeb",
+   "cs": "Tato žádost o přátelství již byla odstraněna."
+  },
+  {
+   "id": "42e7def4",
+   "otisk": "6293ad9a",
+   "cs": "Další přátele již nelze přidat."
+  },
+  {
+   "id": "09d0b5b8",
+   "otisk": "b26f8d5c",
+   "cs": "K herní relaci se nepodařilo připojit."
+  },
+  {
+   "id": "a92391cf",
+   "otisk": "f592e860",
+   "cs": "K herní relaci se nepodařilo připojit.\nHerní relace je plná."
+  },
+  {
+   "id": "c13237b6",
+   "otisk": "7afe109a",
+   "cs": "K herní relaci se nepodařilo připojit.\nHerní relace neexistuje."
+  },
+  {
+   "id": "4e07444b",
+   "otisk": "6f03dc28",
+   "cs": "K herní relaci se nepodařilo připojit v časovém limitu."
+  },
+  {
+   "id": "510f3268",
+   "otisk": "7c8ce62f",
+   "cs": "Hráče se nepodařilo odblokovat."
+  },
+  {
+   "id": "a636e532",
+   "otisk": "2d6c8d7c",
+   "cs": "Hráče se nepodařilo odebrat z přátel."
+  },
+  {
+   "id": "1624167b",
+   "otisk": "206eb28d",
+   "cs": "Tento hráč je zablokován. Chcete-li mu poslat žádost o přátelství, nejprve ho odblokujte."
+  },
+  {
+   "id": "cbf5be2b",
+   "otisk": "db609362",
+   "cs": "Žádost o přátelství nebylo možné doručit kvůli nastavení příjemce."
+  },
+  {
+   "id": "97d915cf",
+   "otisk": "e2f7d4cc",
+   "cs": "Žádost o přátelství nebylo možné doručit kvůli nastavení soukromí příjemce."
+  },
+  {
+   "id": "469a788c",
+   "otisk": "8c5a0c54",
+   "cs": "Herní relace nebo party skončila."
+  },
+  {
+   "id": "09481e25",
+   "otisk": "50ad0b58",
+   "cs": "Tohoto hráče již máte v přátelích."
+  },
+  {
+   "id": "245e8b84",
+   "otisk": "503891cc",
+   "cs": "Tohoto hráče jste již z přátel odebrali."
+  },
+  {
+   "id": "c90600c8",
+   "otisk": "6e8d0a9c",
+   "cs": "Tomuto hráči jste již žádost o přátelství poslali."
+  },
+  {
+   "id": "ea8cf14c",
+   "otisk": "808e188c",
+   "cs": "Přátelé"
+  },
+  {
+   "id": "48e362b4",
+   "otisk": "41e72e94",
+   "cs": "Přátelé přátel"
+  },
+  {
+   "id": "ba872019",
+   "otisk": "73b53154",
+   "cs": "Přátelé uživatele %1"
+  },
+  {
+   "id": "73f2af03",
+   "otisk": "c2b0ef20",
+   "cs": "Pouze přátelé"
+  },
+  {
+   "id": "667dd236",
+   "otisk": "b0eedda6",
+   "cs": "Tip"
+  },
+  {
+   "id": "bd5cda39",
+   "otisk": "437a027f",
+   "cs": "Připojit se"
+  },
+  {
+   "id": "cde7624d",
+   "otisk": "60edb86f",
+   "cs": "Připojit se k této party"
+  },
+  {
+   "id": "8b86ccb8",
+   "otisk": "361ddd99",
+   "cs": "Připojit se k této herní relaci"
+  },
+  {
+   "id": "b3aa9cc8",
+   "otisk": "e01b45a7",
+   "cs": "Arabština"
+  },
+  {
+   "id": "f4a1bece",
+   "otisk": "cff3217b",
+   "cs": "Čínština (zjednodušená)"
+  },
+  {
+   "id": "a14ba7b6",
+   "otisk": "789eec64",
+   "cs": "Čínština (tradiční)"
+  },
+  {
+   "id": "49c27c58",
+   "otisk": "cc4a4df7",
+   "cs": "Němčina"
+  },
+  {
+   "id": "3d6973f3",
+   "otisk": "cc24294c",
+   "cs": "Dánština"
+  },
+  {
+   "id": "a7e3318f",
+   "otisk": "2809e047",
+   "cs": "Angličtina"
+  },
+  {
+   "id": "9a2e8d18",
+   "otisk": "de52226c",
+   "cs": "Angličtina (Velká Británie)"
+  },
+  {
+   "id": "0ff67b24",
+   "otisk": "8b8ac4e5",
+   "cs": "Angličtina (USA)"
+  },
+  {
+   "id": "5369e4e9",
+   "otisk": "09ad28cf",
+   "cs": "Španělština (Španělsko)"
+  },
+  {
+   "id": "2e6697b4",
+   "otisk": "e6e7a16c",
+   "cs": "Španělština (Latinská Amerika)"
+  },
+  {
+   "id": "ca92ad66",
+   "otisk": "e2201aa8",
+   "cs": "Finština"
+  },
+  {
+   "id": "144abd08",
+   "otisk": "e29d9fe0",
+   "cs": "Francouzština (Kanada)"
+  },
+  {
+   "id": "62e6fe16",
+   "otisk": "b6f43bad",
+   "cs": "Francouzština (Francie)"
+  },
+  {
+   "id": "13920c03",
+   "otisk": "1d2ef0a3",
+   "cs": "Italština"
+  },
+  {
+   "id": "904c585a",
+   "otisk": "40ca7362",
+   "cs": "Japonština"
+  },
+  {
+   "id": "e8b1b5d7",
+   "otisk": "8890ec09",
+   "cs": "Korejština"
+  },
+  {
+   "id": "b1252afc",
+   "otisk": "2a5f09c3",
+   "cs": "Nizozemština"
+  },
+  {
+   "id": "5de49fac",
+   "otisk": "63f0c87d",
+   "cs": "Norština"
+  },
+  {
+   "id": "66063d05",
+   "otisk": "12b92154",
+   "cs": "Polština"
+  },
+  {
+   "id": "be0b69e3",
+   "otisk": "81d7a298",
+   "cs": "Portugalština"
+  },
+  {
+   "id": "bf8c3fc0",
+   "otisk": "abd7a10f",
+   "cs": "Portugalština (Brazílie)"
+  },
+  {
+   "id": "f7936ab3",
+   "otisk": "b8a6a1f7",
+   "cs": "Portugalština (Portugalsko)"
+  },
+  {
+   "id": "b7343627",
+   "otisk": "526c995c",
+   "cs": "Ruština"
+  },
+  {
+   "id": "c37070ef",
+   "otisk": "724d3d82",
+   "cs": "Švédština"
+  },
+  {
+   "id": "b37f4301",
+   "otisk": "5a7226df",
+   "cs": "Turečtina"
+  },
+  {
+   "id": "7690ced8",
+   "otisk": "eaa8149b",
+   "cs": "Úroveň"
+  },
+  {
+   "id": "ce9fc9b4",
+   "otisk": "ace6dc60",
+   "cs": "Moje jazyky"
+  },
+  {
+   "id": "3bdab4d6",
+   "otisk": "bd55736b",
+   "cs": "Zatím žádní přátelé."
+  },
+  {
+   "id": "3d12adf2",
+   "otisk": "961e319c",
+   "cs": "Historie je prázdná."
+  },
+  {
+   "id": "a1752b6e",
+   "otisk": "e1353ff1",
+   "cs": "Online ID se nepodařilo najít."
+  },
+  {
+   "id": "56063142",
+   "otisk": "14356d05",
+   "cs": "Zatím není v přátelích."
+  },
+  {
+   "id": "24b454ea",
+   "otisk": "e20482e0",
+   "cs": "(neveřejné)"
+  },
+  {
+   "id": "76f0933c",
+   "otisk": "0ea8991f",
+   "cs": "Počet hráčů"
+  },
+  {
+   "id": "efaa9d1c",
+   "otisk": "d2a43a90",
+   "cs": "Vaše party"
+  },
+  {
+   "id": "e3b3c4c0",
+   "otisk": "f5e39c48",
+   "cs": "Hráno"
+  },
+  {
+   "id": "ac30f199",
+   "otisk": "28d6c9c3",
+   "cs": "Hráči: %1"
+  },
+  {
+   "id": "06fa09e9",
+   "otisk": "57a7d0a2",
+   "cs": "Hráči v herní relaci"
+  },
+  {
+   "id": "9363c04a",
+   "otisk": "1eba1aac",
+   "cs": "Hráči v party"
+  },
+  {
+   "id": "33676a7b",
+   "otisk": "04ddd1fc",
+   "cs": "Odebrat z přátel"
+  },
+  {
+   "id": "421c8eab",
+   "otisk": "fc600fd2",
+   "cs": "Tento hráč bude odebrán z přátel."
+  },
+  {
+   "id": "66055faa",
+   "otisk": "fd50e3c2",
+   "cs": "Vyberte panel"
+  },
+  {
+   "id": "bcb8906b",
+   "otisk": "bb97183f",
+   "cs": "Výběrem panelu můžete změnit motiv svého účtu."
+  },
+  {
+   "id": "dd3f9504",
+   "otisk": "e76617e2",
+   "cs": "Odeslat žádost o přátelství"
+  },
+  {
+   "id": "a2fc2e2d",
+   "otisk": "10c1ecc5",
+   "cs": "Vaše aktuální herní relace"
+  },
+  {
+   "id": "10b08b96",
+   "otisk": "f1df490d",
+   "cs": "Rozsah sdílení:"
+  },
+  {
+   "id": "3a77cd27",
+   "otisk": "1e8c713a",
+   "cs": "Historie společného hraní"
+  },
+  {
+   "id": "388564a6",
+   "otisk": "9e98eed9",
+   "cs": "Stav"
+  },
+  {
+   "id": "59c42a67",
+   "otisk": "9632fe8b",
+   "cs": "Trofeje"
+  },
+  {
+   "id": "7b0262f9",
+   "otisk": "213c1947",
+   "cs": "Odblokovat"
+  },
+  {
+   "id": "72c8f689",
+   "otisk": "a201846c",
+   "cs": "Odblokujte tohoto hráče."
+  },
+  {
+   "id": "12133a03",
+   "otisk": "2ddcd0aa",
+   "cs": "Čeká se na odpověď přítele."
+  },
+  {
+   "id": "b3a3dfb4",
+   "otisk": "016be9b3",
+   "cs": "Máte od tohoto hráče žádost o přátelství."
+  },
+  {
+   "id": "185ad731",
+   "otisk": "fc023502",
+   "cs": "Máte žádosti o přátelství."
+  },
+  {
+   "id": "b44f45fd",
+   "otisk": "e91639aa",
+   "cs": "Shoda hráčů"
+  },
+  {
+   "id": "3fcd675f",
+   "otisk": "3654be09",
+   "cs": "Počet setkání:"
+  },
+  {
+   "id": "d4d04964",
+   "otisk": "5cd55a79",
+   "cs": "Pozvěte své přátele do „near“."
+  },
+  {
+   "id": "f2bab300",
+   "otisk": "22ca0d96",
+   "cs": "S přáteli je to větší zábava!"
+  },
+  {
+   "id": "b16d951b",
+   "otisk": "09f80a38",
+   "cs": "Zde vidíte, jaké informace o svém online ID sdílíte."
+  },
+  {
+   "id": "0b3a6339",
+   "otisk": "91203323",
+   "cs": "Klepnutím zobrazíte, jaké informace o svém online ID sdílíte."
+  },
+  {
+   "id": "94daf8e3",
+   "otisk": "c0759eb3",
+   "cs": "Zde vidíte informace o svém online ID, které máte nastavené jako soukromé."
+  },
+  {
+   "id": "ce9d6a0c",
+   "otisk": "2b340703",
+   "cs": "Klepnutím zobrazíte informace o svém online ID, které máte nastavené jako soukromé."
+  },
+  {
+   "id": "6f56903f",
+   "otisk": "142a8a80",
+   "cs": "krát"
+  },
+  {
+   "id": "194aada7",
+   "otisk": "a61e36cd",
+   "cs": "Zjistíte to, když své online ID nasdílíte v „near“."
+  },
+  {
+   "id": "2668071e",
+   "otisk": "5dd73296",
+   "cs": "Zajímá vás, jaké hry hrají lidé v okolí? "
+  },
+  {
+   "id": "915a7a5a",
+   "otisk": "48c8b22a",
+   "cs": "Podívejte se, jaké hry hrají vaši přátelé."
+  },
+  {
+   "id": "5c5b377d",
+   "otisk": "34551c61",
+   "cs": "V „near“ si můžete zobrazit informace o svých přátelích."
+  },
+  {
+   "id": "e1c44afa",
+   "otisk": "068cf6ea",
+   "cs": "Zjistěte to v „near“."
+  },
+  {
+   "id": "1aadc511",
+   "otisk": "5dd73296",
+   "cs": "Zajímá vás, jaké hry hrají lidé v okolí? "
+  },
+  {
+   "id": "4302eb8f",
+   "otisk": "b390cbab",
+   "cs": "krát"
+  }
+ ]
+}

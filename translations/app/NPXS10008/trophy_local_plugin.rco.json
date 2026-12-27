@@ -1,0 +1,96 @@
+{
+ "file": "app/NPXS10008/trophy_local_plugin.rco",
+ "crc32": "4ee917b2",
+ "strings": [
+  {
+   "id": "05fb0ff1",
+   "otisk": "92fda88f",
+   "cs": "Podrobnosti"
+  },
+  {
+   "id": "9eea9d4c",
+   "otisk": "fffe15c4",
+   "cs": "Získáno"
+  },
+  {
+   "id": "0bb94aca",
+   "otisk": "3085b3e2",
+   "cs": "Název"
+  },
+  {
+   "id": "6b60e9d1",
+   "otisk": "c8dcdcc9",
+   "cs": "Nejsou zde žádné trofeje.\nTrofeje můžete získávat v aplikacích, které funkci trofejí podporují."
+  },
+  {
+   "id": "5f52f14e",
+   "otisk": "1cb5f759",
+   "cs": "Nezískáno"
+  },
+  {
+   "id": "f473727a",
+   "otisk": "07934ec4",
+   "cs": "Původní"
+  },
+  {
+   "id": "c85e085b",
+   "otisk": "517381b4",
+   "cs": "Obnovování informací o trofejích...\nNevypínejte systém."
+  },
+  {
+   "id": "28e24bfa",
+   "otisk": "333c3d87",
+   "cs": "Seřadit"
+  },
+  {
+   "id": "c1a8a2d5",
+   "otisk": "ab0811c5",
+   "cs": "Synchronizovat se serverem"
+  },
+  {
+   "id": "b26be50d",
+   "otisk": "71686af0",
+   "cs": "Poškozená data"
+  },
+  {
+   "id": "1d0a6783",
+   "otisk": "1f3c5efd",
+   "cs": "Všechny informace o trofejích uložené v tomto systému budou odstraněny."
+  },
+  {
+   "id": "53818eca",
+   "otisk": "e62dfb7a",
+   "cs": "Tyto informace o trofejích uložené v tomto systému budou odstraněny."
+  },
+  {
+   "id": "691957a3",
+   "otisk": "dcd3c2a3",
+   "cs": "Tuto operaci nelze provést."
+  },
+  {
+   "id": "c5d9579b",
+   "otisk": "75b3e91e",
+   "cs": "Čekejte prosím..."
+  },
+  {
+   "id": "59c42a67",
+   "otisk": "9632fe8b",
+   "cs": "Trofeje"
+  },
+  {
+   "id": "ec76d791",
+   "otisk": "27ef8af0",
+   "cs": "Stupeň"
+  },
+  {
+   "id": "33400672",
+   "otisk": "7c919fb0",
+   "cs": "Postup"
+  },
+  {
+   "id": "bcd53a45",
+   "otisk": "0b793740",
+   "cs": "Aktualizováno"
+  }
+ ]
+}

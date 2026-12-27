@@ -1,0 +1,31 @@
+{
+ "file": "data/external/cdlg/friend_select_plugin.rco",
+ "crc32": "a8177b10",
+ "strings": [
+  {
+   "id": "47611287",
+   "otisk": "97fb760d",
+   "cs": "Vymazat vše"
+  },
+  {
+   "id": "ea8cf14c",
+   "otisk": "808e188c",
+   "cs": "Přátelé"
+  },
+  {
+   "id": "3bdab4d6",
+   "otisk": "bd55736b",
+   "cs": "Zatím žádní přátelé."
+  },
+  {
+   "id": "113fd435",
+   "otisk": "763773e6",
+   "cs": "Online stav"
+  },
+  {
+   "id": "59cab969",
+   "otisk": "edf968e6",
+   "cs": "Maximální počet hráčů, které lze vybrat: %1."
+  }
+ ]
+}

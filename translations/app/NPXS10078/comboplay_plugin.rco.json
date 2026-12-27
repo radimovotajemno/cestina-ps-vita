@@ -1,0 +1,96 @@
+{
+ "file": "app/NPXS10078/comboplay_plugin.rco",
+ "crc32": "68bbe221",
+ "strings": [
+  {
+   "id": "aa2c6d2a",
+   "otisk": "ac3a8b6e",
+   "cs": "Zpět"
+  },
+  {
+   "id": "adcd9adf",
+   "otisk": "aefbdef3",
+   "cs": "Zrušit"
+  },
+  {
+   "id": "31f9d584",
+   "otisk": "dfcb6c90",
+   "cs": "Funkce Cross-Controller umožňuje hrát na dvou obrazovkách díky bezdrátovému propojení tohoto systému se systémem PS3™. Tato aplikace nastaví systém k používání funkce Cross-Controller. Podle pokynů na obrazovce stáhněte do tohoto systému potřebnou aplikaci."
+  },
+  {
+   "id": "02139f28",
+   "otisk": "6a81abaf",
+   "cs": "Stahování..."
+  },
+  {
+   "id": "e9fb03bc",
+   "otisk": "1fddd043",
+   "cs": "Stažení se nezdařilo."
+  },
+  {
+   "id": "162e8f16",
+   "otisk": "07108f3f",
+   "cs": "Stažení se nezdařilo.\nNyní nelze stahovat nic dalšího. Chvíli počkejte a zkuste to znovu."
+  },
+  {
+   "id": "14cae26f",
+   "otisk": "22118e3c",
+   "cs": "Stažení se nezdařilo.\nNa paměťové kartě není dost volného místa. Uvolněte na ní alespoň %1 a zkuste to znovu."
+  },
+  {
+   "id": "d86752e2",
+   "otisk": "77242e0c",
+   "cs": "Stažení se nezdařilo.\nVložte paměťovou kartu a zkuste to znovu."
+  },
+  {
+   "id": "c51aa4a4",
+   "otisk": "86244b05",
+   "cs": "Došlo k chybě."
+  },
+  {
+   "id": "103d29bc",
+   "otisk": "ef9a1415",
+   "cs": "Musíte aktualizovat systémový software systému PS3™."
+  },
+  {
+   "id": "f494395b",
+   "otisk": "059b1a15",
+   "cs": "Následující aplikace je již nainstalována."
+  },
+  {
+   "id": "1efc6cbe",
+   "otisk": "c9a6113a",
+   "cs": "Další"
+  },
+  {
+   "id": "f0c10bde",
+   "otisk": "148a3de9",
+   "cs": "Příprava ke stažení...\nČekejte prosím."
+  },
+  {
+   "id": "662418bd",
+   "otisk": "944f2abb",
+   "cs": "Stiskněte tlačítko PS. Po návratu na obrazovku LiveArea™ začne instalace aplikace.\nHru můžete hrát s funkcí Cross-Controller, když na domovské obrazovce vyberete nainstalovanou aplikaci."
+  },
+  {
+   "id": "2cb97886",
+   "otisk": "ad20b60b",
+   "cs": "V systému PS3™ spusťte software, který podporuje funkci Cross-Controller."
+  },
+  {
+   "id": "db6a2c26",
+   "otisk": "a4f968ad",
+   "cs": "Spustit"
+  },
+  {
+   "id": "6578516f",
+   "otisk": "f44061c7",
+   "cs": "Musíte aktualizovat systémový software tohoto systému."
+  },
+  {
+   "id": "6c2b7e72",
+   "otisk": "81a4153e",
+   "cs": "Aktualizovat systémový software"
+  }
+ ]
+}

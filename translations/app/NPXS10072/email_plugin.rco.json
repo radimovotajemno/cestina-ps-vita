@@ -1,0 +1,36 @@
+{
+ "file": "app/NPXS10072/email_plugin.rco",
+ "crc32": "7353af1a",
+ "strings": [
+  {
+   "id": "5514ba2d",
+   "otisk": "a60e3ac2",
+   "cs": "Obnovení se nezdařilo."
+  },
+  {
+   "id": "2c7000cb",
+   "otisk": "0c9a2739",
+   "cs": "Zprávu se nepodařilo odeslat."
+  },
+  {
+   "id": "4390f2f6",
+   "otisk": "48e045c9",
+   "cs": "K provedení této operace musíte přidat e-mailový účet."
+  },
+  {
+   "id": "13e4ae66",
+   "otisk": "0bfafe69",
+   "cs": "Máte 1 nepřečtenou zprávu."
+  },
+  {
+   "id": "0a2acc48",
+   "otisk": "13fcb40f",
+   "cs": "Počet nepřečtených zpráv: %1."
+  },
+  {
+   "id": "bcd53a45",
+   "otisk": "0b793740",
+   "cs": "Aktualizováno"
+  }
+ ]
+}

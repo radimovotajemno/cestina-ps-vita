@@ -1,0 +1,346 @@
+{
+ "file": "app/NPXS10001/sce_sys/PartyPlugin.rco",
+ "crc32": "063257c8",
+ "strings": [
+  {
+   "id": "b43853c8",
+   "otisk": "2f04f011",
+   "cs": "dop."
+  },
+  {
+   "id": "2b48489f",
+   "otisk": "900aaed6",
+   "cs": "Nyní jste vlastníkem party."
+  },
+  {
+   "id": "e5278fa5",
+   "otisk": "f628a2b3",
+   "cs": "K této herní relaci se nyní nelze připojit.\nZkuste to prosím později."
+  },
+  {
+   "id": "9f536054",
+   "otisk": "b630ef62",
+   "cs": "Chat a události"
+  },
+  {
+   "id": "9a2f4f6a",
+   "otisk": "16192bfa",
+   "cs": "Upřednostnit zvuk chatu aplikace [Party]"
+  },
+  {
+   "id": "5a221362",
+   "otisk": "ade7f482",
+   "cs": "Pokud toto nastavení zapnete, bude během party vypnut vstup a výstup zvuku chatu v ostatních aplikacích.\nPři používání jiné aplikace můžete toto nastavení změnit, když podržíte tlačítko PS, dokud se nezobrazí nabídka."
+  },
+  {
+   "id": "078246e7",
+   "otisk": "714e8d30",
+   "cs": "Kontrola stavu herní relace...\nČekejte prosím."
+  },
+  {
+   "id": "b750561c",
+   "otisk": "ea999240",
+   "cs": "Vyberte, kdo se může k této party připojit."
+  },
+  {
+   "id": "47611287",
+   "otisk": "97fb760d",
+   "cs": "Vymazat vše"
+  },
+  {
+   "id": "158ae8b1",
+   "otisk": "7c26fd96",
+   "cs": "Připojit k síti"
+  },
+  {
+   "id": "32442176",
+   "otisk": "271ba7b7",
+   "cs": "Vytvořit party"
+  },
+  {
+   "id": "18548e97",
+   "otisk": "7e050c24",
+   "cs": "Chcete vytvořit novou party?\nPokud ji vytvoříte, budete muset svou aktuální party opustit."
+  },
+  {
+   "id": "12f4d8e5",
+   "otisk": "663a4871",
+   "cs": "Zadejte název party."
+  },
+  {
+   "id": "5f5f9e4b",
+   "otisk": "5c7aa839",
+   "cs": "K používání této aplikace se musíte připojit k síti."
+  },
+  {
+   "id": "17274bd4",
+   "otisk": "a769ba65",
+   "cs": "Hlasový chat není kvůli potížím se sítí k dispozici.\nPokud je typ NAT 3, mohou být síťové funkce tohoto systému omezeny. Podrobnosti najdete v uživatelské příručce."
+  },
+  {
+   "id": "ed19aab7",
+   "otisk": "48a491f7",
+   "cs": "Party se nepodařilo vytvořit.\nZkuste to prosím později."
+  },
+  {
+   "id": "8da1d0e0",
+   "otisk": "829f3a61",
+   "cs": "Další oblíbené již nelze přidat."
+  },
+  {
+   "id": "c1886458",
+   "otisk": "c59c551c",
+   "cs": "Maximální počet lidí, které lze najednou pozvat: %1."
+  },
+  {
+   "id": "0d3a6169",
+   "otisk": "46cdb8c6",
+   "cs": "K party se nepodařilo připojit.\nJe v ní hráč, kterého jste zablokovali."
+  },
+  {
+   "id": "97ae7ae0",
+   "otisk": "83bc7f59",
+   "cs": "K party se nepodařilo připojit.\nZkuste to prosím později."
+  },
+  {
+   "id": "09d0b5b8",
+   "otisk": "b26f8d5c",
+   "cs": "K herní relaci se nepodařilo připojit."
+  },
+  {
+   "id": "a92391cf",
+   "otisk": "f592e860",
+   "cs": "K herní relaci se nepodařilo připojit.\nHerní relace je plná."
+  },
+  {
+   "id": "c13237b6",
+   "otisk": "7afe109a",
+   "cs": "K herní relaci se nepodařilo připojit.\nHerní relace neexistuje."
+  },
+  {
+   "id": "4e07444b",
+   "otisk": "6f03dc28",
+   "cs": "K herní relaci se nepodařilo připojit v časovém limitu."
+  },
+  {
+   "id": "cf30afed",
+   "otisk": "6d363c02",
+   "cs": "K této party se nemáte povoleno připojit."
+  },
+  {
+   "id": "18df17ce",
+   "otisk": "3eb28898",
+   "cs": "Následující hráče se nepodařilo odebrat, protože již odešli."
+  },
+  {
+   "id": "c3b97034",
+   "otisk": "48dc3e85",
+   "cs": "Vybraná party již neexistuje."
+  },
+  {
+   "id": "c357a8f1",
+   "otisk": "2fec5dd0",
+   "cs": "Vybraná party je plná."
+  },
+  {
+   "id": "cff4c187",
+   "otisk": "5acfa373",
+   "cs": "K síti PlayStation™Network se nepodařilo připojit."
+  },
+  {
+   "id": "2c7000cb",
+   "otisk": "0c9a2739",
+   "cs": "Zprávu se nepodařilo odeslat."
+  },
+  {
+   "id": "e455aed0",
+   "otisk": "463d2ef3",
+   "cs": "Oblíbené a historie"
+  },
+  {
+   "id": "ea8cf14c",
+   "otisk": "808e188c",
+   "cs": "Přátelé"
+  },
+  {
+   "id": "48e362b4",
+   "otisk": "41e72e94",
+   "cs": "Přátelé přátel"
+  },
+  {
+   "id": "971b64e3",
+   "otisk": "afd1b237",
+   "cs": "Pozvánky"
+  },
+  {
+   "id": "9a85199c",
+   "otisk": "899717ec",
+   "cs": "Pozvat"
+  },
+  {
+   "id": "94faf42e",
+   "otisk": "5fd7855c",
+   "cs": "Pouze pozvaní hráči"
+  },
+  {
+   "id": "91032e34",
+   "otisk": "a51cc087",
+   "cs": "Chcete se k této party připojit?\nPokud se připojíte, budete muset svou aktuální party opustit."
+  },
+  {
+   "id": "9e2774ff",
+   "otisk": "acc8718f",
+   "cs": "Chcete se k této hře připojit?"
+  },
+  {
+   "id": "a88ddad2",
+   "otisk": "566fc07e",
+   "cs": "Připojeno"
+  },
+  {
+   "id": "95a6c4b5",
+   "otisk": "4107a75b",
+   "cs": "Odebrat"
+  },
+  {
+   "id": "6f9403cf",
+   "otisk": "ca07dda5",
+   "cs": "Byli jste z party odebráni."
+  },
+  {
+   "id": "889b12f3",
+   "otisk": "3f78b776",
+   "cs": "Odejít"
+  },
+  {
+   "id": "252b43b6",
+   "otisk": "d39e7449",
+   "cs": "Chcete party opustit?"
+  },
+  {
+   "id": "33c6585f",
+   "otisk": "18aac431",
+   "cs": "Odesláno"
+  },
+  {
+   "id": "bb416404",
+   "otisk": "8d1ce205",
+   "cs": "Chcete se připojit k mé party?"
+  },
+  {
+   "id": "7eab2dbd",
+   "otisk": "62ae2157",
+   "cs": "Chcete se připojit k mé party?\nPozvat vás navrhl uživatel %1."
+  },
+  {
+   "id": "02e6c9f9",
+   "otisk": "9ddf84cd",
+   "cs": "Zprávy"
+  },
+  {
+   "id": "d83b5cd7",
+   "otisk": "3f094b8f",
+   "cs": "Nejsou zde žádné oblíbené položky ani historie."
+  },
+  {
+   "id": "2caf8211",
+   "otisk": "918dc90d",
+   "cs": "Nejsou zde žádní přátelé, které byste mohli pozvat."
+  },
+  {
+   "id": "8b4bf479",
+   "otisk": "9bc07a50",
+   "cs": "Nejsou zde žádní přátelé, které byste mohli navrhnout."
+  },
+  {
+   "id": "6b0f130b",
+   "otisk": "d0763020",
+   "cs": "Nejsou zde žádné pozvánky."
+  },
+  {
+   "id": "a0900751",
+   "otisk": "b517d0ca",
+   "cs": "Již nejste v party."
+  },
+  {
+   "id": "f25d3fbb",
+   "otisk": "990ec8e2",
+   "cs": "Žádný z vašich přátel není v party."
+  },
+  {
+   "id": "7ff9d860",
+   "otisk": "cf6eafc5",
+   "cs": "Optimalizovat hlasitost"
+  },
+  {
+   "id": "98719c9f",
+   "otisk": "378d36b9",
+   "cs": "Pokud toto nastavení zapnete, bude během party ztlumen vstup a výstup zvuku chatu v ostatních aplikacích."
+  },
+  {
+   "id": "45b4d2f9",
+   "otisk": "4d9dd051",
+   "cs": "Vytvořte party a pozvěte své přátele.\nV party můžete používat hlasový chat a hrát hry s přáteli. Maximální počet přátel: %1."
+  },
+  {
+   "id": "4288fbd6",
+   "otisk": "e50729d3",
+   "cs": "Party uživatele %1"
+  },
+  {
+   "id": "2701888f",
+   "otisk": "d5c884d0",
+   "cs": "odp."
+  },
+  {
+   "id": "ed3441bf",
+   "otisk": "a9a2df40",
+   "cs": "Nastavení"
+  },
+  {
+   "id": "566822be",
+   "otisk": "7f2ec519",
+   "cs": "Přihlásit se"
+  },
+  {
+   "id": "7712bc97",
+   "otisk": "f23a85c1",
+   "cs": "Navrhnout"
+  },
+  {
+   "id": "c81dd9fd",
+   "otisk": "4fa3cf06",
+   "cs": "Komu"
+  },
+  {
+   "id": "44d6c624",
+   "otisk": "15fa5ff8",
+   "cs": "%1 se připojuje online ke hře „%2“."
+  },
+  {
+   "id": "8027d6bb",
+   "otisk": "514c20b9",
+   "cs": "%1 se připojuje k party."
+  },
+  {
+   "id": "e1b8a3ed",
+   "otisk": "28c2e0d1",
+   "cs": "%1 opouští party."
+  },
+  {
+   "id": "435f2ebd",
+   "otisk": "49900458",
+   "cs": "(Počet hráčů: %1)"
+  },
+  {
+   "id": "b84d0612",
+   "otisk": "2eac694f",
+   "cs": "%1 začíná hrát „%2“."
+  },
+  {
+   "id": "f7076ea5",
+   "otisk": "bb9ad1c1",
+   "cs": "%1 navrhuje pozvat uživatele %2."
+  }
+ ]
+}

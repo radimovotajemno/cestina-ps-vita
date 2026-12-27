@@ -1,0 +1,16 @@
+{
+ "file": "app/NPXS10015/system_settings_main.rco",
+ "crc32": "b8177764",
+ "strings": [
+  {
+   "id": "67b1ad0f",
+   "otisk": "70ac4c3b",
+   "cs": "Je nutné zadat %1 až %2 znaků."
+  },
+  {
+   "id": "7f8f9dbc",
+   "otisk": "d6ceb681",
+   "cs": "Aktualizace systému"
+  }
+ ]
+}

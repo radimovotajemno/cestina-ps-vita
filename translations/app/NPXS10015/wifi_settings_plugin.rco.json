@@ -1,0 +1,591 @@
+{
+ "file": "app/NPXS10015/wifi_settings_plugin.rco",
+ "crc32": "ccf744b2",
+ "strings": [
+  {
+   "id": "a7cb4422",
+   "otisk": "3cda9fb3",
+   "cs": "Adresa"
+  },
+  {
+   "id": "02ddc889",
+   "otisk": "e2f9a6ec",
+   "cs": "Kanál režimu ad hoc"
+  },
+  {
+   "id": "819688fc",
+   "otisk": "05503299",
+   "cs": "Nastavte kanál pro režim ad hoc. Zvolte stejný kanál jako osoba, se kterou se chcete spojit. Při volbě [Automaticky] vybere kanál systém."
+  },
+  {
+   "id": "9e08779c",
+   "otisk": "75c839b6",
+   "cs": "Pokročilá nastavení"
+  },
+  {
+   "id": "04fcb32b",
+   "otisk": "91d75c9a",
+   "cs": "Podržte „tlačítko AOSS“ na přístupovém bodu, dokud nezačne blikat indikátor AOSS.\nPokud tlačítko nestisknete do 2 minut, operace se zruší."
+  },
+  {
+   "id": "2bd8e8a1",
+   "otisk": "41ec988e",
+   "cs": "Přístupové body"
+  },
+  {
+   "id": "2b6b7166",
+   "otisk": "22f85b27",
+   "cs": "Zobrazí uložené přístupové body a přístupové body v okolí."
+  },
+  {
+   "id": "8c361518",
+   "otisk": "6fd20db7",
+   "cs": "Zadejte heslo přístupového bodu."
+  },
+  {
+   "id": "a1a3e3d7",
+   "otisk": "de06717e",
+   "cs": "Uložení dokončeno."
+  },
+  {
+   "id": "a99c2aab",
+   "otisk": "b1bc9a0b",
+   "cs": "Uložení dokončeno.\nPřístupový bod se restartuje. Může chvíli trvat, než bude připraven."
+  },
+  {
+   "id": "90eb777f",
+   "otisk": "a8c3d5b8",
+   "cs": "Automaticky"
+  },
+  {
+   "id": "82ab838f",
+   "otisk": "53a0cc10",
+   "cs": "Rušení...\nČekejte prosím."
+  },
+  {
+   "id": "e8856fd6",
+   "otisk": "434fe41e",
+   "cs": "Kanál"
+  },
+  {
+   "id": "5e258065",
+   "otisk": "c19d463d",
+   "cs": "Kontrola..."
+  },
+  {
+   "id": "66dd7e46",
+   "otisk": "c8e616df",
+   "cs": "Kontrola síťového prostředí...\nČekejte prosím."
+  },
+  {
+   "id": "1993f34b",
+   "otisk": "67755a62",
+   "cs": "Připojit k internetu"
+  },
+  {
+   "id": "25d12c74",
+   "otisk": "a9145c16",
+   "cs": "Připojte k tomuto systému kabel LAN."
+  },
+  {
+   "id": "663ad18f",
+   "otisk": "4a26b0f3",
+   "cs": "Připojit"
+  },
+  {
+   "id": "da7e42d0",
+   "otisk": "880b7b89",
+   "cs": "Připojeno. (%1)"
+  },
+  {
+   "id": "b067f014",
+   "otisk": "fb166d11",
+   "cs": "Připojeno v režimu ad hoc."
+  },
+  {
+   "id": "500e7607",
+   "otisk": "f9000070",
+   "cs": "Připojování... (%1)"
+  },
+  {
+   "id": "c692b45c",
+   "otisk": "ab853507",
+   "cs": "Připojování k přístupovému bodu..."
+  },
+  {
+   "id": "3654751e",
+   "otisk": "42cc4694",
+   "cs": "Způsob připojení"
+  },
+  {
+   "id": "647052a5",
+   "otisk": "dd4c2f63",
+   "cs": "Rychlost připojení (stahování)*"
+  },
+  {
+   "id": "5a46d2fc",
+   "otisk": "2d702be4",
+   "cs": "* Rychlosti připojení jsou jen orientační."
+  },
+  {
+   "id": "65b5a61f",
+   "otisk": "3c294a0c",
+   "cs": "Rychlost připojení (nahrávání)*"
+  },
+  {
+   "id": "648af0af",
+   "otisk": "2085bdea",
+   "cs": "Test připojení dokončen."
+  },
+  {
+   "id": "6cea6bfb",
+   "otisk": "c5833cbe",
+   "cs": "Výchozí brána"
+  },
+  {
+   "id": "e34f6afb",
+   "otisk": "06238109",
+   "cs": "Tento přístupový bod bude odstraněn."
+  },
+  {
+   "id": "4d9507ed",
+   "otisk": "dca2afb5",
+   "cs": "Název hostitele DHCP"
+  },
+  {
+   "id": "ba9a4bb7",
+   "otisk": "38118d99",
+   "cs": "Nastavení DNS"
+  },
+  {
+   "id": "4bb54194",
+   "otisk": "bebd2c7d",
+   "cs": "Nepřipojovat se k tomuto přístupovému bodu automaticky"
+  },
+  {
+   "id": "a9f8d581",
+   "otisk": "b3cbec70",
+   "cs": "Nepoužívat"
+  },
+  {
+   "id": "36e1e7af",
+   "otisk": "70dac2b4",
+   "cs": "Snadné nastavení"
+  },
+  {
+   "id": "dcec22c8",
+   "otisk": "d0a9b5f5",
+   "cs": "Nastavení připojení k internetu přes kabel LAN bylo aktualizováno."
+  },
+  {
+   "id": "0b42e3d7",
+   "otisk": "8de64532",
+   "cs": "Zadat ručně"
+  },
+  {
+   "id": "b653a742",
+   "otisk": "f4742226",
+   "cs": "K přístupovému bodu se nepodařilo připojit.\nZpůsob zabezpečení možná není správný."
+  },
+  {
+   "id": "27e1bf18",
+   "otisk": "f1b39e2f",
+   "cs": "K přístupovému bodu se nepodařilo připojit v časovém limitu."
+  },
+  {
+   "id": "5d325893",
+   "otisk": "bc5ef21a",
+   "cs": "K přístupovému bodu se nepodařilo připojit.\nSignál přístupového bodu je možná slabý."
+  },
+  {
+   "id": "52d3cd67",
+   "otisk": "35d91ced",
+   "cs": "K přístupovému bodu se nepodařilo připojit.\nHeslo WPA možná není správné."
+  },
+  {
+   "id": "86672a8d",
+   "otisk": "db355c44",
+   "cs": "Maximální počet přístupových bodů uložených v tomto systému: %1."
+  },
+  {
+   "id": "4d177a59",
+   "otisk": "6c8c05c3",
+   "cs": "Přístupový bod se nepodařilo uložit v časovém limitu."
+  },
+  {
+   "id": "a4a07417",
+   "otisk": "635fa085",
+   "cs": "Připojení k přístupovému bodu bylo ukončeno."
+  },
+  {
+   "id": "52fbea92",
+   "otisk": "60de4893",
+   "cs": "Se serverem DHCP se nepodařilo komunikovat."
+  },
+  {
+   "id": "41ac2d86",
+   "otisk": "d5d0b2ba",
+   "cs": "Zadaný údaj není správný.\nJe nutné zadat číslo od %1 do %2."
+  },
+  {
+   "id": "eb96f41c",
+   "otisk": "b14de423",
+   "cs": "Zadaný údaj není správný.\nHeslo musí mít 10 nebo 26 šestnáctkových číslic (0-9, a-f a A-F), nebo 5 či 13 znaků ASCII (písmena, číslice a symboly)."
+  },
+  {
+   "id": "c3e0306a",
+   "otisk": "6c873bf3",
+   "cs": "Zadaný údaj není správný.\nHeslo musí mít 64 šestnáctkových číslic (0-9, a-f a A-F), nebo 8 až 63 znaků ASCII (písmena, číslice a symboly)."
+  },
+  {
+   "id": "d25537e8",
+   "otisk": "568ec124",
+   "cs": "Zadali jste neplatný znak."
+  },
+  {
+   "id": "f28b37fb",
+   "otisk": "d2421096",
+   "cs": "Zadali jste neplatný znak.\nJe nutné použít znaky ASCII (písmena, číslice a symboly)."
+  },
+  {
+   "id": "8aeb7905",
+   "otisk": "e8fa5c27",
+   "cs": "Zadali jste neplatný znak.\nJe nutné použít číslice a tečky (.)."
+  },
+  {
+   "id": "f2a5dacd",
+   "otisk": "ab568adc",
+   "cs": "Adresu IP se nepodařilo získat v časovém limitu."
+  },
+  {
+   "id": "c6743586",
+   "otisk": "4f87ab2e",
+   "cs": "Adresu IP se nepodařilo získat v časovém limitu.\nHeslo WEP možná není správné."
+  },
+  {
+   "id": "55be9bf7",
+   "otisk": "68c345ab",
+   "cs": "Přístupový bod se nepodařilo najít."
+  },
+  {
+   "id": "10f96f60",
+   "otisk": "02eb02ea",
+   "cs": "Přístupový bod se nepodařilo najít.\nSignál je možná slabý nebo SSID není správné."
+  },
+  {
+   "id": "875dcde1",
+   "otisk": "064eb083",
+   "cs": "Tento systém nepodporuje způsob zabezpečení přístupového bodu."
+  },
+  {
+   "id": "50c42e45",
+   "otisk": "52392d66",
+   "cs": "Se serverem PPPoE se nepodařilo komunikovat."
+  },
+  {
+   "id": "4c205c7a",
+   "otisk": "a37e0fbb",
+   "cs": "V okolí je příliš mnoho přístupových bodů a váš přístupový bod se nepodařilo uložit.\nZkuste to prosím později."
+  },
+  {
+   "id": "aa56b0e2",
+   "otisk": "d95d98e2",
+   "cs": "K žádnému z uložených přístupových bodů se nepodařilo připojit."
+  },
+  {
+   "id": "af35d0ab",
+   "otisk": "bd4eff18",
+   "cs": "Chcete-li se přihlásit, přejděte na domovskou obrazovku a vyberte [Nastavení] > [PlayStation™Network] > [Přihlásit se]."
+  },
+  {
+   "id": "97d0d495",
+   "otisk": "5dc6c4c1",
+   "cs": "Přístupový bod s tímto SSID je již uložen."
+  },
+  {
+   "id": "97b84973",
+   "otisk": "038b680f",
+   "cs": "SSID obsahuje neplatné znaky."
+  },
+  {
+   "id": "3b7051cd",
+   "otisk": "b697048d",
+   "cs": "Uživatelské jméno nebo heslo PPPoE není správné."
+  },
+  {
+   "id": "0ddf4ec9",
+   "otisk": "92117c55",
+   "cs": "Přihlašovací ID nebo heslo není správné."
+  },
+  {
+   "id": "2486d6fc",
+   "otisk": "6416a4ee",
+   "cs": "Nezdařilo se"
+  },
+  {
+   "id": "1db70f05",
+   "otisk": "afc7bf1a",
+   "cs": "Skrýt heslo"
+  },
+  {
+   "id": "f1edb47c",
+   "otisk": "12cd2098",
+   "cs": "Připojení k internetu"
+  },
+  {
+   "id": "c86ac085",
+   "otisk": "6c06520d",
+   "cs": "Nastavení připojení k internetu"
+  },
+  {
+   "id": "e858331e",
+   "otisk": "3a9dee94",
+   "cs": "Stav připojení k internetu"
+  },
+  {
+   "id": "e2d7c50e",
+   "otisk": "179b6eb6",
+   "cs": "Test připojení k internetu"
+  },
+  {
+   "id": "7b445caa",
+   "otisk": "067c9202",
+   "cs": "Adresa IP"
+  },
+  {
+   "id": "0e1a7455",
+   "otisk": "20c47447",
+   "cs": "Nastavení adresy IP"
+  },
+  {
+   "id": "aa4c3f7e",
+   "otisk": "64164747",
+   "cs": "Kabel LAN"
+  },
+  {
+   "id": "959cde22",
+   "otisk": "15e5d94c",
+   "cs": "Adresa MAC"
+  },
+  {
+   "id": "8361a949",
+   "otisk": "d9ebef7f",
+   "cs": "Ručně"
+  },
+  {
+   "id": "7c3576e5",
+   "otisk": "a2e79a93",
+   "cs": "Mobilní síť"
+  },
+  {
+   "id": "1fa81f26",
+   "otisk": "683ca2fc",
+   "cs": "Nastavení MTU"
+  },
+  {
+   "id": "0bb94aca",
+   "otisk": "3085b3e2",
+   "cs": "Název"
+  },
+  {
+   "id": "6cb9864e",
+   "otisk": "163bb398",
+   "cs": "Název:"
+  },
+  {
+   "id": "0e47e4cd",
+   "otisk": "4a197a6e",
+   "cs": "Typ NAT"
+  },
+  {
+   "id": "ac3b04d3",
+   "otisk": "b2fe439e",
+   "cs": "Pokud je typ NAT 3, mohou být síťové funkce tohoto systému omezeny. Podrobnosti najdete v uživatelské příručce."
+  },
+  {
+   "id": "5d9993a2",
+   "otisk": "491f58a3",
+   "cs": "Síť"
+  },
+  {
+   "id": "1efc6cbe",
+   "otisk": "c9a6113a",
+   "cs": "Další"
+  },
+  {
+   "id": "8b69cf2f",
+   "otisk": "48f0bcef",
+   "cs": "Žádné"
+  },
+  {
+   "id": "72209fa4",
+   "otisk": "26769863",
+   "cs": "Nepřipojeno.\n[Režim Letadlo] je zapnutý."
+  },
+  {
+   "id": "2b061434",
+   "otisk": "02c48f59",
+   "cs": "Nepřipojeno.\nK žádnému z uložených přístupových bodů se nelze připojit."
+  },
+  {
+   "id": "f8d7e8cf",
+   "otisk": "f86cefb7",
+   "cs": "Nepřipojeno"
+  },
+  {
+   "id": "d3be11e8",
+   "otisk": "c02a9975",
+   "cs": "Získat adresu IP"
+  },
+  {
+   "id": "df322bf4",
+   "otisk": "6fec1783",
+   "cs": "Získávání adresy IP..."
+  },
+  {
+   "id": "3d5e5125",
+   "otisk": "fc4343ca",
+   "cs": "Vypnuto"
+  },
+  {
+   "id": "cb6235ff",
+   "otisk": "dc1c6aa0",
+   "cs": "Heslo PPPoE"
+  },
+  {
+   "id": "e92078f3",
+   "otisk": "0cfdf4d9",
+   "cs": "Uživatelské jméno PPPoE"
+  },
+  {
+   "id": "d369a89c",
+   "otisk": "02301e28",
+   "cs": "Primární DNS"
+  },
+  {
+   "id": "c44f2b7f",
+   "otisk": "2bee9734",
+   "cs": "Proxy server"
+  },
+  {
+   "id": "72762c59",
+   "otisk": "5a10f0d9",
+   "cs": "Přihlášení k PlayStation™Network"
+  },
+  {
+   "id": "8eb2abd7",
+   "otisk": "c81af84e",
+   "cs": "Podržte „tlačítko Rakuraku Start“ na přístupovém bodu, dokud kontrolka „POWER“ nezačne blikat [zeleně].\nPokud tlačítko nestisknete do 1 minuty, operace se zruší.\n*Způsob připojení výrobku bez „tlačítka Rakuraku Start“ najdete v jeho návodu."
+  },
+  {
+   "id": "ea9809f3",
+   "otisk": "5a42a703",
+   "cs": "Znovu stiskněte „tlačítko Rakuraku Start“. Držte ho, dokud se kontrolka „POWER“ nerozsvítí [oranžově].\nPokud tlačítko nestisknete do 30 sekund, operace se zruší.\n*Způsob připojení výrobku bez „tlačítka Rakuraku Start“ najdete v jeho návodu."
+  },
+  {
+   "id": "c51b5d1b",
+   "otisk": "aadfeab1",
+   "cs": "Používaný router možná nepodporuje fragmentaci paketů IP a některé síťové funkce tohoto systému mohou být omezeny. Podrobnosti vám sdělí výrobce routeru."
+  },
+  {
+   "id": "0e2c7171",
+   "otisk": "b2363d49",
+   "cs": "Uložit přístupový bod automaticky"
+  },
+  {
+   "id": "8bb27dd5",
+   "otisk": "6b3a6f0b",
+   "cs": "Uložit přístupový bod ručně"
+  },
+  {
+   "id": "3ef40b46",
+   "otisk": "ad58ad8d",
+   "cs": "Vyhledávání..."
+  },
+  {
+   "id": "518769f8",
+   "otisk": "6ea6fdc6",
+   "cs": "Sekundární DNS"
+  },
+  {
+   "id": "cbd65add",
+   "otisk": "89a0be3c",
+   "cs": "Způsob zabezpečení"
+  },
+  {
+   "id": "0b265da0",
+   "otisk": "6d88cc76",
+   "cs": "Způsob zabezpečení:"
+  },
+  {
+   "id": "52d634ed",
+   "otisk": "ce4f2be9",
+   "cs": "Nastavit později"
+  },
+  {
+   "id": "1f6ad7ba",
+   "otisk": "7d066353",
+   "cs": "Automaticky zobrazit nastavení Wi-Fi"
+  },
+  {
+   "id": "93426b43",
+   "otisk": "720baae9",
+   "cs": "Automaticky zobrazí nastavení Wi-Fi, když se nelze připojit k uloženému přístupovému bodu."
+  },
+  {
+   "id": "6dcc3593",
+   "otisk": "38d2e6fe",
+   "cs": "Síla signálu"
+  },
+  {
+   "id": "2c9e9a1f",
+   "otisk": "88e3b7c2",
+   "cs": "Maska podsítě"
+  },
+  {
+   "id": "491d8a5a",
+   "otisk": "d3f72551",
+   "cs": "Úspěšné"
+  },
+  {
+   "id": "e1e9cdfa",
+   "otisk": "8f739ef9",
+   "cs": "Typ %1"
+  },
+  {
+   "id": "a4fd07fc",
+   "otisk": "f2f8fa2e",
+   "cs": "Používat"
+  },
+  {
+   "id": "33403e53",
+   "otisk": "f4f3b4ad",
+   "cs": "Použít kabel LAN"
+  },
+  {
+   "id": "6e587e9d",
+   "otisk": "2a0b9a82",
+   "cs": "Použít Wi-Fi"
+  },
+  {
+   "id": "f31a19e0",
+   "otisk": "88e030d2",
+   "cs": "Použít metodu WPS PIN"
+  },
+  {
+   "id": "f5d2e340",
+   "otisk": "8dc6f89c",
+   "cs": "Nastavení Wi-Fi"
+  },
+  {
+   "id": "e95a0234",
+   "otisk": "dacbe299",
+   "cs": "Stiskněte tlačítko WPS na přístupovém bodu.\nPokud ho nestisknete do 2 minut, ukládání se zruší."
+  },
+  {
+   "id": "46473f15",
+   "otisk": "00c93512",
+   "cs": "Zadejte na přístupovém bodu následující PIN."
+  }
+ ]
+}

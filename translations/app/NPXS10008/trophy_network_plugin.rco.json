@@ -1,0 +1,171 @@
+{
+ "file": "app/NPXS10008/trophy_network_plugin.rco",
+ "crc32": "703fd8ac",
+ "strings": [
+  {
+   "id": "d15a7175",
+   "otisk": "ac2c4814",
+   "cs": "Porovnat trofeje"
+  },
+  {
+   "id": "075fad13",
+   "otisk": "fb2bb6ee",
+   "cs": "Své trofeje můžete porovnat s ostatními hráči.\nHráče k porovnání vyberte v části [Přátelé] nebo [Historie společného hraní]."
+  },
+  {
+   "id": "3049c89f",
+   "otisk": "89a81722",
+   "cs": "K serveru se nepodařilo připojit.\nZobrazí se informace o trofejích uložené v tomto systému. Jejich množství je omezené, proto doporučujeme pravidelně synchronizovat se serverem."
+  },
+  {
+   "id": "158ae8b1",
+   "otisk": "7c26fd96",
+   "cs": "Připojit k síti"
+  },
+  {
+   "id": "05fb0ff1",
+   "otisk": "92fda88f",
+   "cs": "Podrobnosti"
+  },
+  {
+   "id": "f12cdbdb",
+   "otisk": "b3f74d04",
+   "cs": "Neporovnávat"
+  },
+  {
+   "id": "9eea9d4c",
+   "otisk": "fffe15c4",
+   "cs": "Získáno"
+  },
+  {
+   "id": "bc2aedb6",
+   "otisk": "f3c795f1",
+   "cs": "Získáno (%1)"
+  },
+  {
+   "id": "2b35ba50",
+   "otisk": "abbe8f4f",
+   "cs": "K použití této funkce se musíte připojit k síti."
+  },
+  {
+   "id": "2d2182a3",
+   "otisk": "2330b626",
+   "cs": "Formát"
+  },
+  {
+   "id": "ea8cf14c",
+   "otisk": "808e188c",
+   "cs": "Přátelé"
+  },
+  {
+   "id": "667dd236",
+   "otisk": "b0eedda6",
+   "cs": "Tip"
+  },
+  {
+   "id": "0bb94aca",
+   "otisk": "3085b3e2",
+   "cs": "Název"
+  },
+  {
+   "id": "6b60e9d1",
+   "otisk": "c8dcdcc9",
+   "cs": "Nejsou zde žádné trofeje.\nTrofeje můžete získávat v aplikacích, které funkci trofejí podporují."
+  },
+  {
+   "id": "5f52f14e",
+   "otisk": "1cb5f759",
+   "cs": "Nezískáno"
+  },
+  {
+   "id": "f473727a",
+   "otisk": "07934ec4",
+   "cs": "Původní"
+  },
+  {
+   "id": "decc99d2",
+   "otisk": "53907b0e",
+   "cs": "Nastavení soukromí"
+  },
+  {
+   "id": "87dcc71d",
+   "otisk": "f91f9dd8",
+   "cs": "Vzácnost"
+  },
+  {
+   "id": "436d3bb7",
+   "otisk": "f8d03de8",
+   "cs": "Obnovit"
+  },
+  {
+   "id": "3a77cd27",
+   "otisk": "1e8c713a",
+   "cs": "Historie společného hraní"
+  },
+  {
+   "id": "894cc4fe",
+   "otisk": "9683e13b",
+   "cs": "Zobrazovat trofeje této hry"
+  },
+  {
+   "id": "f0fa389f",
+   "otisk": "bce877ff",
+   "cs": "Pokud toto nastavení zapnete, uvidí vaše trofeje v této aplikaci skupina hráčů, kterou nastavíte.\nSkupinu nastavíte na domovské obrazovce výběrem [Nastavení] > [PlayStation™Network] > [Nastavení soukromí]."
+  },
+  {
+   "id": "28e24bfa",
+   "otisk": "333c3d87",
+   "cs": "Seřadit"
+  },
+  {
+   "id": "fe3b7b44",
+   "otisk": "3af6e2d6",
+   "cs": "Synchronizace informací o trofejích se serverem..."
+  },
+  {
+   "id": "59c42a67",
+   "otisk": "9632fe8b",
+   "cs": "Trofeje"
+  },
+  {
+   "id": "ec76d791",
+   "otisk": "27ef8af0",
+   "cs": "Stupeň"
+  },
+  {
+   "id": "33400672",
+   "otisk": "7c919fb0",
+   "cs": "Postup"
+  },
+  {
+   "id": "c28a6974",
+   "otisk": "a047ca65",
+   "cs": "Postup (%1)"
+  },
+  {
+   "id": "fdf2f069",
+   "otisk": "f41c27af",
+   "cs": "Ultra vzácná"
+  },
+  {
+   "id": "b7122621",
+   "otisk": "c36d5111",
+   "cs": "Velmi vzácná"
+  },
+  {
+   "id": "53bdea68",
+   "otisk": "e882b4f1",
+   "cs": "Vzácná"
+  },
+  {
+   "id": "6a401e17",
+   "otisk": "5fd153b8",
+   "cs": "Běžná"
+  },
+  {
+   "id": "bcd53a45",
+   "otisk": "0b793740",
+   "cs": "Aktualizováno"
+  }
+ ]
+}

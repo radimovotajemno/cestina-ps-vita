@@ -1,0 +1,149 @@
+{
+ "apps": {
+  "NPXS10001": [
+   "Party",
+   "Party"
+  ],
+  "NPXS10003": [
+   "Internetový prohlížeč",
+   "Prohlížeč"
+  ],
+  "NPXS10004": [
+   "Fotky",
+   "Fotky"
+  ],
+  "NPXS10006": [
+   "Přátelé",
+   "Přátelé"
+  ],
+  "NPXS10008": [
+   "Sbírka trofejí",
+   "Trofeje"
+  ],
+  "NPXS10009": [
+   "Hudba",
+   "Hudba"
+  ],
+  "NPXS10010": [
+   "Videa",
+   "Videa"
+  ],
+  "NPXS10014": [
+   "Zprávy",
+   "Zprávy"
+  ],
+  "NPXS10015": [
+   "Nastavení",
+   "Nastavení"
+  ],
+  "NPXS10016": [
+   "Nastavení",
+   "Nastavení"
+  ],
+  "NPXS10018": [
+   "Registrace",
+   "Registrace"
+  ],
+  "NPXS10021": [
+   "Mobilní operátor",
+   "Mobilní operátor"
+  ],
+  "NPXS10026": [
+   "Správce obsahu",
+   "Správce obsahu"
+  ],
+  "NPXS10027": [
+   "Příručka k softwaru",
+   "Příručka k softwaru"
+  ],
+  "NPXS10040": [
+   "Mobilní operátor",
+   "Mobilní operátor"
+  ],
+  "NPXS10041": [
+   "Mobilní operátor",
+   "Mobilní operátor"
+  ],
+  "NPXS10042": [
+   "Mobilní operátor",
+   "Mobilní operátor"
+  ],
+  "NPXS10043": [
+   "Mobilní operátor",
+   "Mobilní operátor"
+  ],
+  "NPXS10044": [
+   "Mobilní operátor",
+   "Mobilní operátor"
+  ],
+  "NPXS10045": [
+   "Mobilní operátor",
+   "Mobilní operátor"
+  ],
+  "NPXS10072": [
+   "E-mail",
+   "E-mail"
+  ],
+  "NPXS10085": [
+   "Videa",
+   "Videa"
+  ],
+  "NPXS10091": [
+   "Kalendář",
+   "Kalendář"
+  ],
+  "NPXS10093": [
+   "Témata",
+   "Témata"
+  ],
+  "NPXS10094": [
+   "Rodičovská kontrola",
+   "Rodičovská kontrola"
+  ],
+  "NPXS10095": [
+   "Panoramatický fotoaparát",
+   "Panorama"
+  ]
+ },
+ "livearea": {
+  "a4d14437": "Vítejte v aplikaci Party!",
+  "a1abcb56": "Používejte hlasový chat a hrajte hry s přáteli.",
+  "33b03731": "Začněte hned!",
+  "e74c7b6e": "Fotoaparát",
+  "903d7cba": "Panorama",
+  "d7b54cdd": "Galerie",
+  "898bfa1c": "Uživatelská příručka",
+  "ebb057b8": "Připojte se k síti a podívejte se na nejnovější informace o PlayStation®TV!"
+ },
+ "crc32": {
+  "app/NPXS10001/sce_sys/livearea/contents/template.xml": "428ff411",
+  "app/NPXS10003/sce_sys/param.sfo": "fbe88bb8",
+  "app/NPXS10004/sce_sys/livearea/contents/template.xml": "ba383fdd",
+  "app/NPXS10004/sce_sys/param.sfo": "c7f752e0",
+  "app/NPXS10006/sce_sys/param.sfo": "d6c5bf99",
+  "app/NPXS10008/sce_sys/param.sfo": "c0770ff8",
+  "app/NPXS10009/sce_sys/param.sfo": "bd74fcd3",
+  "app/NPXS10010/sce_sys/param.sfo": "c425b9e9",
+  "app/NPXS10014/sce_sys/param.sfo": "b68821f6",
+  "app/NPXS10015/sce_sys/livearea/contents/template.xml": "1e67615d",
+  "app/NPXS10015/sce_sys/param.sfo": "7986e64e",
+  "app/NPXS10016/sce_sys/param.sfo": "cbcc3a25",
+  "app/NPXS10018/sce_sys/param.sfo": "c3c61312",
+  "app/NPXS10021/sce_sys/param.sfo": "3a63d79c",
+  "app/NPXS10026/sce_sys/param.sfo": "d3ad7954",
+  "app/NPXS10027/sce_sys/param.sfo": "fec30283",
+  "app/NPXS10040/sce_sys/param.sfo": "60803cdc",
+  "app/NPXS10041/sce_sys/param.sfo": "ab26b7d7",
+  "app/NPXS10042/sce_sys/param.sfo": "8cbba243",
+  "app/NPXS10043/sce_sys/param.sfo": "171eee2c",
+  "app/NPXS10044/sce_sys/param.sfo": "3385c0c7",
+  "app/NPXS10045/sce_sys/param.sfo": "f8234bcc",
+  "app/NPXS10072/sce_sys/param.sfo": "352fbbdf",
+  "app/NPXS10085/sce_sys/param.sfo": "c3e57dce",
+  "app/NPXS10091/sce_sys/param.sfo": "de81976e",
+  "app/NPXS10093/sce_sys/livearea/contents/template.xml": "da636afa",
+  "app/NPXS10093/sce_sys/param.sfo": "61a46b4d",
+  "app/NPXS10094/sce_sys/param.sfo": "19fee0c5",
+  "app/NPXS10095/sce_sys/param.sfo": "91ba5ea1"
+ }
+}

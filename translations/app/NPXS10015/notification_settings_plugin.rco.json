@@ -1,0 +1,61 @@
+{
+ "file": "app/NPXS10015/notification_settings_plugin.rco",
+ "crc32": "33dd9b4b",
+ "strings": [
+  {
+   "id": "2f001354",
+   "otisk": "c11eae3c",
+   "cs": "Stav kopírování"
+  },
+  {
+   "id": "b6d93061",
+   "otisk": "e0976b8b",
+   "cs": "Zobrazit na obrazovce"
+  },
+  {
+   "id": "05283ce2",
+   "otisk": "56358db5",
+   "cs": "Stav stahování"
+  },
+  {
+   "id": "70d869b7",
+   "otisk": "12bf2395",
+   "cs": "Žádosti o přátelství"
+  },
+  {
+   "id": "f47c773f",
+   "otisk": "d68871d2",
+   "cs": "Rozsvítit indikátor oznámení"
+  },
+  {
+   "id": "27fd2387",
+   "otisk": "16d4c8ab",
+   "cs": "Rozsvítit tlačítko PS"
+  },
+  {
+   "id": "802c9fae",
+   "otisk": "059fcb5a",
+   "cs": "Přehrát zvuk"
+  },
+  {
+   "id": "f2054c58",
+   "otisk": "ca7f1084",
+   "cs": "Povolit upozornění"
+  },
+  {
+   "id": "fc857382",
+   "otisk": "fadee5eb",
+   "cs": "Oznámení"
+  },
+  {
+   "id": "d26ba511",
+   "otisk": "310e82d8",
+   "cs": "Online stav přátel"
+  },
+  {
+   "id": "f8141462",
+   "otisk": "24616aec",
+   "cs": "Stav obnovení obrazovky LiveArea™"
+  }
+ ]
+}

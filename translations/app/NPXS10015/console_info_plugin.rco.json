@@ -1,0 +1,336 @@
+{
+ "file": "app/NPXS10015/console_info_plugin.rco",
+ "crc32": "9bcfee00",
+ "strings": [
+  {
+   "id": "7f9c3b56",
+   "otisk": "95aa3dda",
+   "cs": "Povolit přenos médií z jiných zařízení"
+  },
+  {
+   "id": "5f8f2e48",
+   "otisk": "7940b717",
+   "cs": "Aplikace"
+  },
+  {
+   "id": "766688d1",
+   "otisk": "5929071c",
+   "cs": "Stahování aktualizace aplikace"
+  },
+  {
+   "id": "8b1482b0",
+   "otisk": "bf32a40a",
+   "cs": "Nastavení automatického spuštění"
+  },
+  {
+   "id": "e966ac9b",
+   "otisk": "387e0fa8",
+   "cs": "Určuje, které aplikace a funkce se spustí automaticky. Pokud některou ze zobrazených položek vypnete, daná aplikace nebo funkce se automaticky nespustí."
+  },
+  {
+   "id": "ea65cdf5",
+   "otisk": "5b250411",
+   "cs": "Kapacita"
+  },
+  {
+   "id": "d9c87bdd",
+   "otisk": "974c8107",
+   "cs": "Aby se změny nastavení projevily, systém ukončí všechny spuštěné aplikace.\nChcete pokračovat?"
+  },
+  {
+   "id": "5e258065",
+   "otisk": "c19d463d",
+   "cs": "Kontrola..."
+  },
+  {
+   "id": "38728b58",
+   "otisk": "7c2dafb0",
+   "cs": "Systém ukončí všechny spuštěné aplikace.\nChcete pokračovat?"
+  },
+  {
+   "id": "1ee4acaf",
+   "otisk": "3e44baa1",
+   "cs": "Datum"
+  },
+  {
+   "id": "5b716893",
+   "otisk": "d12adb98",
+   "cs": "Odstranit přístupový kód"
+  },
+  {
+   "id": "07e12b81",
+   "otisk": "276c894a",
+   "cs": "Přístupový kód bude odstraněn."
+  },
+  {
+   "id": "f818699a",
+   "otisk": "330ded5e",
+   "cs": "Balíček PSM Runtime bude odstraněn."
+  },
+  {
+   "id": "e5b025fa",
+   "otisk": "a35eb0d1",
+   "cs": "Stáhnout"
+  },
+  {
+   "id": "39aa0490",
+   "otisk": "5b1b5d38",
+   "cs": "Kód chyby"
+  },
+  {
+   "id": "162e8f16",
+   "otisk": "07108f3f",
+   "cs": "Stažení se nezdařilo.\nNyní nelze stahovat nic dalšího. Chvíli počkejte a zkuste to znovu."
+  },
+  {
+   "id": "14cae26f",
+   "otisk": "22118e3c",
+   "cs": "Stažení se nezdařilo.\nNa paměťové kartě není dost volného místa. Uvolněte na ní alespoň %1 a zkuste to znovu."
+  },
+  {
+   "id": "1bd23ba5",
+   "otisk": "baec2e87",
+   "cs": "Historie chyb"
+  },
+  {
+   "id": "dc27698f",
+   "otisk": "7e65fe1b",
+   "cs": "Není vložena žádná paměťová karta."
+  },
+  {
+   "id": "2486d6fc",
+   "otisk": "6416a4ee",
+   "cs": "Nezdařilo se"
+  },
+  {
+   "id": "30db2375",
+   "otisk": "5297e945",
+   "cs": "Volné místo"
+  },
+  {
+   "id": "5a1ef2f2",
+   "otisk": "0a81b27c",
+   "cs": "Povolit propojení zařízení HDMI"
+  },
+  {
+   "id": "ed93a379",
+   "otisk": "0f204e1f",
+   "cs": "Informace o duševním vlastnictví"
+  },
+  {
+   "id": "959cde22",
+   "otisk": "15e5d94c",
+   "cs": "Adresa MAC"
+  },
+  {
+   "id": "d5ae41bd",
+   "otisk": "732ea3df",
+   "cs": "Adresa MAC (kabel LAN)"
+  },
+  {
+   "id": "88949ce2",
+   "otisk": "b13f6e49",
+   "cs": "Adresa MAC (Wi-Fi)"
+  },
+  {
+   "id": "f9149e84",
+   "otisk": "e4ab7741",
+   "cs": "Spravovat obsah na paměťové kartě"
+  },
+  {
+   "id": "e1cad422",
+   "otisk": "ebb62370",
+   "cs": "Paměťová karta"
+  },
+  {
+   "id": "085fa949",
+   "otisk": "b8162b7f",
+   "cs": "Nastavení přenosu médií"
+  },
+  {
+   "id": "c9a81241",
+   "otisk": "379e82b6",
+   "cs": "Zpráva"
+  },
+  {
+   "id": "7d9eeeb2",
+   "otisk": "d89821d2",
+   "cs": "1 minuta"
+  },
+  {
+   "id": "04a9bd22",
+   "otisk": "29b9ace4",
+   "cs": "%1 min"
+  },
+  {
+   "id": "7c3576e5",
+   "otisk": "a2e79a93",
+   "cs": "Mobilní síť"
+  },
+  {
+   "id": "0e47e4cd",
+   "otisk": "4a197a6e",
+   "cs": "Typ NAT"
+  },
+  {
+   "id": "3d12adf2",
+   "otisk": "961e319c",
+   "cs": "Historie je prázdná."
+  },
+  {
+   "id": "b7548437",
+   "otisk": "f6f6c223",
+   "cs": "V tomto systému nelze stahovat."
+  },
+  {
+   "id": "af524f0e",
+   "otisk": "10c449a0",
+   "cs": "1 den"
+  },
+  {
+   "id": "3a1a5491",
+   "otisk": "9e62defc",
+   "cs": "1 hodina"
+  },
+  {
+   "id": "f1302ec8",
+   "otisk": "eada9e29",
+   "cs": "Přístupový kód"
+  },
+  {
+   "id": "6dc142e7",
+   "otisk": "14b8b802",
+   "cs": "Telefonní číslo"
+  },
+  {
+   "id": "f0c10bde",
+   "otisk": "148a3de9",
+   "cs": "Příprava ke stažení...\nČekejte prosím."
+  },
+  {
+   "id": "c398a7a7",
+   "otisk": "40e878c5",
+   "cs": "Balíček PSM Runtime"
+  },
+  {
+   "id": "71577ccc",
+   "otisk": "3421f89d",
+   "cs": "Stahování aktualizace balíčku PSM Runtime...\nPrůběh stahování můžete sledovat v seznamu oznámení."
+  },
+  {
+   "id": "86a9b626",
+   "otisk": "c2571b46",
+   "cs": "Nejnovější verze balíčku PSM Runtime je již nainstalována."
+  },
+  {
+   "id": "4e499760",
+   "otisk": "19fd7c35",
+   "cs": "Je k dispozici nová verze balíčku PSM Runtime.\nSpustí se aktualizace."
+  },
+  {
+   "id": "6e21b39d",
+   "otisk": "65b7257c",
+   "cs": "Aktualizace balíčku PSM Runtime byla stažena."
+  },
+  {
+   "id": "22976da7",
+   "otisk": "78003fab",
+   "cs": "Povolit zapnutí tohoto systému ze sítě"
+  },
+  {
+   "id": "8ed17845",
+   "otisk": "15b8e72a",
+   "cs": "Poslední reset"
+  },
+  {
+   "id": "4bb61938",
+   "otisk": "a8dd2060",
+   "cs": "Resetovat"
+  },
+  {
+   "id": "b51d6c4f",
+   "otisk": "be047a78",
+   "cs": "Nastavte přístupový kód, který umožní přenos médií z jiných zařízení."
+  },
+  {
+   "id": "6445d9d7",
+   "otisk": "413e5770",
+   "cs": "Systém"
+  },
+  {
+   "id": "75d3754d",
+   "otisk": "062a86c4",
+   "cs": "Informace o systému"
+  },
+  {
+   "id": "94b79ada",
+   "otisk": "f9450117",
+   "cs": "Systémový software"
+  },
+  {
+   "id": "4db8113d",
+   "otisk": "c95292a0",
+   "cs": "Čas"
+  },
+  {
+   "id": "e1e9cdfa",
+   "otisk": "8f739ef9",
+   "cs": "Typ %1"
+  },
+  {
+   "id": "033882ee",
+   "otisk": "d1c242b2",
+   "cs": "Nenastaveno"
+  },
+  {
+   "id": "c7a9ef77",
+   "otisk": "a6501524",
+   "cs": "Aktualizovat"
+  },
+  {
+   "id": "9bba9e94",
+   "otisk": "a9d66cbe",
+   "cs": "Nahrát"
+  },
+  {
+   "id": "0822a5cc",
+   "otisk": "da095bd0",
+   "cs": "Využití"
+  },
+  {
+   "id": "0541cbc6",
+   "otisk": "4f1eef3a",
+   "cs": "Údaje o využití budou vynulovány."
+  },
+  {
+   "id": "bdbac148",
+   "otisk": "f8a286e5",
+   "cs": "Napájení přes USB"
+  },
+  {
+   "id": "cfd0d2dc",
+   "otisk": "8feaeb31",
+   "cs": "Kvůli změně nastavení se připojení USB ukončí a znovu naváže.\nChcete pokračovat?"
+  },
+  {
+   "id": "b020a5bb",
+   "otisk": "8ada0c0f",
+   "cs": "Ovládání tlačítky na tomto systému"
+  },
+  {
+   "id": "e4a4ab4a",
+   "otisk": "b81a2435",
+   "cs": "Domovskou obrazovku a aplikace lze ovládat i tlačítky na tomto systému. Toto nastavení funguje jen s některými funkcemi."
+  },
+  {
+   "id": "95e84deb",
+   "otisk": "dd4e102a",
+   "cs": "%1 h"
+  },
+  {
+   "id": "ec28b1fe",
+   "otisk": "0c544fab",
+   "cs": "Verze %1"
+  }
+ ]
+}

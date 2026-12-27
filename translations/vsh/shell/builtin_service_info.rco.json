@@ -1,0 +1,41 @@
+{
+ "file": "vsh/shell/builtin_service_info.rco",
+ "crc32": "e4f98e34",
+ "strings": [
+  {
+   "id": "766688d1",
+   "otisk": "5929071c",
+   "cs": "Stahování aktualizace aplikace"
+  },
+  {
+   "id": "1a27a1e0",
+   "otisk": "65b1d7df",
+   "cs": "Stahovat aktualizace systémového softwaru"
+  },
+  {
+   "id": "72381ba8",
+   "otisk": "cca66531",
+   "cs": "E-mail"
+  },
+  {
+   "id": "02e6c9f9",
+   "otisk": "9ddf84cd",
+   "cs": "Zprávy"
+  },
+  {
+   "id": "2629e98f",
+   "otisk": "80d1cf54",
+   "cs": "Obnovovat obrazovku LiveArea™"
+  },
+  {
+   "id": "7f8f9dbc",
+   "otisk": "d6ceb681",
+   "cs": "Aktualizace systému"
+  },
+  {
+   "id": "9b68ba7e",
+   "otisk": "083f0bdd",
+   "cs": "Aktualizovat online stav pro PlayStation™Network"
+  }
+ ]
+}

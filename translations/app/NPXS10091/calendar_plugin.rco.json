@@ -1,0 +1,941 @@
+{
+ "file": "app/NPXS10091/calendar_plugin.rco",
+ "crc32": "b6089690",
+ "strings": [
+  {
+   "id": "8d0153e9",
+   "otisk": "cb8b1e74",
+   "cs": "Účet"
+  },
+  {
+   "id": "3afec958",
+   "otisk": "29c8a81f",
+   "cs": "Přidejte účet CalDAV."
+  },
+  {
+   "id": "8117d1cc",
+   "otisk": "c975baf6",
+   "cs": "Přidat kalendář"
+  },
+  {
+   "id": "debe7753",
+   "otisk": "e5bf5fe0",
+   "cs": "Událost přidáte tak, že na časovém poli podržíte prst."
+  },
+  {
+   "id": "1ae65e2f",
+   "otisk": "53caca16",
+   "cs": "Událost přidáte tak, že vyberete časové pole a podržíte tlačítko %1."
+  },
+  {
+   "id": "b97fed8b",
+   "otisk": "7c07aab0",
+   "cs": "Odebrat z oblíbených"
+  },
+  {
+   "id": "cc157a1e",
+   "otisk": "7c0a4fe5",
+   "cs": "Přidat do oblíbených"
+  },
+  {
+   "id": "0cce0f53",
+   "otisk": "0a3513c4",
+   "cs": "Přidat"
+  },
+  {
+   "id": "a7cb4422",
+   "otisk": "3cda9fb3",
+   "cs": "Adresa"
+  },
+  {
+   "id": "6d110058",
+   "otisk": "5cc06d84",
+   "cs": "Vše"
+  },
+  {
+   "id": "5e377477",
+   "otisk": "20521130",
+   "cs": "Celý den"
+  },
+  {
+   "id": "b43853c8",
+   "otisk": "2f04f011",
+   "cs": "dop."
+  },
+  {
+   "id": "5f8f2e48",
+   "otisk": "7940b717",
+   "cs": "Aplikace"
+  },
+  {
+   "id": "a6fd1d6d",
+   "otisk": "dbf48467",
+   "cs": "Znovu autorizovat"
+  },
+  {
+   "id": "aa2c6d2a",
+   "otisk": "ac3a8b6e",
+   "cs": "Zpět"
+  },
+  {
+   "id": "3afe7dc3",
+   "otisk": "d6b26d82",
+   "cs": "Následující kalendáře byly odstraněny, protože jejich poskytovatelé ukončili službu."
+  },
+  {
+   "id": "a7fff65f",
+   "otisk": "8b40a257",
+   "cs": "Kalendář"
+  },
+  {
+   "id": "2e1db659",
+   "otisk": "3d9fd167",
+   "cs": "Barva kalendáře"
+  },
+  {
+   "id": "745cc50a",
+   "otisk": "d4db716b",
+   "cs": "Ukládejte a spravujte kalendáře v tomto systému."
+  },
+  {
+   "id": "2b4b0e29",
+   "otisk": "9e7bf790",
+   "cs": "Zobrazte si v kalendáři události související s PlayStation®."
+  },
+  {
+   "id": "0d0202d2",
+   "otisk": "5ab05698",
+   "cs": "Synchronizujte s kalendářovými službami, které používáte."
+  },
+  {
+   "id": "1569ebcf",
+   "otisk": "c2c10b15",
+   "cs": "Spravovat kalendáře"
+  },
+  {
+   "id": "d36dcc00",
+   "otisk": "b55868c9",
+   "cs": "Kalendářové služby"
+  },
+  {
+   "id": "e21f95c2",
+   "otisk": "253f74e1",
+   "cs": "Kalendářové služby (Google)"
+  },
+  {
+   "id": "33786187",
+   "otisk": "31d0a07c",
+   "cs": "Kalendářové služby (ostatní)"
+  },
+  {
+   "id": "e29970d6",
+   "otisk": "f75c7dcf",
+   "cs": "Kalendář k uložení v tomto systému"
+  },
+  {
+   "id": "2e5c222a",
+   "otisk": "762a60ff",
+   "cs": "Chcete úpravy zrušit?"
+  },
+  {
+   "id": "adcd9adf",
+   "otisk": "aefbdef3",
+   "cs": "Zrušit"
+  },
+  {
+   "id": "1f8eb3c3",
+   "otisk": "8f6bf8d5",
+   "cs": "Změnit všechny události"
+  },
+  {
+   "id": "ea387a66",
+   "otisk": "642e7da5",
+   "cs": "Změnit jen tuto událost"
+  },
+  {
+   "id": "3f2e6408",
+   "otisk": "7d9bf4e0",
+   "cs": "Kopírovat"
+  },
+  {
+   "id": "a3bbdc11",
+   "otisk": "82495134",
+   "cs": "Denně"
+  },
+  {
+   "id": "9a89a972",
+   "otisk": "ada4c499",
+   "cs": "Den"
+  },
+  {
+   "id": "fa39a32e",
+   "otisk": "79a702e9",
+   "cs": "Barva dne"
+  },
+  {
+   "id": "cf655bfa",
+   "otisk": "4917b233",
+   "cs": "Výchozí zobrazení"
+  },
+  {
+   "id": "f1811d32",
+   "otisk": "13a881c4",
+   "cs": "Odstranit"
+  },
+  {
+   "id": "b67e3779",
+   "otisk": "0d108fe2",
+   "cs": "Odstranit všechny události"
+  },
+  {
+   "id": "364c6b7d",
+   "otisk": "1ca60fc6",
+   "cs": "Tento kalendář bude z tohoto systému odstraněn."
+  },
+  {
+   "id": "a8425fc1",
+   "otisk": "8082805d",
+   "cs": "Údaje tohoto účtu budou z tohoto systému odstraněny. Odstraní se i kalendáře a události tohoto účtu."
+  },
+  {
+   "id": "e11d679d",
+   "otisk": "9b3b79aa",
+   "cs": "Odstranit jen tuto událost"
+  },
+  {
+   "id": "7761b590",
+   "otisk": "f85d6135",
+   "cs": "Tato událost bude odstraněna."
+  },
+  {
+   "id": "5409b2f6",
+   "otisk": "4e5768cb",
+   "cs": "Popis"
+  },
+  {
+   "id": "ddf56e78",
+   "otisk": "4e5768cb",
+   "cs": "Popis"
+  },
+  {
+   "id": "e2119c23",
+   "otisk": "ac7b45a9",
+   "cs": "Upravit"
+  },
+  {
+   "id": "2764544d",
+   "otisk": "288d1821",
+   "cs": "Konec"
+  },
+  {
+   "id": "370c09f6",
+   "otisk": "911529f0",
+   "cs": "Zadejte název kalendáře, který se uloží v tomto systému, například Soukromý, Práce nebo Osobní."
+  },
+  {
+   "id": "5705c250",
+   "otisk": "51436f18",
+   "cs": "Zadejte online ID."
+  },
+  {
+   "id": "81f2c511",
+   "otisk": "6ff72343",
+   "cs": "Zadejte heslo účtu CalDAV."
+  },
+  {
+   "id": "90eb8549",
+   "otisk": "4528ee15",
+   "cs": "Databáze aplikace Kalendář je poškozena.\nChcete ji naformátovat?"
+  },
+  {
+   "id": "7c6117d9",
+   "otisk": "668ecff4",
+   "cs": "Kalendář se stejným názvem již existuje."
+  },
+  {
+   "id": "adbbd5b6",
+   "otisk": "59a08946",
+   "cs": "Maximální počet účtů kalendářových služeb, se kterými lze synchronizovat: %1."
+  },
+  {
+   "id": "282ad0c9",
+   "otisk": "275d211c",
+   "cs": "Maximální počet kalendářů uložených v tomto systému: %1."
+  },
+  {
+   "id": "e7fabdab",
+   "otisk": "c19517fb",
+   "cs": "Zablokované hráče nelze přidat."
+  },
+  {
+   "id": "ad51e96c",
+   "otisk": "02368098",
+   "cs": "Tento kalendář nelze odstranit.\nV tomto systému musí být uložen alespoň jeden kalendář. Pokud už tuto aplikaci nechcete používat, vyberte [Nastavení] > [Formátovat databázi aplikace Kalendář]."
+  },
+  {
+   "id": "9868c67e",
+   "otisk": "b59ce815",
+   "cs": "Tato událost již neexistuje."
+  },
+  {
+   "id": "33e7232d",
+   "otisk": "3d4ef8b7",
+   "cs": "Další události již nelze přidat."
+  },
+  {
+   "id": "8d0987e9",
+   "otisk": "929e08a5",
+   "cs": "Zadané údaje nejsou správné."
+  },
+  {
+   "id": "74d14c19",
+   "otisk": "a74e2468",
+   "cs": "Následující online ID není registrováno.\nZkontrolujte, zda jste zadali správné online ID."
+  },
+  {
+   "id": "5197acea",
+   "otisk": "72390d42",
+   "cs": "K používání této aplikace potřebujete paměťovou kartu."
+  },
+  {
+   "id": "c51aa4a4",
+   "otisk": "86244b05",
+   "cs": "Došlo k chybě."
+  },
+  {
+   "id": "b80b2ea0",
+   "otisk": "1d4a3aca",
+   "cs": "S následujícími kalendářovými službami se nepodařilo synchronizovat:"
+  },
+  {
+   "id": "dd1990c3",
+   "otisk": "216ca530",
+   "cs": "Heslo není správné nebo se tuto aplikaci nepodařilo autorizovat."
+  },
+  {
+   "id": "f23823d5",
+   "otisk": "78ef98cd",
+   "cs": "Během synchronizace nelze vytvořit událost."
+  },
+  {
+   "id": "9dd1e872",
+   "otisk": "def0b1a2",
+   "cs": "S některými kalendářovými službami se nepodařilo synchronizovat."
+  },
+  {
+   "id": "5eaec2a5",
+   "otisk": "2304b5f2",
+   "cs": "S některými kalendářovými službami se nepodařilo synchronizovat.\nDalší události již nelze přidat."
+  },
+  {
+   "id": "9209684b",
+   "otisk": "d8d22dcc",
+   "cs": "S některými kalendářovými službami se nepodařilo synchronizovat.\nNa paměťové kartě není dost volného místa."
+  },
+  {
+   "id": "b198a7b2",
+   "otisk": "08cbb843",
+   "cs": "Tento účet kalendářových služeb již byl přidán."
+  },
+  {
+   "id": "93f80621",
+   "otisk": "4555c7d1",
+   "cs": "Událost"
+  },
+  {
+   "id": "5f717a7a",
+   "otisk": "87af812d",
+   "cs": "Tato událost se opakuje."
+  },
+  {
+   "id": "b38f59fa",
+   "otisk": "ec961572",
+   "cs": "Události"
+  },
+  {
+   "id": "fc8aa5cb",
+   "otisk": "fde22ad0",
+   "cs": "Každou hodinu"
+  },
+  {
+   "id": "45a67e0e",
+   "otisk": "90528237",
+   "cs": "Každých %1 h"
+  },
+  {
+   "id": "b0de179d",
+   "otisk": "1fb07359",
+   "cs": "Každých %1 min"
+  },
+  {
+   "id": "bc6ce149",
+   "otisk": "dbfc1cbf",
+   "cs": "Oblíbené"
+  },
+  {
+   "id": "3968c382",
+   "otisk": "f79fa32b",
+   "cs": "Formátovat databázi aplikace Kalendář"
+  },
+  {
+   "id": "3a196613",
+   "otisk": "d2bb1dc3",
+   "cs": "Pokud databázi aplikace Kalendář naformátujete, odstraní se všechny kalendáře uložené v tomto systému. Odstraní se také všechny účty kalendářových služeb, jejich kalendáře a události.\nOpravdu chcete pokračovat?"
+  },
+  {
+   "id": "45626a54",
+   "otisk": "44d308bb",
+   "cs": "P"
+  },
+  {
+   "id": "41a3234f",
+   "otisk": "9cdc7dd8",
+   "cs": "pá"
+  },
+  {
+   "id": "098c1f35",
+   "otisk": "29e0479c",
+   "cs": "pátek"
+  },
+  {
+   "id": "ea8cf14c",
+   "otisk": "808e188c",
+   "cs": "Přátelé"
+  },
+  {
+   "id": "87a898a2",
+   "otisk": "98fff1b9",
+   "cs": "Informace"
+  },
+  {
+   "id": "fc33c88e",
+   "otisk": "50cbf434",
+   "cs": "Úvodní nastavení"
+  },
+  {
+   "id": "a8aeba2f",
+   "otisk": "d2de8928",
+   "cs": "Úvodní nastavení bylo dokončeno."
+  },
+  {
+   "id": "f12fefae",
+   "otisk": "309e8bf4",
+   "cs": "Na paměťové kartě je databáze aplikace Kalendář z jiného systému PS Vita nebo PS TV.\nChcete-li s touto paměťovou kartou používat [Kalendář], musíte databázi na ní naformátovat.\nChcete databázi naformátovat?"
+  },
+  {
+   "id": "e2a2ddcc",
+   "otisk": "215cc311",
+   "cs": "Na paměťové kartě není dost volného místa."
+  },
+  {
+   "id": "1f2827c8",
+   "otisk": "19f4c437",
+   "cs": "Zbývá %1 min"
+  },
+  {
+   "id": "bbd8bf8d",
+   "otisk": "699a11ba",
+   "cs": "Dub %1"
+  },
+  {
+   "id": "76468e60",
+   "otisk": "93cbda12",
+   "cs": "Srp %1"
+  },
+  {
+   "id": "c2b296ee",
+   "otisk": "cba3e4b3",
+   "cs": "Pro %1"
+  },
+  {
+   "id": "f642b1d3",
+   "otisk": "963ec120",
+   "cs": "Úno %1"
+  },
+  {
+   "id": "1eff148d",
+   "otisk": "f1e5a4b4",
+   "cs": "Led %1"
+  },
+  {
+   "id": "663d7a91",
+   "otisk": "324017e2",
+   "cs": "Čvc %1"
+  },
+  {
+   "id": "a2297245",
+   "otisk": "ac1e4840",
+   "cs": "Čvn %1"
+  },
+  {
+   "id": "c80025f8",
+   "otisk": "b60bc4cf",
+   "cs": "Bře %1"
+  },
+  {
+   "id": "bc307937",
+   "otisk": "91ea0864",
+   "cs": "Kvě %1"
+  },
+  {
+   "id": "1d05886c",
+   "otisk": "82da57b6",
+   "cs": "Lis %1"
+  },
+  {
+   "id": "d78554c3",
+   "otisk": "b84a08b9",
+   "cs": "Říj %1"
+  },
+  {
+   "id": "98aebd42",
+   "otisk": "09e905d7",
+   "cs": "Zář %1"
+  },
+  {
+   "id": "06a3dab4",
+   "otisk": "02df6cc8",
+   "cs": "P"
+  },
+  {
+   "id": "06373cd2",
+   "otisk": "b436b6f9",
+   "cs": "po"
+  },
+  {
+   "id": "00ea626a",
+   "otisk": "575375a5",
+   "cs": "pondělí"
+  },
+  {
+   "id": "4fde0a96",
+   "otisk": "4e8f5885",
+   "cs": "Měsíc"
+  },
+  {
+   "id": "3c57293d",
+   "otisk": "8149d828",
+   "cs": "Měsíčně"
+  },
+  {
+   "id": "19637adf",
+   "otisk": "04f661b3",
+   "cs": "Můj kalendář"
+  },
+  {
+   "id": "1a8e7d95",
+   "otisk": "6ed35f15",
+   "cs": "Moje událost"
+  },
+  {
+   "id": "0bb94aca",
+   "otisk": "3085b3e2",
+   "cs": "Název"
+  },
+  {
+   "id": "75cbfc62",
+   "otisk": "76966509",
+   "cs": "Nové"
+  },
+  {
+   "id": "1efc6cbe",
+   "otisk": "c9a6113a",
+   "cs": "Další"
+  },
+  {
+   "id": "a060aed9",
+   "otisk": "b893e04c",
+   "cs": "Ne"
+  },
+  {
+   "id": "5dd71ce2",
+   "otisk": "97f7b9bb",
+   "cs": "Nejsou zde žádné kalendáře."
+  },
+  {
+   "id": "61a2fcdd",
+   "otisk": "7baa3d75",
+   "cs": "Nejsou zde žádné události."
+  },
+  {
+   "id": "2b6adc49",
+   "otisk": "d0a712db",
+   "cs": "Nebyly nalezeny žádné výsledky."
+  },
+  {
+   "id": "8b69cf2f",
+   "otisk": "48f0bcef",
+   "cs": "Žádné"
+  },
+  {
+   "id": "ba6188d7",
+   "otisk": "946e0b40",
+   "cs": "Upozornění"
+  },
+  {
+   "id": "3d5e5125",
+   "otisk": "fc4343ca",
+   "cs": "Vypnuto"
+  },
+  {
+   "id": "28436275",
+   "otisk": "3a7435c1",
+   "cs": "1 den předem"
+  },
+  {
+   "id": "0989e4ab",
+   "otisk": "f5c31065",
+   "cs": "Před 1 hodinou"
+  },
+  {
+   "id": "c604c908",
+   "otisk": "c023f30d",
+   "cs": "1 hodinu předem"
+  },
+  {
+   "id": "e38abdc6",
+   "otisk": "c51f2f40",
+   "cs": "Zadejte 3 až 16 znaků."
+  },
+  {
+   "id": "f95c5e43",
+   "otisk": "b3b7b591",
+   "cs": "Můžete použít písmena, číslice, spojovníky (-) a podtržítka (_)."
+  },
+  {
+   "id": "780f5c22",
+   "otisk": "3ece3906",
+   "cs": "První znak musí být písmeno."
+  },
+  {
+   "id": "27c40c12",
+   "otisk": "781dcd21",
+   "cs": "Nepoužívejte jako online ID své heslo."
+  },
+  {
+   "id": "f274f688",
+   "otisk": "4d897d71",
+   "cs": "Ostatní"
+  },
+  {
+   "id": "b378861d",
+   "otisk": "569897e6",
+   "cs": "Místo"
+  },
+  {
+   "id": "75bc4d56",
+   "otisk": "b5a34499",
+   "cs": "Systém PS Vita"
+  },
+  {
+   "id": "2701888f",
+   "otisk": "d5c884d0",
+   "cs": "odp."
+  },
+  {
+   "id": "ab85e13c",
+   "otisk": "91bd8ff4",
+   "cs": "Poskytovatel"
+  },
+  {
+   "id": "e25f7403",
+   "otisk": "a4b48f66",
+   "cs": "Události související s PlayStation®"
+  },
+  {
+   "id": "0605e4d8",
+   "otisk": "141a7738",
+   "cs": "Výběrem kategorií, které vás zajímají, si můžete v kalendáři zobrazit události související s PlayStation®. Tato služba je zdarma."
+  },
+  {
+   "id": "de64c427",
+   "otisk": "6ebf9371",
+   "cs": "Novinka!\nUdálosti související s PlayStation®"
+  },
+  {
+   "id": "46f815eb",
+   "otisk": "198267c2",
+   "cs": "Heslo"
+  },
+  {
+   "id": "61e9a49c",
+   "otisk": "5d30523f",
+   "cs": "Zadejte online ID znovu tak, aby splňovalo následující podmínky:"
+  },
+  {
+   "id": "5b00dd35",
+   "otisk": "8115053f",
+   "cs": "Chcete odstranit i opakování této události?"
+  },
+  {
+   "id": "1eb983be",
+   "otisk": "18eb79d9",
+   "cs": "Opakování"
+  },
+  {
+   "id": "ebc175fd",
+   "otisk": "5490a343",
+   "cs": "so"
+  },
+  {
+   "id": "60cfe6fe",
+   "otisk": "5c244aa0",
+   "cs": "sobota"
+  },
+  {
+   "id": "a24cab4c",
+   "otisk": "adcbc9b7",
+   "cs": "Hledat novější události"
+  },
+  {
+   "id": "a5950fb2",
+   "otisk": "4ecbd504",
+   "cs": "Hledat starší události"
+  },
+  {
+   "id": "417bd89f",
+   "otisk": "fb746d4e",
+   "cs": "Vyberte kalendářovou službu, kterou používáte a se kterou chcete synchronizovat."
+  },
+  {
+   "id": "59cab969",
+   "otisk": "edf968e6",
+   "cs": "Maximální počet hráčů, které lze vybrat: %1."
+  },
+  {
+   "id": "b8cfcc45",
+   "otisk": "8372c386",
+   "cs": "Odeslat e-mailem"
+  },
+  {
+   "id": "ce463e1e",
+   "otisk": "38c71711",
+   "cs": "Odeslat přes [Zprávy]"
+  },
+  {
+   "id": "92dd3dfe",
+   "otisk": "7c4a6d3b",
+   "cs": "Chcete tuto událost odeslat přes [Zprávy]?"
+  },
+  {
+   "id": "20f16cb2",
+   "otisk": "ab9474ae",
+   "cs": "Podle nastavení služby"
+  },
+  {
+   "id": "70c28dd6",
+   "otisk": "ac89a6ac",
+   "cs": "Je nastaven formát, který není s tímto systémem kompatibilní. Pokud toto nastavení změníte, nebude možné znovu vybrat [Podle nastavení služby].\nChcete pokračovat?"
+  },
+  {
+   "id": "ed3441bf",
+   "otisk": "a9a2df40",
+   "cs": "Nastavení"
+  },
+  {
+   "id": "a56e09e5",
+   "otisk": "acd2ffdc",
+   "cs": "Sdílet na Twitteru"
+  },
+  {
+   "id": "3a77cd27",
+   "otisk": "1e8c713a",
+   "cs": "Historie společného hraní"
+  },
+  {
+   "id": "06cb03c2",
+   "otisk": "7f54510c",
+   "cs": "Nesynchronizovat"
+  },
+  {
+   "id": "40d2b66c",
+   "otisk": "4c01cf0e",
+   "cs": "Začátek"
+  },
+  {
+   "id": "186a7d01",
+   "otisk": "9fab3025",
+   "cs": "Odebírat"
+  },
+  {
+   "id": "68b4a2ce",
+   "otisk": "17021e86",
+   "cs": "N"
+  },
+  {
+   "id": "4cc230ae",
+   "otisk": "2ac649cd",
+   "cs": "ne"
+  },
+  {
+   "id": "fdc0e7a2",
+   "otisk": "1d968771",
+   "cs": "neděle"
+  },
+  {
+   "id": "738ee19e",
+   "otisk": "60bf1b5c",
+   "cs": "Synchronizovat s kalendářovými službami"
+  },
+  {
+   "id": "980d7763",
+   "otisk": "67043b39",
+   "cs": "Automaticky synchronizovat s kalendářovými službami"
+  },
+  {
+   "id": "c5ba0edd",
+   "otisk": "2e32764c",
+   "cs": "Synchronizace..."
+  },
+  {
+   "id": "ceb795d7",
+   "otisk": "f3c12e16",
+   "cs": "V této aplikaci můžete provádět následující akce:"
+  },
+  {
+   "id": "948ce822",
+   "otisk": "0d41e746",
+   "cs": "Tento systém"
+  },
+  {
+   "id": "34b17bcd",
+   "otisk": "58f5ba79",
+   "cs": "Č"
+  },
+  {
+   "id": "83b009f9",
+   "otisk": "7cf96b6c",
+   "cs": "čt"
+  },
+  {
+   "id": "84633c1b",
+   "otisk": "06aea879",
+   "cs": "čtvrtek"
+  },
+  {
+   "id": "6133e03f",
+   "otisk": "93a29d95",
+   "cs": "Název"
+  },
+  {
+   "id": "44660cec",
+   "otisk": "3a1a214e",
+   "cs": "Hráč"
+  },
+  {
+   "id": "d543f0bd",
+   "otisk": "58f5ba79",
+   "cs": "Ú"
+  },
+  {
+   "id": "d7ef7ef8",
+   "otisk": "6834f831",
+   "cs": "út"
+  },
+  {
+   "id": "35e1c118",
+   "otisk": "7c92b316",
+   "cs": "úterý"
+  },
+  {
+   "id": "a8e9dd36",
+   "otisk": "c9699c66",
+   "cs": "Zrušit odběr"
+  },
+  {
+   "id": "09d709e1",
+   "otisk": "34b450c3",
+   "cs": "Aktualizovat heslo"
+  },
+  {
+   "id": "4a10cc39",
+   "otisk": "3276fd9b",
+   "cs": "Uživatelské jméno"
+  },
+  {
+   "id": "a6d44f10",
+   "otisk": "6fcf6ebd",
+   "cs": "Před %1 min"
+  },
+  {
+   "id": "d01913cf",
+   "otisk": "10232525",
+   "cs": "%1 min předem"
+  },
+  {
+   "id": "632b6733",
+   "otisk": "75b3e91e",
+   "cs": "Čekejte prosím..."
+  },
+  {
+   "id": "945dcd19",
+   "otisk": "7ef834e2",
+   "cs": "S"
+  },
+  {
+   "id": "8bd53c62",
+   "otisk": "62437f33",
+   "cs": "st"
+  },
+  {
+   "id": "d0b4ae74",
+   "otisk": "f993ce67",
+   "cs": "středa"
+  },
+  {
+   "id": "a7498025",
+   "otisk": "a221a009",
+   "cs": "Týden"
+  },
+  {
+   "id": "99b1ad92",
+   "otisk": "382b2390",
+   "cs": "Začátek týdne"
+  },
+  {
+   "id": "5381b1c0",
+   "otisk": "f533f334",
+   "cs": "Týdně"
+  },
+  {
+   "id": "3c76701d",
+   "otisk": "1ff0d75f",
+   "cs": "Ročně"
+  },
+  {
+   "id": "18a9da04",
+   "otisk": "da714102",
+   "cs": "Ano"
+  },
+  {
+   "id": "a8136506",
+   "otisk": "fa7f37c9",
+   "cs": "Tuto aplikaci se nepodařilo autorizovat."
+  },
+  {
+   "id": "7fe9c006",
+   "otisk": "23562745",
+   "cs": "Přejít na web Google"
+  },
+  {
+   "id": "5391b51e",
+   "otisk": "c51bed3c",
+   "cs": "Klíčové slovo"
+  },
+  {
+   "id": "053b2488",
+   "otisk": "7f2ec519",
+   "cs": "Přihlásit se"
+  },
+  {
+   "id": "012623d5",
+   "otisk": "59e383fa",
+   "cs": "Přihlaste se na webu Google a tuto aplikaci autorizujte."
+  },
+  {
+   "id": "b7a09531",
+   "otisk": "77a9a5c2",
+   "cs": "Dnes"
+  }
+ ]
+}

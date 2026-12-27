@@ -1,0 +1,51 @@
+{
+ "file": "vsh/initialsetup/firstboot_plugin.rco",
+ "crc32": "f85f7012",
+ "strings": [
+  {
+   "id": "aa2c6d2a",
+   "otisk": "ac3a8b6e",
+   "cs": "Zpět"
+  },
+  {
+   "id": "170dd1cb",
+   "otisk": "4bcc4c99",
+   "cs": "Připojte bezdrátový ovladač kabelem USB a stiskněte tlačítko PS."
+  },
+  {
+   "id": "f7b83340",
+   "otisk": "4bcc4c99",
+   "cs": "Připojte bezdrátový ovladač kabelem USB a stiskněte tlačítko PS."
+  },
+  {
+   "id": "d5df5863",
+   "otisk": "a54d16d7",
+   "cs": "Obraz ze systému PlayStation®TV se zobrazí v orámované oblasti.\n\nUpravte oblast tak, aby odpovídala obrazovce televizoru."
+  },
+  {
+   "id": "b7f752b8",
+   "otisk": "017a0e4d",
+   "cs": "Potvrdit"
+  },
+  {
+   "id": "693724d1",
+   "otisk": "ce402398",
+   "cs": "Vyberte jazyk."
+  },
+  {
+   "id": "1efc6cbe",
+   "otisk": "c9a6113a",
+   "cs": "Další"
+  },
+  {
+   "id": "ebc1859b",
+   "otisk": "05efa810",
+   "cs": "Zmenšit"
+  },
+  {
+   "id": "496e7d63",
+   "otisk": "130b5efb",
+   "cs": "Zvětšit"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "file": "data/external/cdlg/remote_osk_dialog_plugin.rco",
+ "crc32": "07e31786",
+ "strings": [
+  {
+   "id": "6de30107",
+   "otisk": "c6433605",
+   "cs": "Hotovo"
+  },
+  {
+   "id": "f1017e2d",
+   "otisk": "31cd6905",
+   "cs": "Přejít"
+  },
+  {
+   "id": "5e72cab8",
+   "otisk": "aea80133",
+   "cs": "Hledat"
+  },
+  {
+   "id": "5b72c0d9",
+   "otisk": "b99af3d5",
+   "cs": "Tuto obrazovku můžete použít, když vás systém PS4™ vyzve k zadání textu."
+  }
+ ]
+}

@@ -1,0 +1,266 @@
+{
+ "file": "vsh/online_storage/online_storage_plugin.rco",
+ "crc32": "90acd231",
+ "strings": [
+  {
+   "id": "54340d36",
+   "otisk": "f37028d9",
+   "cs": "Automatické nahrávání uložených dat"
+  },
+  {
+   "id": "a71d3eed",
+   "otisk": "62bd22fd",
+   "cs": "Aktualizovaná uložená data se jednou denně automaticky nahrají do online úložiště. Pokud se při připojení systému k online úložišti používají nějaké aplikace, nemusí být nahrání možné.\nChcete-li tuto funkci používat, vyberte na domovské obrazovce [Nastavení] > [PlayStation™Network] > [Nastavení automatických aktualizací] a zapněte [Nahrávat uložená data do online úložiště]."
+  },
+  {
+   "id": "54749b26",
+   "otisk": "caf29e4d",
+   "cs": "Kvůli zapnutí [Automatické nahrávání uložených dat] pro tuto paměťovou kartu se uložená data nyní nahrají do online úložiště.\nChcete pokračovat?"
+  },
+  {
+   "id": "ae9cea4d",
+   "otisk": "fc0a6876",
+   "cs": "Chcete kopírování zrušit?"
+  },
+  {
+   "id": "eac623c8",
+   "otisk": "e774e8ed",
+   "cs": "Tento systém je připojen přes mobilní síť.\nK přenosu velkého obsahu doporučujeme použít Wi-Fi."
+  },
+  {
+   "id": "c4e4056a",
+   "otisk": "02e680ec",
+   "cs": "Chcete uložená data zkopírovat?"
+  },
+  {
+   "id": "fa5a0133",
+   "otisk": "f9e9c024",
+   "cs": "Vybrané položky obsahu se zkopírují do online úložiště."
+  },
+  {
+   "id": "1e07f787",
+   "otisk": "42670861",
+   "cs": "Vybrané položky obsahu se zkopírují do tohoto systému."
+  },
+  {
+   "id": "59731c98",
+   "otisk": "05e9ed1e",
+   "cs": "Kopírování..."
+  },
+  {
+   "id": "2f2ceec7",
+   "otisk": "3b0f7c0c",
+   "cs": "Stáhnout uložená data"
+  },
+  {
+   "id": "a3c8ea77",
+   "otisk": "a35eb0d1",
+   "cs": "Stáhnout"
+  },
+  {
+   "id": "18c0105a",
+   "otisk": "618582c0",
+   "cs": "Splňuje podmínky"
+  },
+  {
+   "id": "164188bf",
+   "otisk": "203eba6e",
+   "cs": "Baterie je téměř vybitá.\nPřed provedením této operace doporučujeme připojit napájecí adaptér a baterii nabít."
+  },
+  {
+   "id": "a56b2fdb",
+   "otisk": "ae8febc4",
+   "cs": "K online úložišti se nepodařilo připojit."
+  },
+  {
+   "id": "7db2ecab",
+   "otisk": "b826b372",
+   "cs": "Obsah se nepodařilo zkopírovat."
+  },
+  {
+   "id": "da61ca71",
+   "otisk": "88dea7c3",
+   "cs": "Následující obsah se nepodařilo zkopírovat."
+  },
+  {
+   "id": "9997ed01",
+   "otisk": "29781091",
+   "cs": "Některé položky obsahu se nepodařilo zkopírovat."
+  },
+  {
+   "id": "45cef25c",
+   "otisk": "1f104673",
+   "cs": "Není vložena žádná karta PS Vita."
+  },
+  {
+   "id": "e4f4362f",
+   "otisk": "ea6e2e27",
+   "cs": "V online úložišti není dost volného místa.\nJe potřeba ještě alespoň %1."
+  },
+  {
+   "id": "0f5f3ac8",
+   "otisk": "d469cf02",
+   "cs": "Kopírování nelze provést.\nPřekročil by se maximální počet položek obsahu, které lze uložit do online úložiště."
+  },
+  {
+   "id": "f022d7c1",
+   "otisk": "1a6a5bed",
+   "cs": "K provedení této operace musíte do systému vložit paměťovou kartu."
+  },
+  {
+   "id": "ec1a6bd0",
+   "otisk": "bee7cab9",
+   "cs": "[Automatické nahrávání uložených dat] se nepodařilo zapnout."
+  },
+  {
+   "id": "78b7633f",
+   "otisk": "f2521ba8",
+   "cs": "Můžete provést následující akce."
+  },
+  {
+   "id": "b6a0a693",
+   "otisk": "574e0cb0",
+   "cs": "Karta PS Vita"
+  },
+  {
+   "id": "667dd236",
+   "otisk": "b0eedda6",
+   "cs": "Tip"
+  },
+  {
+   "id": "534a58c1",
+   "otisk": "c3e5f309",
+   "cs": "Aplikace se používala."
+  },
+  {
+   "id": "eabb577a",
+   "otisk": "42b9c767",
+   "cs": "Nesplňuje podmínky"
+  },
+  {
+   "id": "ac750388",
+   "otisk": "67f2e0c0",
+   "cs": "Umístění"
+  },
+  {
+   "id": "e1cad422",
+   "otisk": "ebb62370",
+   "cs": "Paměťová karta"
+  },
+  {
+   "id": "3babf33c",
+   "otisk": "b4953a63",
+   "cs": "Na paměťové kartě není dost volného místa.\nJe potřeba ještě alespoň %1."
+  },
+  {
+   "id": "1f2827c8",
+   "otisk": "19f4c437",
+   "cs": "Zbývá %1 min"
+  },
+  {
+   "id": "98f0a155",
+   "otisk": "eb226698",
+   "cs": "Aplikace pro tato uložená data není nainstalována nebo není vložena karta PS Vita s touto aplikací."
+  },
+  {
+   "id": "d468ff24",
+   "otisk": "389eb681",
+   "cs": "Karta PS Vita s touto aplikací není vložena."
+  },
+  {
+   "id": "7dc5822f",
+   "otisk": "d0841f83",
+   "cs": "Online úložiště"
+  },
+  {
+   "id": "be40b4e8",
+   "otisk": "6a1099d2",
+   "cs": "Chcete uložená data přepsat?"
+  },
+  {
+   "id": "a73dd8a2",
+   "otisk": "225ab430",
+   "cs": "Uložená data v tomto systému mohou být poškozena.\nChcete je přepsat těmito uloženými daty?"
+  },
+  {
+   "id": "fb153c13",
+   "otisk": "7f5d533d",
+   "cs": "K provedení této operace se aplikace ukončí.\nChcete pokračovat?"
+  },
+  {
+   "id": "75bc4d56",
+   "otisk": "b5a34499",
+   "cs": "Systém PS Vita"
+  },
+  {
+   "id": "7a7a76a2",
+   "otisk": "0afbacc1",
+   "cs": "Systém PS TV"
+  },
+  {
+   "id": "aa1e51b1",
+   "otisk": "a890d75e",
+   "cs": "Odtud máte snadný přístup k online úložišti. Funkce online úložiště je k dispozici výhradně členům PlayStation®Plus."
+  },
+  {
+   "id": "707820d3",
+   "otisk": "46a26e6d",
+   "cs": "Kopírování těchto uložených dat je zakázáno."
+  },
+  {
+   "id": "939814fa",
+   "otisk": "7850a682",
+   "cs": "Uložená data patří jinému hráči."
+  },
+  {
+   "id": "ab1b87a7",
+   "otisk": "c8f61088",
+   "cs": "Tato uložená data používají následující aplikace. Pokud je zkopírujete, uložená data těchto aplikací se přepíší."
+  },
+  {
+   "id": "95954687",
+   "otisk": "ba0fbc91",
+   "cs": "Zbývá %1 s"
+  },
+  {
+   "id": "29c686ec",
+   "otisk": "6c4d1020",
+   "cs": "Velikost"
+  },
+  {
+   "id": "2ca92b34",
+   "otisk": "5c2c3e4f",
+   "cs": "K jednorázovému přenosu položek obsahu o celkové velikosti %1 nebo více je nutné připojení Wi-Fi."
+  },
+  {
+   "id": "d9856323",
+   "otisk": "fbad8e85",
+   "cs": "Získávání trofejí"
+  },
+  {
+   "id": "3aea820a",
+   "otisk": "c296790b",
+   "cs": "Zapnout [Automatické nahrávání uložených dat]"
+  },
+  {
+   "id": "bcd53a45",
+   "otisk": "0b793740",
+   "cs": "Aktualizováno"
+  },
+  {
+   "id": "9bba9e94",
+   "otisk": "a9d66cbe",
+   "cs": "Nahrát"
+  },
+  {
+   "id": "156dd93a",
+   "otisk": "51c73f6b",
+   "cs": "Nahrát uložená data"
+  },
+  {
+   "id": "93cb7d8b",
+   "otisk": "0965bc0f",
+   "cs": "Nahráno"
+  }
+ ]
+}

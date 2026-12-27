@@ -1,0 +1,111 @@
+{
+ "file": "app/NPXS10026/account_bind_plugin.rco",
+ "crc32": "1d2332b6",
+ "strings": [
+  {
+   "id": "6c83b943",
+   "otisk": "3693e0b2",
+   "cs": "V systému PS3™ jste do sítě PlayStation™Network přihlášeni následujícím účtem."
+  },
+  {
+   "id": "e7d5442e",
+   "otisk": "52d44308",
+   "cs": "S tímto systémem je propojen následující účet."
+  },
+  {
+   "id": "5f75ff0d",
+   "otisk": "5838b004",
+   "cs": "Chcete-li tento účet propojit, musíte se jím nejprve přihlásit do sítě PlayStation™Network ze systému PS3™, počítače nebo jiného zařízení.\n\nNa počítači se můžete přihlásit na následujícím webu."
+  },
+  {
+   "id": "599658e5",
+   "otisk": "e1870226",
+   "cs": "Připojte počítač k internetu."
+  },
+  {
+   "id": "7bdf597d",
+   "otisk": "085f9146",
+   "cs": "(e-mailová adresa)"
+  },
+  {
+   "id": "dd71d45a",
+   "otisk": "f4958a2e",
+   "cs": "Zadejte údaje účtu Sony Entertainment Network, který chcete s tímto systémem propojit."
+  },
+  {
+   "id": "f3b1acfe",
+   "otisk": "f0ef22bd",
+   "cs": "Přístup připojeného zařízení do sítě PlayStation™Network byl zakázán nebo dočasně pozastaven."
+  },
+  {
+   "id": "079bb341",
+   "otisk": "2964524e",
+   "cs": "Se svým účtem nemůžete síť PlayStation™Network používat.\nPodrobnosti najdete na počítači na následujícím webu.\nhttp://account.sonyentertainmentnetwork.com/psn"
+  },
+  {
+   "id": "7398fc27",
+   "otisk": "cb05d384",
+   "cs": "Heslo není správné."
+  },
+  {
+   "id": "ff7b885b",
+   "otisk": "5e088d0a",
+   "cs": "Propojit tento účet"
+  },
+  {
+   "id": "6d436732",
+   "otisk": "7edb43cd",
+   "cs": "Propojte tento účet s tímto systémem."
+  },
+  {
+   "id": "30f128d7",
+   "otisk": "edddc1cf",
+   "cs": "K používání této aplikace musíte s tímto systémem propojit účet Sony Entertainment Network.\nV systému PS3™ se přihlaste do sítě PlayStation™Network účtem, který chcete propojit."
+  },
+  {
+   "id": "0a34576c",
+   "otisk": "71aaa54e",
+   "cs": "K používání této aplikace musíte mít účet Sony Entertainment Network.\nChcete-li pokračovat, zaregistrujte se v systému PS3™ do sítě PlayStation™Network."
+  },
+  {
+   "id": "7c5f3473",
+   "otisk": "58d7efc5",
+   "cs": "S tímto systémem musíte propojit svůj účet Sony Entertainment Network.\nPokud již účet máte, propojte ho se systémem na další obrazovce.\nPokud účet nemáte, vytvořte si ho na počítači na následujícím webu a poté přejděte na další obrazovku."
+  },
+  {
+   "id": "a1c23453",
+   "otisk": "1d1eac4f",
+   "cs": "Zaregistrujte se do sítě PlayStation™Network."
+  },
+  {
+   "id": "c9a65752",
+   "otisk": "490411d9",
+   "cs": "V systému PS3™ se přihlaste do sítě PlayStation™Network."
+  },
+  {
+   "id": "c6da8e3c",
+   "otisk": "b3958150",
+   "cs": "V systému PS3™ se přihlaste do sítě PlayStation™Network tímto účtem."
+  },
+  {
+   "id": "fc667251",
+   "otisk": "968ab55e",
+   "cs": "V systému PS3™ jste byli odhlášeni ze sítě PlayStation™Network."
+  },
+  {
+   "id": "c1c0718b",
+   "otisk": "26eef641",
+   "cs": "Přihlašovací ID"
+  },
+  {
+   "id": "086b25d1",
+   "otisk": "f2f8fa2e",
+   "cs": "Používat"
+  },
+  {
+   "id": "abbb5d05",
+   "otisk": "a42cc2a3",
+   "cs": "Chcete tento účet v tomto systému používat?"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "file": "data/external/cdlg/signin_plugin.rco",
+ "crc32": "91f0c02d",
+ "strings": [
+  {
+   "id": "d2344581",
+   "otisk": "c3a92ef7",
+   "cs": "Aktivity jsou záznamy o tom, co jste dělali na produktech PlayStation® (například dokončené úrovně her, získané trofeje a zakoupené produkty)."
+  },
+  {
+   "id": "f040449e",
+   "otisk": "a7f4a6c7",
+   "cs": "Kdokoli"
+  },
+  {
+   "id": "aee0b551",
+   "otisk": "a1e30278",
+   "cs": "Nikdo"
+  },
+  {
+   "id": "7bdf597d",
+   "otisk": "085f9146",
+   "cs": "(e-mailová adresa)"
+  },
+  {
+   "id": "e788934e",
+   "otisk": "aaeafd7f",
+   "cs": "Pro přihlášení musíte nastavit, jak široce chcete své informace sdílet."
+  },
+  {
+   "id": "48e362b4",
+   "otisk": "41e72e94",
+   "cs": "Přátelé přátel"
+  },
+  {
+   "id": "73f2af03",
+   "otisk": "c2b0ef20",
+   "cs": "Pouze přátelé"
+  },
+  {
+   "id": "decc99d2",
+   "otisk": "53907b0e",
+   "cs": "Nastavení soukromí"
+  },
+  {
+   "id": "e2847e60",
+   "otisk": "b02794a8",
+   "cs": "Zadat přihlašovací údaje"
+  },
+  {
+   "id": "42d4ad0e",
+   "otisk": "1f4bf8db",
+   "cs": "Sdílet aktivity"
+  },
+  {
+   "id": "8bd5c915",
+   "otisk": "dccabacb",
+   "cs": "Sdílet seznam přátel"
+  },
+  {
+   "id": "c1c0718b",
+   "otisk": "26eef641",
+   "cs": "Přihlašovací ID"
+  },
+  {
+   "id": "8c0eb764",
+   "otisk": "c5b450c7",
+   "cs": "Přihlásit se do PlayStation™Network"
+  }
+ ]
+}

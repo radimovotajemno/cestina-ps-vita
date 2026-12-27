@@ -1,0 +1,261 @@
+{
+ "file": "vsh/shell/impose_plugin.rco",
+ "crc32": "03a82757",
+ "strings": [
+  {
+   "id": "473041e3",
+   "otisk": "bf517611",
+   "cs": "Povolit vlastní přiřazení tlačítek"
+  },
+  {
+   "id": "c6a58d88",
+   "otisk": "40e56dac",
+   "cs": "Invertovat barvy"
+  },
+  {
+   "id": "b2f3fee8",
+   "otisk": "ceabc35b",
+   "cs": "Usnadnění"
+  },
+  {
+   "id": "82fd3444",
+   "otisk": "d82e769e",
+   "cs": "Režim Letadlo"
+  },
+  {
+   "id": "417ea976",
+   "otisk": "06163d45",
+   "cs": "Karta PS Vita byla vyjmuta. Aplikace se ukončí.\nPokud kartu PS Vita vyjmete během používání aplikace, která je na ní uložena, mohou se data této aplikace poškodit."
+  },
+  {
+   "id": "722bab78",
+   "otisk": "497eb154",
+   "cs": "Jas"
+  },
+  {
+   "id": "d8319f09",
+   "otisk": "0ef498a1",
+   "cs": "Funkce Bluetooth®"
+  },
+  {
+   "id": "a17ca3e1",
+   "otisk": "56283ad2",
+   "cs": "Dnešní dobu, po kterou může vaše dítě v tomto systému hrát, můžete prodloužit."
+  },
+  {
+   "id": "9a2f4f6a",
+   "otisk": "16192bfa",
+   "cs": "Upřednostnit zvuk chatu aplikace [Party]"
+  },
+  {
+   "id": "00ced91e",
+   "otisk": "82d8d0de",
+   "cs": "Pokud toto nastavení zapnete, bude zvuk chatu ve hrách vypnutý, když používáte chat v určitých aplikacích, například [Party]."
+  },
+  {
+   "id": "3c69b862",
+   "otisk": "9262af1a",
+   "cs": "Číslo ovladače"
+  },
+  {
+   "id": "ee5452ba",
+   "otisk": "3f68752f",
+   "cs": "Vypnout mikrofon"
+  },
+  {
+   "id": "80d7c033",
+   "otisk": "8a28ed0e",
+   "cs": "Povolit vibrace"
+  },
+  {
+   "id": "b7f752b8",
+   "otisk": "017a0e4d",
+   "cs": "Potvrdit"
+  },
+  {
+   "id": "2f35efb3",
+   "otisk": "6119d602",
+   "cs": "Došlo k chybě.\nTento systém se vypne."
+  },
+  {
+   "id": "8f4b12ce",
+   "otisk": "7fd6ac2f",
+   "cs": "K přehrávání skladeb musíte ukončit aplikaci [Party]."
+  },
+  {
+   "id": "e5ea6cfc",
+   "otisk": "a93b9589",
+   "cs": "Do [%1] nelze uložit další položky obsahu."
+  },
+  {
+   "id": "ba629e30",
+   "otisk": "03470d9c",
+   "cs": "Snímek této obrazovky nelze pořídit."
+  },
+  {
+   "id": "4fd0c3a8",
+   "otisk": "1321a79a",
+   "cs": "K provedení této operace se zavře klávesnice na obrazovce.\nChcete pokračovat?"
+  },
+  {
+   "id": "33fce3f2",
+   "otisk": "0fbc5ea9",
+   "cs": "Hlavní hlasitost"
+  },
+  {
+   "id": "e2a2ddcc",
+   "otisk": "215cc311",
+   "cs": "Na paměťové kartě není dost volného místa."
+  },
+  {
+   "id": "12c27feb",
+   "otisk": "08fff528",
+   "cs": "K použití paměťové karty musíte tento systém restartovat.\nNeuložený postup v aplikaci bude ztracen.\nChcete systém restartovat nyní?"
+  },
+  {
+   "id": "b2d21358",
+   "otisk": "625352dd",
+   "cs": "Paměťová karta byla vyjmuta.\nNevyjímejte paměťovou kartu, když se systém používá. Mohlo by dojít k poškození dat.\n\nTento systém se restartuje."
+  },
+  {
+   "id": "7c3576e5",
+   "otisk": "a2e79a93",
+   "cs": "Mobilní síť"
+  },
+  {
+   "id": "86d7a92c",
+   "otisk": "128a79f4",
+   "cs": "Přesunout"
+  },
+  {
+   "id": "0b40173f",
+   "otisk": "95f50b64",
+   "cs": "Hudba"
+  },
+  {
+   "id": "5d9993a2",
+   "otisk": "491f58a3",
+   "cs": "Síť"
+  },
+  {
+   "id": "4805a290",
+   "otisk": "3f50cebf",
+   "cs": "Síťové funkce této aplikace jsou dočasně nedostupné."
+  },
+  {
+   "id": "2a7ea71c",
+   "otisk": "9168b00c",
+   "cs": "Nejsou zde žádné skladby."
+  },
+  {
+   "id": "e6d0bf6e",
+   "otisk": "323fe7cd",
+   "cs": "V této aplikaci můžete omezit dobu, po kterou může vaše dítě hrát, a funkce, které může v tomto systému používat."
+  },
+  {
+   "id": "8e1028d4",
+   "otisk": "c8896a2f",
+   "cs": "Změnit pro dnešek"
+  },
+  {
+   "id": "93777e84",
+   "otisk": "bd3d96b2",
+   "cs": "Fotky"
+  },
+  {
+   "id": "7f70126c",
+   "otisk": "08604ba9",
+   "cs": "Dnes už nemůžete hrát."
+  },
+  {
+   "id": "3c9c49a1",
+   "otisk": "cbe8b79a",
+   "cs": "Dnes nemůžete hrát."
+  },
+  {
+   "id": "c75a2636",
+   "otisk": "7944c57a",
+   "cs": "Napájení"
+  },
+  {
+   "id": "fa617a89",
+   "otisk": "8ded0c2d",
+   "cs": "Vypnout"
+  },
+  {
+   "id": "299d43c4",
+   "otisk": "9635f6f1",
+   "cs": "Zadní dotyková plocha"
+  },
+  {
+   "id": "142ec76a",
+   "otisk": "239250db",
+   "cs": "Zbývající doba hraní pro dnešek"
+  },
+  {
+   "id": "626b14ca",
+   "otisk": "7cce92c6",
+   "cs": "Ukládání...\nČekejte prosím."
+  },
+  {
+   "id": "9e9a4434",
+   "otisk": "b1ef3c93",
+   "cs": "K pořízení snímku obrazovky je potřeba paměťová karta."
+  },
+  {
+   "id": "ed3441bf",
+   "otisk": "a9a2df40",
+   "cs": "Nastavení"
+  },
+  {
+   "id": "a11603d2",
+   "otisk": "e167ac2f",
+   "cs": "Skladba byla pozastavena."
+  },
+  {
+   "id": "6186ab04",
+   "otisk": "f76cd1b2",
+   "cs": "Pohotovostní režim"
+  },
+  {
+   "id": "1cfa3eca",
+   "otisk": "37d0f74f",
+   "cs": "Můžete hrát ještě %1 min."
+  },
+  {
+   "id": "81bcb60a",
+   "otisk": "75087a6e",
+   "cs": "Funkce [AVLS] byla zapnuta."
+  },
+  {
+   "id": "fddead09",
+   "otisk": "ee0af786",
+   "cs": "Pro rodiče nebo zákonného zástupce:"
+  },
+  {
+   "id": "641e7e4e",
+   "otisk": "5122879c",
+   "cs": "Dotyková obrazovka"
+  },
+  {
+   "id": "efe71a68",
+   "otisk": "dd1eb9ec",
+   "cs": "Obojí"
+  },
+  {
+   "id": "b8a55b5e",
+   "otisk": "7ff7f63d",
+   "cs": "Neznámé"
+  },
+  {
+   "id": "2899f7be",
+   "otisk": "bf3f6c82",
+   "cs": "Ve hrách používat dotykový ukazatel"
+  },
+  {
+   "id": "269d7709",
+   "otisk": "e4df13b6",
+   "cs": "Při hraní softwaru ve formátu PlayStation®Vita a PlayStation®Mobile můžete dotykové ovládání simulovat bezdrátovým ovladačem."
+  }
+ ]
+}

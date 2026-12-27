@@ -1,0 +1,186 @@
+{
+ "file": "app/NPXS10006/friend_plugin.rco",
+ "crc32": "a79d8389",
+ "strings": [
+  {
+   "id": "3c990e33",
+   "otisk": "9be24155",
+   "cs": "Přijmout"
+  },
+  {
+   "id": "39316037",
+   "otisk": "106a75f7",
+   "cs": "Zadejte uživatelské jméno.\nPři používání funkcí, jako jsou síťové hry, se může zobrazovat na jiných zařízeních."
+  },
+  {
+   "id": "c00ed735",
+   "otisk": "267c4b9d",
+   "cs": "Zablokovaní hráči"
+  },
+  {
+   "id": "be813654",
+   "otisk": "9e3604cd",
+   "cs": "Změnit uživatelské jméno"
+  },
+  {
+   "id": "d1fda0f5",
+   "otisk": "d8142209",
+   "cs": "Rozhodnout později"
+  },
+  {
+   "id": "72c78a9e",
+   "otisk": "07935312",
+   "cs": "Odstranit všechny přijaté žádosti o přátelství"
+  },
+  {
+   "id": "b1ea63c2",
+   "otisk": "1f4ad0d0",
+   "cs": "Všechny přijaté žádosti o přátelství budou odstraněny."
+  },
+  {
+   "id": "edc14d3b",
+   "otisk": "7e4975c5",
+   "cs": "Odstranit žádost"
+  },
+  {
+   "id": "5bd2476a",
+   "otisk": "f52c17c4",
+   "cs": "Přítele se nepodařilo přidat."
+  },
+  {
+   "id": "f7b36199",
+   "otisk": "87bc6aa9",
+   "cs": "K použití této aplikace se musíte přihlásit do sítě PlayStation™Network."
+  },
+  {
+   "id": "381d49b7",
+   "otisk": "1decff32",
+   "cs": "Některé žádosti o přátelství se nepodařilo odstranit."
+  },
+  {
+   "id": "f30d6ae0",
+   "otisk": "d98caccd",
+   "cs": "Tato žádost o přátelství již byla zrušena."
+  },
+  {
+   "id": "42e7def4",
+   "otisk": "6293ad9a",
+   "cs": "Další přátele již nelze přidat."
+  },
+  {
+   "id": "09481e25",
+   "otisk": "50ad0b58",
+   "cs": "Tohoto hráče již máte v přátelích."
+  },
+  {
+   "id": "16b2ab72",
+   "otisk": "efc419e5",
+   "cs": "Vyhledejte hráče v síti PlayStation™Network a zobrazte si jeho profil nebo mu pošlete žádost o přátelství."
+  },
+  {
+   "id": "70d869b7",
+   "otisk": "12bf2395",
+   "cs": "Žádosti o přátelství"
+  },
+  {
+   "id": "ea8cf14c",
+   "otisk": "808e188c",
+   "cs": "Přátelé"
+  },
+  {
+   "id": "3a9e0b1c",
+   "otisk": "d45d09ac",
+   "cs": "Když si přidáte přátele, můžete hrát s hráči odkudkoli. Přátelé si také mohou posílat zprávy a porovnávat trofeje.\nChcete-li funkci přátel používat, zaregistrujte se do sítě PlayStation™Network."
+  },
+  {
+   "id": "b43a8290",
+   "otisk": "296abd14",
+   "cs": "Když si přidáte přátele, můžete hrát s hráči odkudkoli. Přátelé si také mohou posílat zprávy a porovnávat trofeje."
+  },
+  {
+   "id": "a1752b6e",
+   "otisk": "e1353ff1",
+   "cs": "Online ID se nepodařilo najít."
+  },
+  {
+   "id": "53269e99",
+   "otisk": "26df44e2",
+   "cs": "Nejsou zde žádní hráči."
+  },
+  {
+   "id": "d7876881",
+   "otisk": "0ab8b534",
+   "cs": "Nebyli nalezeni žádní hráči."
+  },
+  {
+   "id": "d270fca1",
+   "otisk": "63f9d4f7",
+   "cs": "Poznámka:"
+  },
+  {
+   "id": "e38abdc6",
+   "otisk": "c51f2f40",
+   "cs": "Zadejte 3 až 16 znaků."
+  },
+  {
+   "id": "f95c5e43",
+   "otisk": "b3b7b591",
+   "cs": "Můžete použít písmena, číslice, spojovníky (-) a podtržítka (_)."
+  },
+  {
+   "id": "780f5c22",
+   "otisk": "3ece3906",
+   "cs": "První znak musí být písmeno."
+  },
+  {
+   "id": "113fd435",
+   "otisk": "763773e6",
+   "cs": "Online stav"
+  },
+  {
+   "id": "113068c8",
+   "otisk": "7de7d981",
+   "cs": "Otevřít"
+  },
+  {
+   "id": "3504056f",
+   "otisk": "4443879a",
+   "cs": "Přijato"
+  },
+  {
+   "id": "61e9a49c",
+   "otisk": "5d30523f",
+   "cs": "Zadejte online ID znovu tak, aby splňovalo následující podmínky:"
+  },
+  {
+   "id": "9f2198f8",
+   "otisk": "325130ab",
+   "cs": "Zadejte uživatelské jméno znovu tak, aby splňovalo následující podmínky:"
+  },
+  {
+   "id": "5e72cab8",
+   "otisk": "aea80133",
+   "cs": "Hledat"
+  },
+  {
+   "id": "1c52b0f2",
+   "otisk": "18aac431",
+   "cs": "Odesláno"
+  },
+  {
+   "id": "566822be",
+   "otisk": "7f2ec519",
+   "cs": "Přihlásit se"
+  },
+  {
+   "id": "12133a03",
+   "otisk": "2ddcd0aa",
+   "cs": "Čeká se na odpověď přítele."
+  },
+  {
+   "id": "b307063f",
+   "otisk": "57b6c3f7",
+   "cs": "S poznámkou"
+  }
+ ]
+}

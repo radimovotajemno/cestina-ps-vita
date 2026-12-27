@@ -1,0 +1,301 @@
+{
+ "file": "app/NPXS10094/kids_app_plugin.rco",
+ "crc32": "e9585dae",
+ "strings": [
+  {
+   "id": "d9934f0c",
+   "otisk": "3439f5e9",
+   "cs": "O síti PlayStation™Network"
+  },
+  {
+   "id": "93bf7876",
+   "otisk": "c23820b2",
+   "cs": "PlayStation™Network je online služba, se kterou z produktů PlayStation® získáte víc.\n\nKdyž si vytvoříte účet Sony Entertainment Network a přihlásíte se do sítě PlayStation™Network, můžete jako držitel účtu:"
+  },
+  {
+   "id": "4184c1b6",
+   "otisk": "12adaccb",
+   "cs": "Chatovat a vyměňovat si zprávy s ostatními hráči"
+  },
+  {
+   "id": "b0edc2cf",
+   "otisk": "8f912bb8",
+   "cs": "Navazovat přátelství s ostatními hráči"
+  },
+  {
+   "id": "3f6d80b4",
+   "otisk": "db5281bb",
+   "cs": "Hrát online hry"
+  },
+  {
+   "id": "05716c91",
+   "otisk": "090bc9db",
+   "cs": "Nakupovat v PlayStation®Store"
+  },
+  {
+   "id": "9bf6078b",
+   "otisk": "e6da9800",
+   "cs": "Účtu svého dítěte (podřízenému účtu) můžete nastavit měsíční limit útraty a omezit používání chatu."
+  },
+  {
+   "id": "948b73a1",
+   "otisk": "e40c0357",
+   "cs": "Hodnocení a rodičovská kontrola"
+  },
+  {
+   "id": "165fc81e",
+   "otisk": "f966e2d4",
+   "cs": "Úroveň %1: věk od %2 let"
+  },
+  {
+   "id": "e2c12b9a",
+   "otisk": "aeb37d51",
+   "cs": "Zobrazený věk je jen orientační. Nastavte úroveň, která je pro vaše dítě vhodná."
+  },
+  {
+   "id": "aa2c6d2a",
+   "otisk": "ac3a8b6e",
+   "cs": "Zpět"
+  },
+  {
+   "id": "92b38d91",
+   "otisk": "c6fd0d70",
+   "cs": "Tato aplikace slouží k prohlížení webových stránek."
+  },
+  {
+   "id": "fac97f49",
+   "otisk": "799d66a5",
+   "cs": "Dnešní dobu, po kterou může vaše dítě v tomto systému hrát, můžete prodloužit nebo zkrátit."
+  },
+  {
+   "id": "dc0179bc",
+   "otisk": "615d267f",
+   "cs": "Změnit přístupový kód"
+  },
+  {
+   "id": "d9c87bdd",
+   "otisk": "974c8107",
+   "cs": "Aby se změny nastavení projevily, systém ukončí všechny spuštěné aplikace.\nChcete pokračovat?"
+  },
+  {
+   "id": "34f82ba2",
+   "otisk": "7814ffb7",
+   "cs": "Neomezovat"
+  },
+  {
+   "id": "fbfd1826",
+   "otisk": "c7f23eb3",
+   "cs": "Tato aplikace slouží k prohlížení, posílání a přijímání e-mailů pomocí vašeho e-mailového účtu."
+  },
+  {
+   "id": "8406d364",
+   "otisk": "599860e2",
+   "cs": "Funkce"
+  },
+  {
+   "id": "8feebd4b",
+   "otisk": "2655a14a",
+   "cs": "Omezit podle dne"
+  },
+  {
+   "id": "098c1f35",
+   "otisk": "29e0479c",
+   "cs": "pátek"
+  },
+  {
+   "id": "4e6b06e0",
+   "otisk": "64c3f2f8",
+   "cs": "Hry"
+  },
+  {
+   "id": "667dd236",
+   "otisk": "b0eedda6",
+   "cs": "Tip"
+  },
+  {
+   "id": "fd061fe2",
+   "otisk": "cf78630e",
+   "cs": "Hodiny"
+  },
+  {
+   "id": "3c165504",
+   "otisk": "9109e00f",
+   "cs": "Úroveň %1"
+  },
+  {
+   "id": "4aeaf53b",
+   "otisk": "e1013392",
+   "cs": "Na obrazovku LiveArea™ se vrátíte stisknutím tlačítka PS."
+  },
+  {
+   "id": "403afc51",
+   "otisk": "eb4b88e0",
+   "cs": "Údaje o poloze"
+  },
+  {
+   "id": "1bac334b",
+   "otisk": "85aa40c0",
+   "cs": "Minuty"
+  },
+  {
+   "id": "00ea626a",
+   "otisk": "575375a5",
+   "cs": "pondělí"
+  },
+  {
+   "id": "3d5e5125",
+   "otisk": "fc4343ca",
+   "cs": "Vypnuto"
+  },
+  {
+   "id": "39caf7b7",
+   "otisk": "0198a116",
+   "cs": "Denně nejvýše %1"
+  },
+  {
+   "id": "672aaf09",
+   "otisk": "17355e78",
+   "cs": "Rodičovská kontrola"
+  },
+  {
+   "id": "32400ccc",
+   "otisk": "532fdf85",
+   "cs": "Blokováno"
+  },
+  {
+   "id": "029d5e3f",
+   "otisk": "07035105",
+   "cs": "Omezte používání funkcí tohoto systému."
+  },
+  {
+   "id": "d096dc8a",
+   "otisk": "9faba6c6",
+   "cs": "Lze hrát hry s následujícím hodnocením."
+  },
+  {
+   "id": "d2b0c909",
+   "otisk": "9bc56537",
+   "cs": "Omezte používání her a videí podle následující úrovně."
+  },
+  {
+   "id": "e6d0bf6e",
+   "otisk": "323fe7cd",
+   "cs": "V této aplikaci můžete omezit dobu, po kterou může vaše dítě hrát, a funkce, které může v tomto systému používat."
+  },
+  {
+   "id": "d043b4a2",
+   "otisk": "b35972e5",
+   "cs": "Údaje o poloze se získávají z GPS, přístupových bodů Wi-Fi a základnových stanic mobilní sítě a některé aplikace je používají různými způsoby. Pokud použití údajů o poloze nezablokujete, mohou ostatní zjistit, kde se vaše dítě nachází."
+  },
+  {
+   "id": "bc0b7fc3",
+   "otisk": "08d03098",
+   "cs": "Údaje o poloze se získávají z přístupových bodů Wi-Fi a některé aplikace je používají různými způsoby. Pokud použití údajů o poloze nezablokujete, mohou ostatní zjistit, kde se vaše dítě nachází."
+  },
+  {
+   "id": "803d03b1",
+   "otisk": "2b652e20",
+   "cs": "Neblokováno"
+  },
+  {
+   "id": "b6d777dc",
+   "otisk": "b8d83275",
+   "cs": "Neomezeno"
+  },
+  {
+   "id": "0e688ea2",
+   "otisk": "8c04e583",
+   "cs": "Částečně blokováno"
+  },
+  {
+   "id": "012fe234",
+   "otisk": "7c6a19bc",
+   "cs": "Omezte dobu, po kterou lze v tomto systému hrát."
+  },
+  {
+   "id": "d65b305d",
+   "otisk": "730c8c7f",
+   "cs": "Omezeno podle dne"
+  },
+  {
+   "id": "8e1028d4",
+   "otisk": "c8896a2f",
+   "cs": "Změnit pro dnešek"
+  },
+  {
+   "id": "c2bfde31",
+   "otisk": "7ad5cac1",
+   "cs": "Dnešní dobu, po kterou může vaše dítě v tomto systému hrát, můžete prodloužit nebo zkrátit. Toto nastavení platí do půlnoci."
+  },
+  {
+   "id": "6c2be848",
+   "otisk": "1c9f4d2b",
+   "cs": "* Můžete si předplatit bezpečnostní službu, která vašemu dítěti zabrání v přístupu na škodlivé weby."
+  },
+  {
+   "id": "d13e80e5",
+   "otisk": "88c63ec7",
+   "cs": "Doba hraní"
+  },
+  {
+   "id": "fd88a493",
+   "otisk": "f263dc5c",
+   "cs": "* Do doby hraní se nezapočítává používání této aplikace ani aktualizace systémového softwaru."
+  },
+  {
+   "id": "e7040418",
+   "otisk": "c17eb16b",
+   "cs": "Tato aplikace slouží k online nákupu obsahu, například her a videí. Zdarma lze stahovat také herní dema a propagační videa."
+  },
+  {
+   "id": "a26c4f37",
+   "otisk": "46c5776f",
+   "cs": "Zbývající doba"
+  },
+  {
+   "id": "142ec76a",
+   "otisk": "239250db",
+   "cs": "Zbývající doba hraní pro dnešek"
+  },
+  {
+   "id": "5b99501d",
+   "otisk": "44be27b2",
+   "cs": "Omezit celkovou denní dobu"
+  },
+  {
+   "id": "60cfe6fe",
+   "otisk": "5c244aa0",
+   "cs": "sobota"
+  },
+  {
+   "id": "fdc0e7a2",
+   "otisk": "1d968771",
+   "cs": "neděle"
+  },
+  {
+   "id": "84633c1b",
+   "otisk": "06aea879",
+   "cs": "čtvrtek"
+  },
+  {
+   "id": "fddead09",
+   "otisk": "ee0af786",
+   "cs": "Pro rodiče nebo zákonného zástupce:"
+  },
+  {
+   "id": "35e1c118",
+   "otisk": "7c92b316",
+   "cs": "úterý"
+  },
+  {
+   "id": "c2af073c",
+   "otisk": "4d10aab2",
+   "cs": "Uživatelská příručka"
+  },
+  {
+   "id": "d0b4ae74",
+   "otisk": "f993ce67",
+   "cs": "středa"
+  }
+ ]
+}

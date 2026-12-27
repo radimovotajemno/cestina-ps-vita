@@ -1,0 +1,731 @@
+{
+ "file": "app/NPXS10004/photocam_plugin.rco",
+ "crc32": "44fd690b",
+ "strings": [
+  {
+   "id": "6d110058",
+   "otisk": "5cc06d84",
+   "cs": "Vše"
+  },
+  {
+   "id": "5f8f2e48",
+   "otisk": "7940b717",
+   "cs": "Aplikace"
+  },
+  {
+   "id": "393cd625",
+   "otisk": "81beb2b6",
+   "cs": "Pokud změníte připojené zařízení, nedokončené kopírování se zruší.\nChcete pokračovat?"
+  },
+  {
+   "id": "ffc637fd",
+   "otisk": "013054c9",
+   "cs": "Nyní nelze kopírovat na pozadí."
+  },
+  {
+   "id": "19c3f1ee",
+   "otisk": "e5fc59ba",
+   "cs": "Soubory, které se zdají být stejné, se nezkopírují."
+  },
+  {
+   "id": "f0472529",
+   "otisk": "1a70823f",
+   "cs": "Kopírování proběhne na pozadí."
+  },
+  {
+   "id": "30272b9d",
+   "otisk": "496add2e",
+   "cs": "Podle měsíce"
+  },
+  {
+   "id": "57259912",
+   "otisk": "2577bb44",
+   "cs": "Fotoaparát"
+  },
+  {
+   "id": "98955b30",
+   "otisk": "0b947ad8",
+   "cs": "Obrázky z fotoaparátu"
+  },
+  {
+   "id": "ae9cea4d",
+   "otisk": "fc0a6876",
+   "cs": "Chcete kopírování zrušit?"
+  },
+  {
+   "id": "856d442c",
+   "otisk": "82381e0f",
+   "cs": "Chcete odstraňování zrušit?"
+  },
+  {
+   "id": "9b944c9a",
+   "otisk": "48555193",
+   "cs": "Změnit zařízení"
+  },
+  {
+   "id": "c42e7497",
+   "otisk": "5cc2ea7b",
+   "cs": "Změnit"
+  },
+  {
+   "id": "47611287",
+   "otisk": "97fb760d",
+   "cs": "Vymazat vše"
+  },
+  {
+   "id": "0d380d52",
+   "otisk": "d684b4b0",
+   "cs": "Musíte se připojit k systému PS3™ nebo počítači."
+  },
+  {
+   "id": "cabf59f9",
+   "otisk": "f4a4020a",
+   "cs": "Musíte se připojit k systému PS3™, systému nasne™ nebo počítači."
+  },
+  {
+   "id": "9e97ee12",
+   "otisk": "b121ecc7",
+   "cs": "Musíte se připojit k systému nasne™ nebo počítači."
+  },
+  {
+   "id": "becb98da",
+   "otisk": "17cf6998",
+   "cs": "Připojit k zařízení"
+  },
+  {
+   "id": "3fbad756",
+   "otisk": "7c7f5349",
+   "cs": "Kopírovat na pozadí"
+  },
+  {
+   "id": "048bd54f",
+   "otisk": "a0f496f8",
+   "cs": "Vybrané položky obsahu se zkopírují na paměťovou kartu tohoto systému."
+  },
+  {
+   "id": "d9919767",
+   "otisk": "301b6a88",
+   "cs": "Vybrané položky obsahu se zkopírují do systému nasne™."
+  },
+  {
+   "id": "80873e08",
+   "otisk": "4a900100",
+   "cs": "Vybrané položky obsahu se zkopírují do počítače."
+  },
+  {
+   "id": "17dfd1de",
+   "otisk": "9476818f",
+   "cs": "Vybrané položky obsahu se zkopírují do systému PS3™."
+  },
+  {
+   "id": "fc3115f1",
+   "otisk": "ef5f3c82",
+   "cs": "Vybrané playlisty se zkopírují na paměťovou kartu tohoto systému."
+  },
+  {
+   "id": "8e372052",
+   "otisk": "9435790c",
+   "cs": "Chcete-li video přehrát, musíte ho zkopírovat do tohoto systému."
+  },
+  {
+   "id": "e32ff620",
+   "otisk": "2c2e2642",
+   "cs": "Vybrané playlisty budou odstraněny."
+  },
+  {
+   "id": "d5097c52",
+   "otisk": "2cdc87f8",
+   "cs": "Vybrané položky obsahu budou odstraněny."
+  },
+  {
+   "id": "db46ca77",
+   "otisk": "64ef1c98",
+   "cs": "Tento obsah bude odstraněn."
+  },
+  {
+   "id": "fca4900d",
+   "otisk": "d99fd156",
+   "cs": "Upravit název"
+  },
+  {
+   "id": "d42f6008",
+   "otisk": "1e563b75",
+   "cs": "Zadejte přístupový kód, který umožní přenos médií do systému PS TV."
+  },
+  {
+   "id": "744ae2d4",
+   "otisk": "3db815d4",
+   "cs": "Baterie je téměř vybitá.\nPřed provedením této operace doporučujeme připojit napájecí adaptér a baterii nabít.\nChcete v operaci pokračovat?"
+  },
+  {
+   "id": "76c6ff19",
+   "otisk": "aca1e143",
+   "cs": "K zařízení se nepodařilo připojit."
+  },
+  {
+   "id": "a10a32b5",
+   "otisk": "e1762da8",
+   "cs": "K systému nasne™ se nepodařilo připojit."
+  },
+  {
+   "id": "8ea784c1",
+   "otisk": "e6299271",
+   "cs": "K systému nasne™ se nepodařilo připojit.\nPřed provedením této operace zkontrolujte, zda se k němu lze připojit v aplikaci [Správce obsahu]."
+  },
+  {
+   "id": "23f0dab8",
+   "otisk": "ca5d47a0",
+   "cs": "K počítači se nepodařilo připojit."
+  },
+  {
+   "id": "89621bac",
+   "otisk": "666e2819",
+   "cs": "K počítači se nepodařilo připojit.\nPřed provedením této operace zkontrolujte, zda se k němu lze připojit v aplikaci [Správce obsahu]."
+  },
+  {
+   "id": "4c221479",
+   "otisk": "4c54ae55",
+   "cs": "K úložnému médiu počítače se nepodařilo připojit."
+  },
+  {
+   "id": "a1eb3f2f",
+   "otisk": "a794f9af",
+   "cs": "K systému PS3™ se nepodařilo připojit."
+  },
+  {
+   "id": "8a58ce10",
+   "otisk": "caf95009",
+   "cs": "K systému PS3™ se nepodařilo připojit.\nPřed provedením této operace zkontrolujte, zda se k němu lze připojit v aplikaci [Správce obsahu]."
+  },
+  {
+   "id": "a9a4db9a",
+   "otisk": "dca21310",
+   "cs": "Připojení k systému PS TV bylo ztraceno."
+  },
+  {
+   "id": "a92df30b",
+   "otisk": "9f8a4850",
+   "cs": "Tento obsah nelze kopírovat."
+  },
+  {
+   "id": "bc10d7c0",
+   "otisk": "3d1ebdc8",
+   "cs": "Tento obsah je jen pro čtení."
+  },
+  {
+   "id": "bee5e469",
+   "otisk": "e5dc6507",
+   "cs": "Tato složka je jen pro čtení."
+  },
+  {
+   "id": "5861db55",
+   "otisk": "0a696ba1",
+   "cs": "Maximální počet položek obsahu, které lze najednou vybrat: %1."
+  },
+  {
+   "id": "9997ed01",
+   "otisk": "29781091",
+   "cs": "Některé položky obsahu se nepodařilo zkopírovat."
+  },
+  {
+   "id": "129698f6",
+   "otisk": "829177f4",
+   "cs": "Některé položky obsahu nelze zkopírovat."
+  },
+  {
+   "id": "961ea64c",
+   "otisk": "47904d86",
+   "cs": "Kopírování nelze provést.\nPřekročil by se maximální počet položek obsahu, které lze uložit do [%1]."
+  },
+  {
+   "id": "ea92aaaf",
+   "otisk": "3420c095",
+   "cs": "Některé položky obsahu se nepodařilo odstranit."
+  },
+  {
+   "id": "71ae25b6",
+   "otisk": "80c5318f",
+   "cs": "Některé playlisty se nepodařilo odstranit."
+  },
+  {
+   "id": "d0f637b3",
+   "otisk": "a0161f51",
+   "cs": "Tento obsah se nepodařilo odstranit."
+  },
+  {
+   "id": "5e0a21ce",
+   "otisk": "c1d4f6cc",
+   "cs": "[Vypnout mikrofon] je zapnuto."
+  },
+  {
+   "id": "07e31811",
+   "otisk": "ea023f89",
+   "cs": "Dochází systémová paměť."
+  },
+  {
+   "id": "c1dd3600",
+   "otisk": "0a54baba",
+   "cs": "K paměťové kartě nelze získat přístup."
+  },
+  {
+   "id": "4bb08af0",
+   "otisk": "ca67d389",
+   "cs": "Video nelze nahrávat.\nJste v party v aplikaci [Party]."
+  },
+  {
+   "id": "f23551c7",
+   "otisk": "6dc3fa3a",
+   "cs": "Systém nasne™ byl odpojen."
+  },
+  {
+   "id": "c83924d4",
+   "otisk": "60071537",
+   "cs": "V systému nasne™ není dost volného místa."
+  },
+  {
+   "id": "e166dfb2",
+   "otisk": "962dd0c5",
+   "cs": "V systému nasne™ není dost volného místa.\nJe potřeba ještě alespoň %1."
+  },
+  {
+   "id": "9a23a9ed",
+   "otisk": "045bb0d3",
+   "cs": "Nejsou zde žádné položky obsahu, které by šlo zkopírovat."
+  },
+  {
+   "id": "dc27698f",
+   "otisk": "7e65fe1b",
+   "cs": "Není vložena žádná paměťová karta."
+  },
+  {
+   "id": "0937bb56",
+   "otisk": "a3e5ca2f",
+   "cs": "K používání této aplikace potřebujete paměťovou kartu.\nS paměťovou kartou můžete fotit fotoaparátem tohoto systému a importovat obrázky ze systému PS3™ nebo počítače."
+  },
+  {
+   "id": "483f01e4",
+   "otisk": "9ea2c8b3",
+   "cs": "Systém PS TV nelze najít."
+  },
+  {
+   "id": "1f2b913e",
+   "otisk": "5975a108",
+   "cs": "Údaje o poloze se nepodařilo získat.\nPřipojte tento systém k internetu a vyberte [Zkusit znovu].\n\nÚdaje o poloze nelze získat v oblastech bez služeb určování polohy přes Wi-Fi."
+  },
+  {
+   "id": "a249fc93",
+   "otisk": "577cfbad",
+   "cs": "Údaje o poloze se nepodařilo získat.\nPřipojte tento systém k internetu nebo jděte ven na místo s minimálním rušením a vyberte [Zkusit znovu].\nBez připojení k internetu může získání údajů o poloze trvat několik minut."
+  },
+  {
+   "id": "386afa71",
+   "otisk": "6065ffcf",
+   "cs": "Přístupový kód není správný."
+  },
+  {
+   "id": "b6b97d69",
+   "otisk": "c946a417",
+   "cs": "V počítači není dost volného místa."
+  },
+  {
+   "id": "0aa40bf4",
+   "otisk": "4a45df25",
+   "cs": "V počítači není dost volného místa.\nJe potřeba ještě alespoň %1."
+  },
+  {
+   "id": "5d33c374",
+   "otisk": "105fdf7b",
+   "cs": "Úložné médium počítače bylo odpojeno."
+  },
+  {
+   "id": "35f8e580",
+   "otisk": "66ce4279",
+   "cs": "Tento obrázek nelze zobrazit."
+  },
+  {
+   "id": "9a272fcc",
+   "otisk": "c82a3750",
+   "cs": "V systému PS3™ není dost volného místa."
+  },
+  {
+   "id": "7d37e5ff",
+   "otisk": "227cf3d2",
+   "cs": "V systému PS3™ není dost volného místa.\nJe potřeba ještě alespoň %1."
+  },
+  {
+   "id": "860651d7",
+   "otisk": "fbb4135c",
+   "cs": "Složka se stejným názvem již existuje."
+  },
+  {
+   "id": "e5ea6cfc",
+   "otisk": "a93b9589",
+   "cs": "Do [%1] nelze uložit další položky obsahu."
+  },
+  {
+   "id": "640ee6a7",
+   "otisk": "59c05d30",
+   "cs": "Obrázek se nepodařilo uložit."
+  },
+  {
+   "id": "a8ec7ad5",
+   "otisk": "f3714666",
+   "cs": "Video se nepodařilo uložit."
+  },
+  {
+   "id": "bef4b7a4",
+   "otisk": "7bcda622",
+   "cs": "Tato operace je dočasně nedostupná.\nV systému PS TV se přehrávají média."
+  },
+  {
+   "id": "1a14207d",
+   "otisk": "be9a6ecf",
+   "cs": "V systému PS TV se nepodařilo přehrávat."
+  },
+  {
+   "id": "e1ca57ee",
+   "otisk": "2dede604",
+   "cs": "V systému PS TV se nepodařilo přehrávat.\nV systému PS TV se používá aplikace."
+  },
+  {
+   "id": "a9aacf57",
+   "otisk": "a3d62a18",
+   "cs": "V systému PS TV se nepodařilo přehrávat.\nV systému PS TV není dost volného místa."
+  },
+  {
+   "id": "f5e7dc65",
+   "otisk": "b4ee6c51",
+   "cs": "Musíte aktualizovat systémový software systému PS TV."
+  },
+  {
+   "id": "37b4d36a",
+   "otisk": "d533430b",
+   "cs": "Tento soubor není s tímto systémem kompatibilní."
+  },
+  {
+   "id": "86d1cd03",
+   "otisk": "f7ed0eb4",
+   "cs": "Nahrávání videa bylo zastaveno."
+  },
+  {
+   "id": "1f20582e",
+   "otisk": "7b4ca2d9",
+   "cs": "Nahrávání videa bylo zastaveno.\nMaximální délka nahrávaného videa: %1 min."
+  },
+  {
+   "id": "578c16b2",
+   "otisk": "f11240bd",
+   "cs": "Vysoká"
+  },
+  {
+   "id": "ec7f98d1",
+   "otisk": "8bb01538",
+   "cs": "Složky"
+  },
+  {
+   "id": "092d7dd1",
+   "otisk": "1cd8b8dd",
+   "cs": "Galerie"
+  },
+  {
+   "id": "df706caa",
+   "otisk": "d826a8fd",
+   "cs": "Toto nastavení můžete změnit na domovské obrazovce výběrem [Nastavení] > [Údaje o poloze]."
+  },
+  {
+   "id": "7ebe715a",
+   "otisk": "187b1c96",
+   "cs": "K získání údajů o poloze musíte na domovské obrazovce vybrat [Nastavení] > [Síť] > [Nastavení Wi-Fi] a zapnout [Wi-Fi]."
+  },
+  {
+   "id": "c0c88a6d",
+   "otisk": "3d3c0618",
+   "cs": "Najít v PlayStation®Store"
+  },
+  {
+   "id": "e2a2ddcc",
+   "otisk": "215cc311",
+   "cs": "Na paměťové kartě není dost volného místa."
+  },
+  {
+   "id": "3babf33c",
+   "otisk": "b4953a63",
+   "cs": "Na paměťové kartě není dost volného místa.\nJe potřeba ještě alespoň %1."
+  },
+  {
+   "id": "1f2827c8",
+   "otisk": "19f4c437",
+   "cs": "Zbývá %1 min"
+  },
+  {
+   "id": "bbd8bf8d",
+   "otisk": "699a11ba",
+   "cs": "Dub %1"
+  },
+  {
+   "id": "76468e60",
+   "otisk": "93cbda12",
+   "cs": "Srp %1"
+  },
+  {
+   "id": "c2b296ee",
+   "otisk": "cba3e4b3",
+   "cs": "Pro %1"
+  },
+  {
+   "id": "f642b1d3",
+   "otisk": "963ec120",
+   "cs": "Úno %1"
+  },
+  {
+   "id": "1eff148d",
+   "otisk": "f1e5a4b4",
+   "cs": "Led %1"
+  },
+  {
+   "id": "663d7a91",
+   "otisk": "324017e2",
+   "cs": "Čvc %1"
+  },
+  {
+   "id": "a2297245",
+   "otisk": "ac1e4840",
+   "cs": "Čvn %1"
+  },
+  {
+   "id": "c80025f8",
+   "otisk": "b60bc4cf",
+   "cs": "Bře %1"
+  },
+  {
+   "id": "bc307937",
+   "otisk": "91ea0864",
+   "cs": "Kvě %1"
+  },
+  {
+   "id": "1d05886c",
+   "otisk": "82da57b6",
+   "cs": "Lis %1"
+  },
+  {
+   "id": "d78554c3",
+   "otisk": "b84a08b9",
+   "cs": "Říj %1"
+  },
+  {
+   "id": "98aebd42",
+   "otisk": "09e905d7",
+   "cs": "Zář %1"
+  },
+  {
+   "id": "7c3576e5",
+   "otisk": "a2e79a93",
+   "cs": "Mobilní síť"
+  },
+  {
+   "id": "5d025d13",
+   "otisk": "7d049b66",
+   "cs": "Systém nasne™"
+  },
+  {
+   "id": "78f60e69",
+   "otisk": "c8004f86",
+   "cs": "Obsah můžete kopírovat ze systému PS3™ nebo počítače v aplikaci [Správce obsahu]."
+  },
+  {
+   "id": "9cf2ccda",
+   "otisk": "d16d075e",
+   "cs": "Obsah můžete kopírovat z počítače v aplikaci [Správce obsahu]."
+  },
+  {
+   "id": "57c985df",
+   "otisk": "45f74b06",
+   "cs": "Nejsou zde žádné obrázky."
+  },
+  {
+   "id": "e386b09e",
+   "otisk": "ed99a80f",
+   "cs": "Nejsou zde žádné playlisty."
+  },
+  {
+   "id": "a0455a38",
+   "otisk": "4f64629d",
+   "cs": "Snímek obrazovky pořídíte současným stisknutím tlačítek PS a START."
+  },
+  {
+   "id": "8b69cf2f",
+   "otisk": "48f0bcef",
+   "cs": "Žádné"
+  },
+  {
+   "id": "7b96d4ba",
+   "otisk": "8d3a16f6",
+   "cs": "Normální"
+  },
+  {
+   "id": "49e1fb6d",
+   "otisk": "d05b3700",
+   "cs": "Získávání údajů o poloze...\nČekejte prosím."
+  },
+  {
+   "id": "f274f688",
+   "otisk": "4d897d71",
+   "cs": "Ostatní"
+  },
+  {
+   "id": "05dd4218",
+   "otisk": "28a7d190",
+   "cs": "Panoramatický fotoaparát"
+  },
+  {
+   "id": "93777e84",
+   "otisk": "bd3d96b2",
+   "cs": "Fotky"
+  },
+  {
+   "id": "73360d7f",
+   "otisk": "54c4572c",
+   "cs": "K pořízeným obrázkům můžete ukládat údaje o poloze.\nChcete této aplikaci povolit použití údajů o poloze?"
+  },
+  {
+   "id": "67e1be95",
+   "otisk": "758d0b7b",
+   "cs": "V systému PS TV se přehrávají média."
+  },
+  {
+   "id": "63e80e43",
+   "otisk": "59c87040",
+   "cs": "Playlisty"
+  },
+  {
+   "id": "7366c5fa",
+   "otisk": "b0579a99",
+   "cs": "Systém PS3™"
+  },
+  {
+   "id": "e96ef50c",
+   "otisk": "2e349691",
+   "cs": "Fotka"
+  },
+  {
+   "id": "436d3bb7",
+   "otisk": "f8d03de8",
+   "cs": "Obnovit"
+  },
+  {
+   "id": "9354dfa7",
+   "otisk": "4ff4753d",
+   "cs": "Zkusit znovu"
+  },
+  {
+   "id": "d4797d40",
+   "otisk": "4073d2ed",
+   "cs": "Automaticky otáčet obrazovku"
+  },
+  {
+   "id": "14b7d438",
+   "otisk": "45bd952c",
+   "cs": "Tyto soubory se zdají být stejné."
+  },
+  {
+   "id": "626b14ca",
+   "otisk": "7cce92c6",
+   "cs": "Ukládání...\nČekejte prosím."
+  },
+  {
+   "id": "7189b694",
+   "otisk": "5b10d649",
+   "cs": "Snímek obrazovky"
+  },
+  {
+   "id": "95954687",
+   "otisk": "ba0fbc91",
+   "cs": "Zbývá %1 s"
+  },
+  {
+   "id": "b8cfcc45",
+   "otisk": "8372c386",
+   "cs": "Odeslat e-mailem"
+  },
+  {
+   "id": "ce463e1e",
+   "otisk": "38c71711",
+   "cs": "Odeslat přes [Zprávy]"
+  },
+  {
+   "id": "b26c5dac",
+   "otisk": "4e2b2af3",
+   "cs": "Sépie"
+  },
+  {
+   "id": "008ab0c0",
+   "otisk": "d75498e7",
+   "cs": "Nastavit jako úvodní obrazovku."
+  },
+  {
+   "id": "ed3441bf",
+   "otisk": "a9a2df40",
+   "cs": "Nastavení"
+  },
+  {
+   "id": "8bbf4ad5",
+   "otisk": "af9f75f2",
+   "cs": "Posun"
+  },
+  {
+   "id": "42c7bb3a",
+   "otisk": "c5a812ce",
+   "cs": "Rychlost prezentace"
+  },
+  {
+   "id": "39eceeb1",
+   "otisk": "72c28496",
+   "cs": "Styl prezentace"
+  },
+  {
+   "id": "402a26e3",
+   "otisk": "d5dfc77a",
+   "cs": "Nízká"
+  },
+  {
+   "id": "28e24bfa",
+   "otisk": "333c3d87",
+   "cs": "Seřadit"
+  },
+  {
+   "id": "eab79da7",
+   "otisk": "57325b31",
+   "cs": "Spustit [Správce obsahu]"
+  },
+  {
+   "id": "ec7a7fac",
+   "otisk": "ae83007e",
+   "cs": "Hračkový fotoaparát"
+  },
+  {
+   "id": "6dfb625b",
+   "otisk": "c92b886d",
+   "cs": "Oříznout a uložit"
+  },
+  {
+   "id": "b8a55b5e",
+   "otisk": "7ff7f63d",
+   "cs": "Neznámé"
+  },
+  {
+   "id": "77639a63",
+   "otisk": "5efed558",
+   "cs": "Použít jako úvodní obrazovku"
+  },
+  {
+   "id": "f9a54467",
+   "otisk": "1439bbd9",
+   "cs": "Živé barvy"
+  },
+  {
+   "id": "632b6733",
+   "otisk": "75b3e91e",
+   "cs": "Čekejte prosím..."
+  }
+ ]
+}

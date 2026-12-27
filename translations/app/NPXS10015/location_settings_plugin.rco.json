@@ -1,0 +1,41 @@
+{
+ "file": "app/NPXS10015/location_settings_plugin.rco",
+ "crc32": "3775b1e9",
+ "strings": [
+  {
+   "id": "10601d30",
+   "otisk": "68f3efd9",
+   "cs": "Použití údajů o poloze není povoleno kvůli věkovému omezení."
+  },
+  {
+   "id": "5aaf0082",
+   "otisk": "fd3fb67b",
+   "cs": "Použití údajů o poloze není ve vaší zemi/oblasti povoleno."
+  },
+  {
+   "id": "e1fe3c09",
+   "otisk": "dfceaa70",
+   "cs": "Použití údajů o poloze není povoleno kvůli rodičovské kontrole."
+  },
+  {
+   "id": "403afc51",
+   "otisk": "eb4b88e0",
+   "cs": "Údaje o poloze"
+  },
+  {
+   "id": "28ff34c4",
+   "otisk": "624a924a",
+   "cs": "Zapnutím povolíte použití údajů o poloze ve vybraných aplikacích. Poloha se určuje pomocí GPS, přístupových bodů Wi-Fi a základnových stanic mobilní sítě."
+  },
+  {
+   "id": "8f688cc6",
+   "otisk": "70e04d8f",
+   "cs": "Zapnutím povolíte použití údajů o poloze ve vybraných aplikacích. Poloha se určuje pomocí přístupových bodů Wi-Fi."
+  },
+  {
+   "id": "1fc673c7",
+   "otisk": "943744c3",
+   "cs": "Používat údaje o poloze"
+  }
+ ]
+}

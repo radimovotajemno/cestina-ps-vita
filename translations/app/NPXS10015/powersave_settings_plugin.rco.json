@@ -1,0 +1,61 @@
+{
+ "file": "app/NPXS10015/powersave_settings_plugin.rco",
+ "crc32": "196e5b72",
+ "strings": [
+  {
+   "id": "5baff221",
+   "otisk": "8a8200c0",
+   "cs": "Po 1 hodině"
+  },
+  {
+   "id": "727fa846",
+   "otisk": "99ea1520",
+   "cs": "Po 2 hodinách"
+  },
+  {
+   "id": "2b3590d9",
+   "otisk": "817f5599",
+   "cs": "Po 3 hodinách"
+  },
+  {
+   "id": "b50d78f3",
+   "otisk": "7073aad6",
+   "cs": "Po 4 hodinách"
+  },
+  {
+   "id": "8cde6f08",
+   "otisk": "06c97e2e",
+   "cs": "Po 1 minutě"
+  },
+  {
+   "id": "190a08ac",
+   "otisk": "1ae2af58",
+   "cs": "Po %1 min"
+  },
+  {
+   "id": "60503df6",
+   "otisk": "c4120de4",
+   "cs": "Automaticky přejít do pohotovostního režimu"
+  },
+  {
+   "id": "3d5e5125",
+   "otisk": "fc4343ca",
+   "cs": "Vypnuto"
+  },
+  {
+   "id": "db96a164",
+   "otisk": "e0408896",
+   "cs": "Nastavení úspory energie"
+  },
+  {
+   "id": "d76e1542",
+   "otisk": "5692199d",
+   "cs": "Automaticky vypínat bezdrátové ovladače"
+  },
+  {
+   "id": "70297031",
+   "otisk": "9ad52e48",
+   "cs": "Používat Wi-Fi v úsporném režimu"
+  }
+ ]
+}

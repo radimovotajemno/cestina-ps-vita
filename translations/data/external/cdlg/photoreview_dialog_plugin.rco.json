@@ -1,0 +1,56 @@
+{
+ "file": "data/external/cdlg/photoreview_dialog_plugin.rco",
+ "crc32": "d1cc36a2",
+ "strings": [
+  {
+   "id": "07e31811",
+   "otisk": "ea023f89",
+   "cs": "Dochází systémová paměť."
+  },
+  {
+   "id": "dc27698f",
+   "otisk": "7e65fe1b",
+   "cs": "Není vložena žádná paměťová karta."
+  },
+  {
+   "id": "35f8e580",
+   "otisk": "66ce4279",
+   "cs": "Tento obrázek nelze zobrazit."
+  },
+  {
+   "id": "e5ea6cfc",
+   "otisk": "a93b9589",
+   "cs": "Do [%1] nelze uložit další položky obsahu."
+  },
+  {
+   "id": "640ee6a7",
+   "otisk": "59c05d30",
+   "cs": "Obrázek se nepodařilo uložit."
+  },
+  {
+   "id": "37b4d36a",
+   "otisk": "d533430b",
+   "cs": "Tento soubor není s tímto systémem kompatibilní."
+  },
+  {
+   "id": "e2a2ddcc",
+   "otisk": "215cc311",
+   "cs": "Na paměťové kartě není dost volného místa."
+  },
+  {
+   "id": "93777e84",
+   "otisk": "bd3d96b2",
+   "cs": "Fotky"
+  },
+  {
+   "id": "13afb3a4",
+   "otisk": "c6d705ce",
+   "cs": "Tento obrázek bude uložen."
+  },
+  {
+   "id": "626b14ca",
+   "otisk": "7cce92c6",
+   "cs": "Ukládání...\nČekejte prosím."
+  }
+ ]
+}

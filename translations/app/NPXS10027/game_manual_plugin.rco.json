@@ -1,0 +1,86 @@
+{
+ "file": "app/NPXS10027/game_manual_plugin.rco",
+ "crc32": "b66e2f69",
+ "strings": [
+  {
+   "id": "e4b54869",
+   "otisk": "a6a61ea3",
+   "cs": "Datum zpřístupnění této aplikace ještě nenastalo, aplikace zatím není k dispozici."
+  },
+  {
+   "id": "e3a39be7",
+   "otisk": "96698bc6",
+   "cs": "Platnost této aplikace vypršela a nelze ji spustit."
+  },
+  {
+   "id": "1df465b7",
+   "otisk": "93bfcbfa",
+   "cs": "Tuto aplikaci nelze spustit.\nMusíte ji znovu stáhnout ze seznamu [Download List] v [PS Store]."
+  },
+  {
+   "id": "3cd248dc",
+   "otisk": "d57b8255",
+   "cs": "Tuto aplikaci nelze spustit.\nJejím vlastníkem je jiný hráč."
+  },
+  {
+   "id": "c8c5355c",
+   "otisk": "f63334a2",
+   "cs": "Ke spuštění této aplikace musíte nastavit datum a čas přes internet.\nNa domovské obrazovce vyberte [Nastavení] > [Datum a čas] > [Nastavení data a času] > [Nastavit přes internet] > [Nastavit nyní]."
+  },
+  {
+   "id": "4a73a74b",
+   "otisk": "83e08a45",
+   "cs": "Fotosenzitivita/epilepsie/záchvaty\n\nVelmi malé procento lidí může při sledování určitých světelných vzorů nebo blikajících světel dostat epileptický záchvat nebo ztratit vědomí. U těchto osob mohou záchvat nebo ztrátu vědomí vyvolat určité vzory či pozadí na obrazovce nebo hraní videoher. Tyto podmínky mohou vyvolat dosud nezjištěné příznaky epilepsie nebo záchvaty i u osob, které dříve žádné záchvaty ani epilepsii neměly. Pokud vy nebo někdo z vaší rodiny trpí epilepsií nebo měl jakékoli záchvaty, poraďte se před hraním s lékařem.\n\n"
+  },
+  {
+   "id": "efac677e",
+   "otisk": "0de05fc2",
+   "cs": "Upozornění týkající se zdraví a bezpečnosti\n\n●Fotosenzitivita/epilepsie/záchvaty\nVelmi malé procento lidí může při sledování určitých světelných vzorů nebo blikajících světel dostat epileptický záchvat nebo ztratit vědomí. U těchto osob mohou záchvat nebo ztrátu vědomí vyvolat určité vzory či pozadí na obrazovce nebo hraní videoher. Tyto podmínky mohou vyvolat dosud nezjištěné příznaky epilepsie nebo záchvaty i u osob, které dříve žádné záchvaty ani epilepsii neměly. Pokud vy nebo někdo z vaší rodiny trpí epilepsií nebo měl jakékoli záchvaty, poraďte se před hraním s lékařem.\n\n"
+  },
+  {
+   "id": "2979299c",
+   "otisk": "706c65cb",
+   "cs": "Fotosenzitivita\n\nHrajte vždy v dobře osvětleném prostředí. Dělejte pravidelné přestávky, 15 minut každou hodinu. Nehrajte, když jste unavení nebo nevyspalí. Někteří lidé jsou citliví na blikající nebo mihotavá světla či geometrické tvary a vzory, mohou mít nezjištěnou epilepsii a při sledování televize nebo hraní videoher mohou dostat epileptický záchvat. Pokud trpíte epilepsií, poraďte se před hraním videoher s lékařem. Lékaře vyhledejte ihned, pokud se u vás při hraní objeví některý z následujících příznaků: závratě, změny vidění, svalové záškuby, jiné mimovolní pohyby, ztráta vnímání okolí, zmatenost nebo křeče.\n\n"
+  },
+  {
+   "id": "a949b4eb",
+   "otisk": "9604e506",
+   "cs": "Pokud se u vás nebo vašeho dítěte objeví některý z následujících zdravotních problémů nebo příznaků, OKAMŽITĚ PŘESTAŇTE systém používat a před dalším hraním se poraďte s lékařem:\n・závratě,\n・změny vidění,\n・záškuby očí nebo svalů,\n・ztráta vnímání okolí,\n・dezorientace,\n・záchvaty nebo\n・jakýkoli mimovolní pohyb či křeč.\nVE HRANÍ POKRAČUJTE JEN SE SOUHLASEM LÉKAŘE.\n\nPoužívání videoher způsobem, který snižuje pravděpodobnost záchvatu\n・Hrajte v dobře osvětleném prostoru a obrazovku držte v bezpečné vzdálenosti od obličeje.\n・Nepoužívejte systém dlouho v kuse. Každou hodinu hraní si dejte 15minutovou přestávku.\n・Nehrajte, když jste unavení nebo potřebujete spát.\n\n・Pokud se u vás objeví některý z následujících zdravotních problémů, přestaňte systém okamžitě používat. Pokud příznaky přetrvávají, poraďte se s lékařem."
+  },
+  {
+   "id": "911e3c4b",
+   "otisk": "3fb27c34",
+   "cs": "Pokud se u vás nebo vašeho dítěte objeví některý z následujících zdravotních problémů nebo příznaků, OKAMŽITĚ PŘESTAŇTE systém používat a před dalším hraním se poraďte s lékařem:\n・závratě,\n・změny vidění,\n・záškuby očí nebo svalů,\n・ztráta vnímání okolí,\n・dezorientace,\n・záchvaty nebo\n・jakýkoli mimovolní pohyb či křeč.\nVE HRANÍ POKRAČUJTE JEN SE SOUHLASEM LÉKAŘE.\n\nPoužívání videoher způsobem, který snižuje pravděpodobnost záchvatu\n・Hrajte v dobře osvětleném prostoru a co nejdál od obrazovky.\n・Nepoužívejte systém dlouho v kuse. Každou hodinu hraní si dejte 15minutovou přestávku.\n・Nehrajte, když jste unavení nebo potřebujete spát.\n\n・Pokud se u vás objeví některý z následujících zdravotních problémů, přestaňte systém okamžitě používat. Pokud příznaky přetrvávají, poraďte se s lékařem."
+  },
+  {
+   "id": "702745da",
+   "otisk": "6442b1db",
+   "cs": "Poranění z opakovaných pohybů\n\nNepoužívejte systém dlouho v kuse. Každou hodinu si dejte 15minutovou přestávku. Pokud v rukou, zápěstích nebo pažích ucítíte nepříjemný pocit nebo bolest, přestaňte systém okamžitě používat. Pokud potíže přetrvávají, poraďte se s lékařem.\n\nSluchátka\n\nNastavte hlasitost sluchátek tak, abyste slyšeli okolní zvuky. Pokud vám zvoní v uších nebo cítíte jakékoli nepohodlí, přestaňte sluchátka používat.\n\n\n"
+  },
+  {
+   "id": "efc6d603",
+   "otisk": "600f70db",
+   "cs": "\n– Závratě, nevolnost, únava nebo příznaky podobné kinetóze\n– Nepohodlí nebo bolest v části těla, například v očích, uších, rukou nebo pažích.\n・Používání sluchátek při vysoké hlasitosti může způsobit trvalou ztrátu sluchu. Nastavte bezpečnou hlasitost. Stále hlasitější zvuk vám může časem připadat normální, ve skutečnosti však může poškozovat sluch. Pokud vám zvoní v uších nebo slyšíte řeč tlumeně, přestaňte poslouchat a nechte si sluch vyšetřit. Čím vyšší hlasitost, tím dříve může být váš sluch poškozen. Jak chránit sluch:\n– Omezte dobu, po kterou používáte sluchátka při vysoké hlasitosti.\n– Nezvyšujte hlasitost, abyste přehlušili hlučné okolí.\n– Snižte hlasitost, pokud neslyšíte lidi, kteří mluví poblíž."
+  },
+  {
+   "id": "1d432b82",
+   "otisk": "7d728730",
+   "cs": "\n– Závratě, nevolnost, únava nebo příznaky podobné kinetóze\n– Nepohodlí nebo bolest v části těla, například v očích, uších, rukou nebo pažích\n\n●Používání sluchátek\nPoužívání sluchátek při vysoké hlasitosti může způsobit trvalou ztrátu sluchu. Nastavte bezpečnou hlasitost. Stále hlasitější zvuk vám může časem připadat normální, ve skutečnosti však může poškozovat sluch. Pokud vám zvoní v uších nebo slyšíte řeč tlumeně, přestaňte poslouchat a nechte si sluch vyšetřit. Čím vyšší hlasitost, tím dříve může být váš sluch poškozen. Jak chránit sluch:\n– Omezte dobu, po kterou používáte sluchátka při vysoké hlasitosti.\n– Nezvyšujte hlasitost, abyste přehlušili hlučné okolí.\n– Snižte hlasitost, pokud neslyšíte lidi, kteří mluví poblíž."
+  },
+  {
+   "id": "46bf74eb",
+   "otisk": "1f6efb40",
+   "cs": "・Hrajte v dobře osvětleném prostoru a obrazovku držte v bezpečné vzdálenosti od obličeje.\n・Nepoužívejte systém dlouho v kuse. Únavě očí předejdete tím, že si každou hodinu hraní dáte asi 15minutovou přestávku.\n・Hlasitost nastavujte opatrně. Příliš vysoká hlasitost vám může poškodit sluch nebo poškodit reproduktory.\n・Pokud se u vás objeví některý z následujících zdravotních problémů, přestaňte systém okamžitě používat. Pokud příznaky přetrvávají, poraďte se s lékařem.\n– Závratě, nevolnost, únava nebo příznaky podobné kinetóze\n– Nepohodlí nebo bolest v části těla, například v očích, uších, rukou nebo pažích"
+  },
+  {
+   "id": "f427480d",
+   "otisk": "ef96959e",
+   "cs": "Vložte kartu PS Vita s touto aplikací."
+  },
+  {
+   "id": "df53c2d9",
+   "otisk": "4d0fd82b",
+   "cs": "Příručka k softwaru není k dispozici."
+  }
+ ]
+}

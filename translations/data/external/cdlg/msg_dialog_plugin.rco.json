@@ -1,0 +1,146 @@
+{
+ "file": "data/external/cdlg/msg_dialog_plugin.rco",
+ "crc32": "7d52362e",
+ "strings": [
+  {
+   "id": "12d2fcca",
+   "otisk": "bac543fd",
+   "cs": "Zapněte mikrofon.\nPodržte tlačítko PS, dokud se nezobrazí rychlá nabídka, a ověřte, že je [Vypnout mikrofon] vypnuto.\nPřestaňte také používat mikrofon v ostatních aplikacích."
+  },
+  {
+   "id": "9e608ce0",
+   "otisk": "6b868e0d",
+   "cs": "Mikrofon je vypnutý.\nChcete-li ho použít, podržte tlačítko PS, dokud se nezobrazí rychlá nabídka, a ověřte, že je [Vypnout mikrofon] vypnuto.\nPřestaňte také používat mikrofon v ostatních aplikacích."
+  },
+  {
+   "id": "3b975349",
+   "otisk": "3e182652",
+   "cs": "Je k dispozici nová verze aplikace.\nMusíte se vrátit na obrazovku LiveArea™ a aplikaci aktualizovat.\nAktualizujete ji pomocí ikony aktualizace na obrazovce LiveArea™."
+  },
+  {
+   "id": "b639f7a7",
+   "otisk": "4d048ec2",
+   "cs": "Vzdalte se od zdroje rušení nebo upravte kompas pohybem tohoto systému podle obrázku níže."
+  },
+  {
+   "id": "16c20204",
+   "otisk": "cda48642",
+   "cs": "Stahování aktualizace aplikace...\nPo dokončení stahování se musíte vrátit na obrazovku LiveArea™ a aplikaci aktualizovat.\nAktualizujete ji pomocí ikony aktualizace na obrazovce LiveArea™."
+  },
+  {
+   "id": "168c16f5",
+   "otisk": "12bc2174",
+   "cs": "Aplikaci nelze dále používat.\nNení vložena žádná paměťová karta."
+  },
+  {
+   "id": "5c2163b5",
+   "otisk": "ef69a942",
+   "cs": "Trofeje se nepodařilo získat.\nV této aplikaci nemůžete získávat trofeje."
+  },
+  {
+   "id": "dc27698f",
+   "otisk": "7e65fe1b",
+   "cs": "Není vložena žádná paměťová karta."
+  },
+  {
+   "id": "b2bafc8b",
+   "otisk": "2dee7bcb",
+   "cs": "Není připojen žádný mikrofon."
+  },
+  {
+   "id": "1f2b913e",
+   "otisk": "5975a108",
+   "cs": "Údaje o poloze se nepodařilo získat.\nPřipojte tento systém k internetu a vyberte [Zkusit znovu].\n\nÚdaje o poloze nelze získat v oblastech bez služeb určování polohy přes Wi-Fi."
+  },
+  {
+   "id": "a249fc93",
+   "otisk": "577cfbad",
+   "cs": "Údaje o poloze se nepodařilo získat.\nPřipojte tento systém k internetu nebo jděte ven na místo s minimálním rušením a vyberte [Zkusit znovu].\nBez připojení k internetu může získání údajů o poloze trvat několik minut."
+  },
+  {
+   "id": "8c381e9e",
+   "otisk": "72219c37",
+   "cs": "Údaje o poloze se nepodařilo získat.\nMusíte tento systém připojit k internetu nebo jít ven na místo s minimálním rušením.\nBez připojení k internetu může získání údajů o poloze trvat několik minut."
+  },
+  {
+   "id": "a7bb34d9",
+   "otisk": "90a2f6fa",
+   "cs": "Údaje o poloze se nepodařilo získat.\nMusíte tento systém připojit k internetu.\n\nÚdaje o poloze nelze získat v oblastech bez služeb určování polohy přes Wi-Fi."
+  },
+  {
+   "id": "e5ea6cfc",
+   "otisk": "a93b9589",
+   "cs": "Do [%1] nelze uložit další položky obsahu."
+  },
+  {
+   "id": "f9106f83",
+   "otisk": "61cb0322",
+   "cs": "Soubor se nepodařilo uložit.\nNa paměťové kartě není dost volného místa. K uložení postupu v aplikaci musíte uvolnit alespoň %1.\n\nChcete-li uvolnit místo, pozastavte tuto aplikaci tlačítkem PS a odstraňte jiné aplikace nebo obsah."
+  },
+  {
+   "id": "1ac16f95",
+   "otisk": "c431cd14",
+   "cs": "Tuto operaci nelze provést.\nNení vložena žádná paměťová karta."
+  },
+  {
+   "id": "7ebe715a",
+   "otisk": "187b1c96",
+   "cs": "K získání údajů o poloze musíte na domovské obrazovce vybrat [Nastavení] > [Síť] > [Nastavení Wi-Fi] a zapnout [Wi-Fi]."
+  },
+  {
+   "id": "bccbbdc5",
+   "otisk": "b3ee17a7",
+   "cs": "K získání údajů o poloze vyberte na domovské obrazovce [Nastavení] > [Síť] > [Nastavení Wi-Fi], zapněte [Wi-Fi] a poté vyberte [Zkusit znovu]."
+  },
+  {
+   "id": "e2a2ddcc",
+   "otisk": "215cc311",
+   "cs": "Na paměťové kartě není dost volného místa."
+  },
+  {
+   "id": "5bcb9248",
+   "otisk": "2efb3019",
+   "cs": "Na paměťové kartě není dost volného místa.\nChcete-li aplikaci dále používat, musíte uvolnit alespoň %1.\n\nPozastavte tuto aplikaci tlačítkem PS a odstraňte jiné aplikace nebo obsah."
+  },
+  {
+   "id": "6ebe5c6e",
+   "otisk": "a2df9e80",
+   "cs": "Síťové funkce této aplikace jsou dočasně nedostupné.\n\nZnovu by měly být k dispozici do tohoto data:"
+  },
+  {
+   "id": "4805a290",
+   "otisk": "3f50cebf",
+   "cs": "Síťové funkce této aplikace jsou dočasně nedostupné."
+  },
+  {
+   "id": "49e1fb6d",
+   "otisk": "d05b3700",
+   "cs": "Získávání údajů o poloze...\nČekejte prosím."
+  },
+  {
+   "id": "93777e84",
+   "otisk": "bd3d96b2",
+   "cs": "Fotky"
+  },
+  {
+   "id": "9354dfa7",
+   "otisk": "4ff4753d",
+   "cs": "Zkusit znovu"
+  },
+  {
+   "id": "a1c22c6d",
+   "otisk": "71c43541",
+   "cs": "Váš účet nemá v této aplikaci povoleno používat chat a zprávy."
+  },
+  {
+   "id": "8f07a8dc",
+   "otisk": "dffc3224",
+   "cs": "Funkce sítě PlayStation™Network nemůžete v této aplikaci používat kvůli věkovému omezení."
+  },
+  {
+   "id": "e0b62d22",
+   "otisk": "97416140",
+   "cs": "Zatím není k dispozici žádný obsah."
+  }
+ ]
+}

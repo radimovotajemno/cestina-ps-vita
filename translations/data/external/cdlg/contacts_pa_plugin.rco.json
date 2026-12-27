@@ -1,0 +1,41 @@
+{
+ "file": "data/external/cdlg/contacts_pa_plugin.rco",
+ "crc32": "9bebcfd6",
+ "strings": [
+  {
+   "id": "b036d3df",
+   "otisk": "71c3d34e",
+   "cs": "Aktivity uživatele %1"
+  },
+  {
+   "id": "f040449e",
+   "otisk": "a7f4a6c7",
+   "cs": "Kdokoli"
+  },
+  {
+   "id": "aee0b551",
+   "otisk": "a1e30278",
+   "cs": "Nikdo"
+  },
+  {
+   "id": "5b08c8fb",
+   "otisk": "05907bab",
+   "cs": "Další stránky již nelze zobrazit."
+  },
+  {
+   "id": "48e362b4",
+   "otisk": "41e72e94",
+   "cs": "Přátelé přátel"
+  },
+  {
+   "id": "73f2af03",
+   "otisk": "c2b0ef20",
+   "cs": "Pouze přátelé"
+  },
+  {
+   "id": "10b08b96",
+   "otisk": "f1df490d",
+   "cs": "Rozsah sdílení:"
+  }
+ ]
+}
