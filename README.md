@@ -27,7 +27,7 @@ Sony do Vity češtinu nikdy nedala. Tenhle projekt ji doplňuje na konzole s HE
 | PS Vita 1000, PS TV | 3.60 | ❔ nevyzkoušeno |
 | libovolná | 3.65, 3.68, 3.74 a další | ❔ nevyzkoušeno, část textů může zůstat anglicky |
 
-Na konzoli je vyzkoušená čistá instalace i aktualizace přes starší verzi překladu. Odebrání prošlo testy v simulované konzoli na počítači. Máš jiný model nebo verzi systému? Dej prosím vědět v [Issues](../../issues), jak to dopadlo, ať tabulku doplníme.
+Na konzoli je vyzkoušená čistá instalace, aktualizace přes starší verzi překladu i odebrání. Máš jiný model nebo verzi systému? Dej prosím vědět v [Issues](../../issues), jak to dopadlo, ať tabulku doplníme.
 
 ## Instalace
 

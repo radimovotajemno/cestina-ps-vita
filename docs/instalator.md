@@ -1,6 +1,6 @@
 # Instalátor
 
-Aplikace pro Vitu (`installer/`), title ID `VCZE00001`. Stav k 2026-12-27: testy na PC prošly. Na konzoli (Vita 2000, FW 3.60) proběhla instalace přes starší překlad, všech 141 souborů, databáze i config zkontrolované stažením zpět. Čistou instalaci na konzoli vyzkoušel a potvrdil uživatel. Odebrání na konzoli potvrzené není.
+Aplikace pro Vitu (`installer/`), title ID `VCZE00001`. Stav k 2026-12-27: testy na PC prošly. Na konzoli (Vita 2000, FW 3.60) proběhla instalace přes starší překlad, všech 141 souborů, databáze i config zkontrolované stažením zpět. Čistá instalace i odebrání jsou na konzoli taky vyzkoušené.
 
 ## Proč vshPatch, a ne vs0
 
@@ -25,7 +25,6 @@ Vitohlyad přepisuje přímo `vs0:`. Tady je zvolená bezpečnější cesta: `ux
 
 ## Neověřeno na konzoli
 
-- Odebrání.
 - Jiné verze systému a jiné modely.
 
 Ověřeno na konzoli: čtení originálů z `vs0:` i při běžícím vshPatch, výměna souborů v `ux0:vshPatch`. Aplikace se spustí a kreslí česká písmena. Bere latinkové systémové písmo, protože výchozí je japonské a místo háčků a čárek dává `_`.
