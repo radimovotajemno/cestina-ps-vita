@@ -23,7 +23,7 @@ SRC = ROOT + "/installer"
 OUT = ROOT + "/build/installer"
 SQLITE = ROOT + "/vendor/sqlite-amalgamation-3550000"
 ZLIB = ROOT + "/vendor/zlib-1.4"
-TITLE_ID, VERSION, TITLE = "VCZE00001", "01.00", "Čeština pro PS Vita"
+TITLE_ID, VERSION, TITLE = "VCZE00001", "01.01", "Čeština pro PS Vita"
 SQLITE_FLAGS = ("-DSQLITE_OS_OTHER=1 -DSQLITE_THREADSAFE=0 -DSQLITE_TEMP_STORE=3 -DSQLITE_DEFAULT_MEMSTATUS=0 "
                 "-DSQLITE_OMIT_LOAD_EXTENSION -DSQLITE_OMIT_WAL -DSQLITE_OMIT_SHARED_CACHE "
                 "-DSQLITE_OMIT_DEPRECATED -DSQLITE_DQS=0").split()
@@ -101,7 +101,7 @@ def vpk():
     set_title(sfo)
     art = SRC + "/sce_sys/"
     files = {OUT + "/preklad.bin": "preklad.bin", SRC + "/plugin/vshPatch.skprx": "vshPatch.skprx",
-             SRC + "/plugin/LICENSE.vshPatch": "LICENSE.vshPatch"}
+             SRC + "/plugin/LICENSE.vshPatch": "LICENSE.vshPatch", SRC + "/flag.rgba": "flag.rgba"}
     for name in ("icon0.png", "livearea/contents/bg.png", "livearea/contents/startup.png", "livearea/contents/template.xml"):
         files[art + name] = "sce_sys/" + name
     args = [a for src, dst in files.items() for a in ("-a", "%s=%s" % (os.path.relpath(src).replace(os.sep, "/"), dst))]

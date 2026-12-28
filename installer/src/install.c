@@ -41,6 +41,23 @@ static int recover(const char *live, const char *tmp) {
 	return io_rename(tmp, live);
 }
 
+int real_version(char *out, size_t max) {
+	Buf b = { 0 };
+	uint64_t info = 0, version = 0;
+	int ret = -1;
+	if (io_read("vs0:sys/external/libpgf.suprx", &b)) return -1;
+	/* hlavička SELF: na 0x38 je offset informací o aplikaci, v nich na 0x10 verze, třeba 0x0000036500000000 */
+	if (b.n >= 0x40 && !memcmp(b.p, "SCE", 4)) memcpy(&info, b.p + 0x38, 8);
+	if (info && info <= b.n && b.n - info >= 0x18) memcpy(&version, b.p + info + 0x10, 8);
+	unsigned v = version >> 32;
+	if (v >= 0x100 && v <= 0x999 && (v >> 4 & 15) < 10 && (v & 15) < 10) {
+		snprintf(out, max, "%x.%02x", v >> 8, v & 0xFF);
+		ret = 0;
+	}
+	buf_free(&b);
+	return ret;
+}
+
 int installed_count(const Pack *pack) {
 	char live[PATH_MAX_], tmp[PATH_MAX_], backup[PATH_MAX_];
 	int n = 0;
@@ -147,15 +164,45 @@ static int enable_plugin(const Buf *plugin, Result *r) {
 	return ret;
 }
 
-/* Názvy pod ikonami. Chyba tady nevadí překladu, jen zůstanou původní názvy. */
+/* Náhrady textů v bublinách. Při odebrání se původní texty čtou z vs0 do keep, ten uvolní volající. */
+static int livearea_texts(const Pack *pack, const PackFile *f, int czech, AppText *out, Buf *keep) {
+	PackString found[32];
+	const PackString *from = pack->texts;
+	char source[PATH_MAX_];
+	int n = 0, count = pack->ntexts;
+	if (!czech) {
+		snprintf(source, sizeof(source), "vs0:%s", f->path);
+		if (io_read(source, keep)) return 0;
+		count = template_texts(keep, found, 32);
+		from = found;
+	}
+	for (int i = 0; i < count; i++) {
+		for (uint32_t k = 0; k < pack->ntexts; k++) {
+			const PackString *t = &pack->texts[k];
+			if (t->orig != from[i].orig) continue;
+			memcpy(out[n].id, f->path + 4, 9);
+			out[n].from = czech ? t->orig : fnv1a(t->data, t->len);
+			out[n].to = from[i].data;
+			out[n++].len = from[i].len;
+			break;
+		}
+	}
+	return n;
+}
+
+/* Názvy pod ikonami a texty v bublinách. Chyba tady nevadí překladu, jen zůstanou původní názvy. */
 static int patch_titles(const Pack *pack, int czech) {
 	AppTitle *t = calloc(pack->nfiles + 1, sizeof(AppTitle));
+	AppText *texts = calloc(pack->nfiles * (size_t)(pack->ntexts > 32 ? pack->ntexts : 32) + 1, sizeof(AppText));
+	Buf *keep = calloc(pack->nfiles + 1, sizeof(Buf));
 	Buf in = { 0 }, out = { 0 };
-	int n = 0, ret = -1;
-	if (!t) return -1;
+	int n = 0, ntexts = 0, ret = -1;
+	if (!t || !texts || !keep) goto end;
 	for (uint32_t i = 0; i < pack->nfiles; i++) {
 		const PackFile *f = &pack->files[i];
-		if (f->kind != KIND_SFO || strncmp(f->path, "app/", 4) || strlen(f->path) < 14) continue;
+		if (strncmp(f->path, "app/", 4) || strlen(f->path) < 14) continue;
+		if (f->kind == KIND_TEMPLATE) ntexts += livearea_texts(pack, f, czech, texts + ntexts, &keep[i]);
+		if (f->kind != KIND_SFO) continue;
 		memcpy(t[n].id, f->path + 4, 9);
 		if (czech) {
 			strcpy(t[n].title, f->title);
@@ -173,7 +220,7 @@ static int patch_titles(const Pack *pack, int czech) {
 	}
 	/* žurnál znamená rozdělaný zápis systému, do toho nesaháme */
 	if (io_exists(APPDB "-journal") || io_exists(APPDB "-wal") || io_read(APPDB, &in)) goto end;
-	int change = appdb_patch(&in, t, n, &out);
+	int change = appdb_patch(&in, t, n, texts, ntexts, &out);
 	if (change <= 0) { ret = change; goto end; }
 	if (!io_exists(DATA_DIR "app.db.bak") && write_checked(DATA_DIR "app.db.bak", &in)) {
 		io_remove(DATA_DIR "app.db.bak");
@@ -183,6 +230,9 @@ static int patch_titles(const Pack *pack, int czech) {
 	if (write_checked(APPDB, &out)) { write_checked(APPDB, &in); goto end; }
 	ret = 1;
 end:
+	for (uint32_t i = 0; keep && i < pack->nfiles; i++) buf_free(&keep[i]);
+	free(keep);
+	free(texts);
 	free(t);
 	buf_free(&in);
 	buf_free(&out);

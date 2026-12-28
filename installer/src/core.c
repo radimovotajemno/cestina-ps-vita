@@ -377,6 +377,26 @@ static int patch_template(const Pack *pack, const Buf *in, Buf *out, Stats *st) 
 	return 0;
 }
 
+int template_texts(const Buf *in, PackString *out, int max) {
+	const uint8_t *p = in->p, *end = in->p + in->n, *item;
+	int n = 0;
+	while ((item = find(p, end, "<liveitem>"))) {
+		const uint8_t *stop = find(item, end, "</liveitem>"), *s = item;
+		if (!stop) break;
+		p = stop;
+		if (!is_en_gb(item, stop)) continue;
+		while (n < max && (s = find(s, stop, "<str"))) {
+			const uint8_t *text = find(s, stop, ">"), *close;
+			if (!text || !(close = find(text, stop, "</str>"))) break;
+			text++;
+			if ((isspace(s[4]) || s[4] == '>') && (size_t)(close - text) <= UINT16_MAX)
+				out[n++] = (PackString){ 0, fnv1a(text, close - text), close - text, text };
+			s = close;
+		}
+	}
+	return n;
+}
+
 int patch_file(const Pack *pack, const PackFile *f, const Buf *in, Buf *out, Stats *st) {
 	memset(st, 0, sizeof(*st));
 	if (out) memset(out, 0, sizeof(*out));

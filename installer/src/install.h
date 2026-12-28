@@ -21,6 +21,9 @@ typedef struct {
 	char error[256];    /* prázdné = v pořádku */
 } Result;
 
+/* Verze systému z hlavičky systémového modulu. sceKernelGetSystemSwVersion vrací číslo, které může
+ * HENkaku podvrhnout. 0 = OK */
+int real_version(char *out, size_t max);
 int installed_count(const Pack *pack);
 int do_install(const Pack *pack, const Buf *plugin, Progress progress, Result *r);   /* 0 = OK */
 int do_uninstall(const Pack *pack, Progress progress, Result *r);

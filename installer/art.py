@@ -4,7 +4,10 @@
     python3 installer/art.py [náhled.png]
 
 Vita chce PNG s paletou (8 bitů): ikona 128x128, pozadí 840x500, tlačítko spuštění 280x158.
-Tlačítko leží uprostřed pozadí, text na pozadí proto patří jen k hornímu a dolnímu okraji.
+flag.rgba je vlajka do záhlaví aplikace, 75x50 pixelů po 4 bajtech RGBA. PNG to není schválně:
+vita2d_load_PNG_file na konzoli spadlo (chyba v libpng a pak neplatné free v úklidu vita2d).
+Tlačítko leží uprostřed pozadí a nahoře uprostřed (do výšky asi 65) systém kreslí ikony hledání
+a aktualizace, text proto patří jen dolů. Dolní část tlačítka (od výšky asi 120) kryje nápis Spustit.
 """
 import os
 import sys
@@ -55,11 +58,12 @@ def background():
     img = wave_flag(w, h, amp=0.06, dark=0.12)
     y = np.repeat((np.arange(h) / h)[:, None], w, 1)
     # tmavý pruh nahoře a dole, plynule do vlajky
-    top, bottom = np.clip(1 - y / 0.42, 0, 1), np.clip((y - 0.62) / 0.38, 0, 1)
-    img = shade(img, 0.95 * top ** 2 * (3 - 2 * top) + 0.93 * bottom ** 2 * (3 - 2 * bottom))
-    img = label(img, (w // 2, 58), "Čeština pro PS Vita", font("segoeuib.ttf", 50))
-    return label(img, (w // 2, 458), "Český překlad systému a vestavěných aplikací",
-                 font("segoeui.ttf", 25), (214, 224, 240))
+    top, bottom = np.clip(1 - y / 0.42, 0, 1), np.clip((y - 0.5) / 0.3, 0, 1)
+    img = shade(img, 0.6 * top ** 2 * (3 - 2 * top) + 0.93 * bottom ** 2 * (3 - 2 * bottom))
+    img = label(img, (w // 2, 366), "Čeština pro PS Vita", font("segoeuib.ttf", 50))
+    img = label(img, (w // 2, 418), "Český překlad systému a vestavěných aplikací",
+                font("segoeui.ttf", 25), (214, 224, 240))
+    return label(img, (w // 2, 464), "Vytvořil radimovo_tajemno", font("seguisb.ttf", 22), (150, 190, 235))
 
 
 def gate():
@@ -67,15 +71,26 @@ def gate():
     y, x = np.mgrid[0:h, 0:w].astype(float)
     glow = np.exp(-(((x - w / 2) / 150) ** 2 + ((y - 50) / 90) ** 2))[..., None]
     img = Image.fromarray((np.array([12., 30, 58]) * (1 - glow) + np.array([34., 92, 160]) * glow).astype("uint8"))
-    small, corner = wave_flag(108, 72, amp=0.045, waves=1.2), Image.new("L", (108 * 4, 72 * 4), 0)
-    ImageDraw.Draw(corner).rounded_rectangle((0, 0, 431, 287), 32, fill=255)
-    corner = corner.resize((108, 72), Image.LANCZOS)
+    small, corner = wave_flag(132, 88, amp=0.045, waves=1.2), Image.new("L", (132 * 4, 88 * 4), 0)
+    ImageDraw.Draw(corner).rounded_rectangle((0, 0, 527, 351), 36, fill=255)
+    corner = corner.resize((132, 88), Image.LANCZOS)
     shadow = Image.new("L", (w, h), 0)
-    shadow.paste(corner, (86, 20))
+    shadow.paste(corner, (74, 24))
     img = Image.composite(Image.new("RGB", (w, h), (4, 12, 26)), img, shadow.filter(ImageFilter.GaussianBlur(6)))
-    img.paste(small, (86, 16), corner)
-    img = label(img, (w // 2, 118), "Instalátor", font("segoeuib.ttf", 30), blur=3)
+    img.paste(small, (74, 20), corner)
     ImageDraw.Draw(img).rectangle((0, 0, w - 1, h - 1), outline=(120, 160, 205))
+    return img
+
+
+def flag():
+    w, h = 75, 50
+    mask = Image.new("L", (w * 4, h * 4), 0)
+    ImageDraw.Draw(mask).rounded_rectangle((0, 0, w * 4 - 1, h * 4 - 1), 24, fill=255)
+    img = wave_flag(w, h, amp=0.045, waves=1.2)
+    border = Image.new("L", mask.size, 0)  # modrý klín by jinak splynul se záhlavím
+    ImageDraw.Draw(border).rounded_rectangle((0, 0, w * 4 - 1, h * 4 - 1), 24, outline=255, width=7)
+    img = Image.composite(Image.new("RGB", (w, h), (225, 233, 245)), img, border.resize((w, h), Image.LANCZOS))
+    img.putalpha(mask.resize((w, h), Image.LANCZOS))
     return img
 
 
@@ -90,6 +105,8 @@ def main():
     images = {"icon0.png": icon(), "livearea/contents/bg.png": background(), "livearea/contents/startup.png": gate()}
     for name, img in images.items():
         img.quantize(256, Image.Quantize.MEDIANCUT, dither=Image.Dither.FLOYDSTEINBERG).save(os.path.join(OUT, name), optimize=True)
+    with open(os.path.join(OUT, "..", "flag.rgba"), "wb") as f:
+        f.write(flag().tobytes())
     if len(sys.argv) > 1:
         a, b, c = (Image.open(os.path.join(OUT, n)).convert("RGB") for n in images)
         view = Image.new("RGB", (1010, 520), (40, 40, 40))

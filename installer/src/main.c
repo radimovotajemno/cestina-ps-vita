@@ -23,9 +23,12 @@ unsigned int sceUserMainThreadStackSize = 1024 * 1024;
 #define GREEN RGBA8(130, 220, 140, 255)
 #define BACK  RGBA8(17, 69, 126, 255)
 #define DARK  RGBA8(16, 24, 38, 255)
+#define FLAG_W 75
+#define FLAG_H 50
 #define NEEDED (40ull << 20)
 
 static vita2d_pvf *font;
+static vita2d_texture *flag;
 static int line_y;
 
 static void begin(void) {
@@ -33,6 +36,7 @@ static void begin(void) {
 	vita2d_clear_screen();
 	vita2d_draw_rectangle(0, 0, 960, 70, BACK);
 	vita2d_pvf_draw_text(font, 40, 46, WHITE, 1.4f, "Čeština pro PS Vita");
+	if (flag) vita2d_draw_texture(flag, 960 - FLAG_W - 30, 10);
 	line_y = 120;
 }
 static void end(void) {
@@ -176,6 +180,11 @@ static void app(void) {
 	memset(&sw, 0, sizeof(sw));
 	sw.size = sizeof(sw);
 	if (sceKernelGetSystemSwVersion(&sw) >= 0) snprintf(version, sizeof(version), "%.27s", sw.versionString);
+	char real[16], shown[64];
+	if (real_version(real, sizeof(real))) snprintf(real, sizeof(real), "%.15s", version);
+	/* rozdíl znamená, že HENkaku předstírá jinou verzi */
+	if (strncmp(real, version, strlen(real))) snprintf(shown, sizeof(shown), "%s (hlásí se jako %s)", real, version);
+	else snprintf(shown, sizeof(shown), "%s", real);
 
 	if (io_read("app0:preklad.bin", &raw) || pack_load(&pack, raw) || io_read("app0:vshPatch.skprx", &plugin)) {
 		message(RED, "Instalátor je poškozený", "Stáhni a nainstaluj ho prosím znovu.");
@@ -184,7 +193,7 @@ static void app(void) {
 	int count = installed_count(&pack);
 	for (;;) {
 		begin();
-		text(GREY, "Verze systému: %s", version);
+		text(GREY, "Verze systému: %s", shown);
 		text(GREY, count ? "Ve vshPatch je %d z %d souborů překladu." : "Překlad není nainstalovaný.", count, (int)pack.nfiles);
 		gap();
 		text(GREEN, count ? "Křížek: nainstalovat znovu (aktualizace)" : "Křížek: nainstalovat češtinu");
@@ -221,6 +230,19 @@ static void app(void) {
 	}
 }
 
+/* Hotové pixely RGBA. Bez vlajky se aplikace obejde, proto chyba jen vrátí NULL. */
+static vita2d_texture *load_flag(void) {
+	Buf raw = { 0 };
+	vita2d_texture *t = NULL;
+	if (!io_read("app0:flag.rgba", &raw) && raw.n == FLAG_W * FLAG_H * 4 && (t = vita2d_create_empty_texture(FLAG_W, FLAG_H))) {
+		uint8_t *to = vita2d_texture_get_datap(t);
+		unsigned int stride = vita2d_texture_get_stride(t);
+		for (int y = 0; y < FLAG_H; y++) memcpy(to + y * stride, raw.p + y * FLAG_W * 4, FLAG_W * 4);
+	}
+	buf_free(&raw);
+	return t;
+}
+
 int main(void) {
 	sceShellUtilInitEvents(0);
 	vita2d_init();
@@ -229,6 +251,7 @@ int main(void) {
 	const vita2d_system_pvf_config latin[] = { { SCE_PVF_LANGUAGE_LATIN, NULL } };
 	font = vita2d_load_system_pvf(1, latin);
 	if (!font) font = vita2d_load_custom_pvf("sa0:data/font/pvf/ltn0.pvf");
+	flag = load_flag();
 	if (font) app();
 	vita2d_fini();
 	sceKernelExitProcess(0);

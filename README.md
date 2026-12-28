@@ -8,13 +8,18 @@ LiveArea · Nastavení · systémové dialogy · vestavěné aplikace · názvy 
 
 [**⬇ Stáhnout poslední verzi**](../../releases/latest)
 
-<img src="docs/img/livearea.png" width="560" alt="Úvodní obrazovka instalátoru: česká vlajka a nápis Čeština pro PS Vita">
+<img src="docs/img/livearea.png" width="560" alt="Bublina instalátoru na Vitě: česká vlajka a nápis Čeština pro PS Vita">
+
+| | |
+|---|---|
+| <img src="docs/img/plocha.png" width="400" alt="Plocha s českými názvy aplikací"> | <img src="docs/img/nastaveni.png" width="400" alt="Nastavení v češtině"> |
+| <img src="docs/img/bublina-nastaveni.png" width="400" alt="Bublina Nastavení s odkazem na uživatelskou příručku"> | <img src="docs/img/instalator.png" width="400" alt="Obrazovka instalátoru"> |
 
 </div>
 
 Sony do Vity češtinu nikdy nedala. Tenhle projekt ji doplňuje na konzole s HENkaku: nainstaluješ jednu aplikaci, stiskneš křížek a po restartu je systém česky.
 
-- **Přeložený celý systém:** 4 419 textů ve 111 systémových souborech a názvy vestavěných aplikací.
+- **Přeložený celý systém:** 4 420 textů ve 111 systémových souborech a názvy vestavěných aplikací.
 - **Nezasahuje do systémového oddílu:** do `vs0:` se nic nezapisuje, překlad jde vypnout i odebrat.
 - **Hry zůstávají anglicky:** překlad nahrazuje jazyk *English (United Kingdom)*. Ostatní jazyky systému se nemění.
 - **Rozložení ikon zůstane** tak, jak ho máš.
@@ -24,8 +29,9 @@ Sony do Vity češtinu nikdy nedala. Tenhle projekt ji doplňuje na konzole s HE
 | Konzole | Systém | Stav |
 |---|---|---|
 | PS Vita 2000 | 3.60 s Ensō | ✅ funguje |
-| PS Vita 1000, PS TV | 3.60 | ❔ nevyzkoušeno |
-| libovolná | 3.65, 3.68, 3.74 a další | ❔ nevyzkoušeno, část textů může zůstat anglicky |
+| PS Vita 1000 (OLED) | 3.65 s Ensō | ✅ funguje |
+| PS TV | libovolný | ❔ nevyzkoušeno |
+| libovolná | 3.68, 3.74 a další | ❔ nevyzkoušeno, část textů může zůstat anglicky |
 
 Na konzoli je vyzkoušená čistá instalace, aktualizace přes starší verzi překladu i odebrání. Máš jiný model nebo verzi systému? Dej prosím vědět v [Issues](../../issues), jak to dopadlo, ať tabulku doplníme.
 
@@ -57,6 +63,7 @@ Na konzoli je vyzkoušená čistá instalace, aktualizace přes starší verzi p
 | Konzole nenaběhne | Při zapínání drž **L**, pluginy se přeskočí. Pak ve VitaShellu smaž složku `ux0:vshPatch` a restartuj. Pokud v ní máš i jiné úpravy, smaž jen ty české. |
 | Instalace se přerušila | Spusť ji znovu, naváže na předchozí. |
 | Názvy pod ikonami jsou anglicky | Systém si obnovil databázi ikon. Spusť instalaci znovu. |
+| Datum je ve tvaru „Prosinec 28“ | V Nastavení → Datum a čas zvol formát data **DD/MM/RRRR**. |
 | Text je uříznutý nebo nedává smysl | Napiš do [Issues](../../issues), kde to je, nejlépe s fotkou. |
 
 Aktualizace systému od Sony může HENkaku i překlad odstranit, proto ji neinstaluj.
@@ -73,7 +80,7 @@ Instalátor přečte systémové soubory přímo z tvé konzole, vymění v nich
 | `ux0:vshPatch/` | přeložené kopie 140 souborů | cizí úpravy na stejném místě se odloží do `ux0:data/psvita-cestina/zaloha/` a při odebrání vrátí |
 | `ur0:tai/vshPatch.skprx` | přidaný plugin, pokud v configu ještě není | – |
 | `config.txt` pro taiHEN | jeden přidaný řádek s pluginem | `config.txt.cestina.bak` ve stejné složce |
-| `ur0:shell/db/app.db` | názvy systémových aplikací | `ux0:data/psvita-cestina/app.db.bak` |
+| `ur0:shell/db/app.db` | názvy systémových aplikací a texty v jejich bublinách | `ux0:data/psvita-cestina/app.db.bak` |
 
 Každý zapsaný soubor se zpětně přečte a porovná. Na jiné verzi systému se přeloží jen texty, jejichž originál se nezměnil. Podrobnosti jsou v [docs/instalator.md](docs/instalator.md).
 

@@ -1,13 +1,18 @@
 """Přepíše názvy aplikací v kopii ur0:shell/db/app.db na české.
 
-Mění jen TITLE_18 a STITLE_18 v tbl_appinfo a title v tbl_appinfo_icon.
+Mění jen TITLE_18 a STITLE_18 v tbl_appinfo, title v tbl_appinfo_icon a texty <str>
+v tbl_livearea_frame, kam si shell při prvním spuštění uloží obsah bublin z template.xml.
 Použití: python tools/appdb_titles.py <app.db> <nazvy.json> <vystup.db>
 """
 import json
+import re
 import shutil
 import sqlite3
 import sys
 from pathlib import Path
+from xml.sax.saxutils import escape, unescape
+
+LIVEAREA = ("NPXS10001", "NPXS10004", "NPXS10015", "NPXS10093")  # aplikace s přeloženou šablonou
 
 
 def fnv1a_bytes(data):
@@ -37,7 +42,8 @@ def dump(path):
 
 
 def main(src, names, out):
-    apps = json.loads(Path(names).read_text(encoding="utf-8"))["apps"]
+    names = json.loads(Path(names).read_text(encoding="utf-8"))
+    apps, texts = names["apps"], names["livearea"]
     shutil.copyfile(src, out)
     c = sqlite3.connect(out)
     allowed = {}
@@ -52,6 +58,20 @@ def main(src, names, out):
         for (rid,) in c.execute("select rowid from tbl_appinfo_icon where titleId=?", (tid,)).fetchall():
             allowed["tbl_appinfo_icon", rid, "title"] = stitle
             c.execute("update tbl_appinfo_icon set title=? where rowid=?", (stitle, rid))
+
+    def translate(match):
+        text = unescape(match.group(2), {"&apos;": "'", "&quot;": '"'})
+        cs = texts.get(text)
+        return match.group(1) + escape(cs, {"'": "&apos;", '"': "&quot;"}) + match.group(3) if cs else match.group(0)
+
+    for tid in LIVEAREA:
+        for col in ("item%d_xml" % i for i in range(10)):
+            for rid, xml in c.execute(f"select rowid,{col} from tbl_livearea_frame where titleId=? and {col} is not null",
+                                      (tid,)).fetchall():
+                new = re.sub(r"(<str\b[^>]*>)(.*?)(</str>)", translate, xml, flags=re.S)
+                if new != xml:
+                    allowed["tbl_livearea_frame", rid, col] = new
+                    c.execute(f"update tbl_livearea_frame set {col}=? where rowid=?", (new, rid))
     c.commit()
     c.close()
 

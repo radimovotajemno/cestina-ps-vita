@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Testy instalátoru na simulované konzoli (installer/test/).
 
-    python3 tools/test_installer.py <originály> <složka s JSON> <host.exe> <preklad.bin> [app.db config.txt]
+    python3 tools/test_installer.py <originály> <složka s JSON> <host.exe> <preklad.bin> [app.db config.txt] [--cast=1/4]
 
 app.db a config.txt jsou volitelné zálohy ze skutečné konzole. Bez nich se databáze nezkouší
-a config se použije ukázkový.
+a config se použije ukázkový. --cast pustí jen část testů, části jsou nezávislé a můžou běžet naráz.
 """
 import io
 import json
@@ -236,6 +236,26 @@ class Tests:
         r = self.run(root, "install")
         assert r["ret"] == -1 and r["error"] and read(root, "ur0/tai/config.txt") == self.config, r
 
+    def test_verze_systemu(self):
+        """Verze se čte z hlavičky SELF, vadný nebo chybějící soubor nesmí vadit."""
+        def module(version, info=0x80, size=0x100):
+            data = bytearray(size)
+            data[:4] = b"SCE\0"
+            data[0x38:0x40] = info.to_bytes(8, "little")
+            if info + 0x18 <= size:
+                data[info + 0x10:info + 0x18] = version.to_bytes(8, "little")
+            return bytes(data)
+        cases = ((module(0x36500000000), "3.65"), (module(0x36000000000), "3.60"), (module(0x37400000000), "3.74"),
+                 (module(0), "?"), (module(0x3AB00000000), "?"), (module(0x36500000000, info=0xF0), "?"),
+                 (module(0x36500000000, info=2 ** 64 - 8), "?"), (b"SCE\0", "?"), (b"", "?"), (b"x" * 256, "?"), (None, "?"))
+        for i, (data, want) in enumerate(cases):
+            root = os.path.join(self.tmp, "verze%d" % i)
+            os.makedirs(root)
+            if data is not None:
+                write(data, root, "vs0/sys/external/libpgf.suprx")
+            p = subprocess.run([self.host, root, self.pack, PLUGIN, "version"], capture_output=True, timeout=60)
+            assert (p.returncode, p.stdout.decode().strip()) == (0, want), (i, want, p.stdout)
+
     def test_ruzne_configy(self):
         cases = {
             b"": b"*KERNEL\n" + LINE + b"\n",
@@ -290,11 +310,16 @@ class Tests:
 
 
 def main(args):
+    part, parts = 1, 1
+    if args[-1].startswith("--cast="):
+        part, parts = map(int, args.pop()[7:].split("/"))
+        assert 1 <= part <= parts
     tests = Tests(*args)
     failed = 0
     try:
         with ThreadPoolExecutor(4) as pool:
-            jobs = [(n, pool.submit(getattr(tests, n))) for n in dir(tests) if n.startswith("test_")]
+            names = [n for n in dir(tests) if n.startswith("test_")][part - 1::parts]
+            jobs = [(n, pool.submit(getattr(tests, n))) for n in names]
             for name, job in jobs:
                 try:
                     job.result()
@@ -308,6 +333,6 @@ def main(args):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) not in (5, 7):
+    if len([a for a in sys.argv if not a.startswith("--cast=")]) not in (5, 7):
         sys.exit(__doc__)
     main(sys.argv[1:])

@@ -36,6 +36,8 @@ void pack_free(Pack *pack);
 int patch_file(const Pack *pack, const PackFile *f, const Buf *in, Buf *out, Stats *st);
 /* Je soubor náš překlad (i ze starší verze)? */
 int is_ours(const Pack *pack, const PackFile *f, const Buf *in);
+/* Texty položek en-gb v template.xml, orig je jejich otisk. Vrací počet, data ukazují do in. */
+int template_texts(const Buf *in, PackString *out, int max);
 int sfo_get(const Buf *sfo, const char *key, char *out, size_t max);
 
 /* 1 = změněno, 0 = není co měnit, -1 = chyba */
@@ -43,5 +45,7 @@ int config_add(const Buf *in, const char *line, const char *plugin_name, Buf *ou
 int config_remove(const Buf *in, const char *line, Buf *out);
 
 typedef struct { char id[16], title[128], stitle[52]; } AppTitle;
-int appdb_patch(const Buf *in, const AppTitle *titles, int count, Buf *out);
+/* Text v bublině aplikace: otisk toho, co se má nahradit, a nový text */
+typedef struct { char id[16]; uint32_t from; const uint8_t *to; uint16_t len; } AppText;
+int appdb_patch(const Buf *in, const AppTitle *titles, int count, const AppText *texts, int ntexts, Buf *out);
 #endif

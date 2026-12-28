@@ -1,4 +1,4 @@
-/* host <kořen> <preklad.bin> <vshPatch.skprx> install|uninstall|count [overlay] [fail=N] [die=N] */
+/* host <kořen> <preklad.bin> <vshPatch.skprx> install|uninstall|count|version [overlay] [fail=N] [die=N] */
 #include "../src/install.h"
 #include <stdio.h>
 #include <stdlib.h>
@@ -31,6 +31,7 @@ int main(int argc, char **argv) {
 		sscanf(argv[i], "die=%d", &host_die_after);
 	}
 	if (!strcmp(argv[4], "count")) { printf("%d\n", installed_count(&pack)); return 0; }
+	if (!strcmp(argv[4], "version")) { char v[16] = "?"; real_version(v, sizeof(v)); puts(v); return 0; }
 	int ret = !strcmp(argv[4], "install") ? do_install(&pack, &plugin, progress, &r) : do_uninstall(&pack, progress, &r);
 	printf("{\"ret\":%d,\"files\":%d,\"known\":%d,\"missing\":%d,\"failed\":%d,\"foreign\":%d,\"strings\":%u,\"untranslated\":%u,"
 		"\"plugin\":%d,\"titles\":%d,\"error\":\"%s\"}\n", ret, r.files, r.known, r.missing, r.failed, r.foreign, r.strings,

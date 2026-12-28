@@ -2,6 +2,8 @@
 
 Aplikace pro Vitu (`installer/`), title ID `VCZE00001`. Stav k 2026-12-27: testy na PC prošly. Na konzoli (Vita 2000, FW 3.60) proběhla instalace přes starší překlad, všech 141 souborů, databáze i config zkontrolované stažením zpět. Čistá instalace i odebrání jsou na konzoli taky vyzkoušené.
 
+Verze 1.0 je od 2026-12-28 vyzkoušená i na Vitě 1000 s FW 3.65 (Ensō): 140 souborů, 4 477 textů, nic nezůstalo anglicky. Od 3.60 se tam liší jen 3 soubory (`NPXS10013/resource/remoteplay_plugin.rco`, `NPXS10013/second_screen.rco`, `companion_dialog_plugin.rco`), a to mimo texty. Verze 1.1 je na téže konzoli vyzkoušená 2026-12-28 (aktualizace z 1.0, bubliny v databázi česky). Vlajka v záhlaví, úvodní stránka a skutečná verze systému jsou ověřené 2026-12-29. Odebrání ve verzi 1.1 (vrácení angličtiny do bublin) prošlo jen testy na PC.
+
 ## Proč vshPatch, a ne vs0
 
 Vitohlyad přepisuje přímo `vs0:`. Tady je zvolená bezpečnější cesta: `ux0:vshPatch` je na konzoli vyzkoušený, dá se vypnout podržením L a nepotřebuje přimountovat `vs0:` pro zápis. Kód je vlastní, ne fork.
@@ -9,7 +11,7 @@ Vitohlyad přepisuje přímo `vs0:`. Tady je zvolená bezpečnější cesta: `ux
 ## Části
 
 - `src/core.c`: úpravy RCO, `param.sfo`, `template.xml` a `config.txt` v paměti. Dělá totéž co `tools/rco_inject.py` a `tools/names_inject.py`.
-- `src/appdb.c`: názvy v `app.db`. SQLite pracuje jen v paměti, soubor se čte a zapisuje vcelku.
+- `src/appdb.c`: názvy v `app.db` a texty bublin v `tbl_livearea_frame`. SQLite pracuje jen v paměti, soubor se čte a zapisuje vcelku.
 - `src/install.c`: postup instalace a odebrání nad rozhraním `src/io.h`.
 - `src/io_vita.c`, `src/main.c`: soubory a obrazovky na Vitě.
 - `test/`: totéž rozhraní nad složkou na PC. Napodobuje i běžící vshPatch, výpadek proudu a plnou kartu a hlídá, že se nikdy nezapisuje do `vs0:`.
@@ -21,11 +23,14 @@ Vitohlyad přepisuje přímo `vs0:`. Tady je zvolená bezpečnější cesta: `ux
 - **Text se přeloží, jen když sedí otisk (FNV-1a) anglického originálu.** Tím je ošetřený jiný firmware i už přeložený vstup.
 - **`config.txt` se vyměňuje přes druhý soubor**, takže po výpadku zůstane celý. `ux0:tai/config.txt` má přednost před `ur0:`.
 - **`app.db` se přepisuje na místě**, protože ji má otevřenou shell. Výpadek přesně v tu chvíli by ji poškodil a systém by si ji sestavil znovu s výchozím rozložením ikon. Záloha je v `ux0:data/psvita-cestina/app.db.bak`.
+- **Texty v bublinách si shell ukládá do `app.db`** (`tbl_livearea_frame.item0_xml` až `item9_xml`, s entitami jako `&apos;`) a `template.xml` znovu čte jen občas, kdy přesně, nevíme. Verze 1.0 je neměnila, a tak v Nastavení zůstalo „User's Guide“. Od 1.1 je instalátor přepisuje a při odebrání vrací.
+- **`vita2d_load_PNG_file` na konzoli spadlo** (2026-12-29, Vita 1000): libpng ohlásila chybu a úklid ve vita2d pak uvolnil neplatnou adresu. Vlajka v záhlaví je proto uložená jako hotové pixely v `flag.rgba`.
+- **HENkaku umí předstírat jinou verzi systému** a `sceKernelGetSystemSwVersion` pak vrací třeba 3.74 místo 3.65. Skutečná verze se proto čte z hlavičky SELF modulu `vs0:sys/external/libpgf.suprx` (ověřeno na souborech z FW 3.65).
 - Plugin se zapíná až po přeložení souborů, a jen když se jich povedla aspoň polovina.
 
 ## Neověřeno na konzoli
 
-- Jiné verze systému a jiné modely.
+- PS TV a jiné verze systému než 3.60 a 3.65.
 
 Ověřeno na konzoli: čtení originálů z `vs0:` i při běžícím vshPatch, výměna souborů v `ux0:vshPatch`. Aplikace se spustí a kreslí česká písmena. Bere latinkové systémové písmo, protože výchozí je japonské a místo háčků a čárek dává `_`.
 
