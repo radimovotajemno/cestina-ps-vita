@@ -14,12 +14,13 @@ LiveArea · Nastavení · systémové dialogy · vestavěné aplikace · názvy 
 |---|---|
 | <img src="docs/img/plocha.png" width="400" alt="Plocha s českými názvy aplikací"> | <img src="docs/img/nastaveni.png" width="400" alt="Nastavení v češtině"> |
 | <img src="docs/img/bublina-nastaveni.png" width="400" alt="Bublina Nastavení s odkazem na uživatelskou příručku"> | <img src="docs/img/instalator.png" width="400" alt="Obrazovka instalátoru"> |
+| <img src="docs/img/klavesnice.png" width="400" alt="Klávesnice QWERTZ s českými popisky"> | |
 
 </div>
 
 Sony do Vity češtinu nikdy nedala. Tenhle projekt ji doplňuje na konzole s HENkaku: nainstaluješ jednu aplikaci, stiskneš křížek a po restartu je systém česky.
 
-- **Přeložený celý systém:** 4 420 textů ve 111 systémových souborech a názvy vestavěných aplikací.
+- **Přeložený systém:** 4 420 textů ve 111 systémových souborech, názvy vestavěných aplikací a popisky na klávesnici. Anglicky zůstávají PS Store a další online služby.
 - **Nezasahuje do systémového oddílu:** do `vs0:` se nic nezapisuje, překlad jde vypnout i odebrat.
 - **Hry zůstávají anglicky:** překlad nahrazuje jazyk *English (United Kingdom)*. Ostatní jazyky systému se nemění.
 - **Rozložení ikon zůstane** tak, jak ho máš.
@@ -50,6 +51,8 @@ Na konzoli je vyzkoušená čistá instalace, aktualizace přes starší verzi p
 3. Na ploše spusť **Čeština pro PS Vita**, stiskni křížek a potvrď.
 4. Na konci křížkem restartuj konzoli.
 5. Pokud systém není česky, nastav jazyk na **English (United Kingdom)**.
+
+**Klávesnice QWERTZ:** v Nastavení → Jazyk → Jazyky pro psaní přidej němčinu a při psaní na ni klávesnici přepni. Popisky na ní jsou česky, písmena ě š č ř ž ů ale Vita napsat neumí.
 
 **Aktualizace:** nainstaluj novější VPK a v aplikaci spusť instalaci znovu.
 
@@ -89,7 +92,7 @@ Každý zapsaný soubor se zpětně přečte a porovná. Na jiné verzi systému
 <details>
 <summary><b>Co přeložené není</b></summary>
 
-Značky a zkratky, japonské texty, skryté ladicí nabídky, uživatelská příručka a aplikace Welcome Park, PS Store, near, PS4 Link a PS3 Remote Play pod svými názvy. Obsah stahovaný z internetu (PS Store, PSN) překlad neovlivní.
+Písmena s háčky na klávesnici, popisky klávesnic v jiných jazycích než angličtině a němčině, značky a zkratky, japonské texty, skryté ladicí nabídky, uživatelská příručka registrace a správa účtu PSN, platby, PS Store, Facebook, Twitter a názvy aplikací Welcome Park, PS Store, near, PS4 Link a PS3 Remote Play. Texty přidané pluginy (třeba YAMT nebo HENkaku) překlad také nemění. Obsah stahovaný z internetu (PS Store, PSN) překlad neovlivní.
 
 </details>
 

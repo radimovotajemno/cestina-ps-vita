@@ -10,11 +10,13 @@ Umí dva formáty JSON:
 V balíku jsou jen české texty, ID řetězců a otisky (FNV-1a) původních textů. Žádný
 text ani soubor Sony v něm není. Formát čte installer/src/core.c, čísla jsou little-endian:
 
-    "CZP1", u32 počet souborů, u32 počet textů šablon
+    "CZP2", u32 počet souborů, u32 počet textů šablon
     soubor: u8 typ (0 rco, 1 param.sfo, 2 template.xml), u8 délka cesty, cesta, u32 CRC32 originálu
         rco: u32 počet, pak u32 id, u32 otisk originálu, u16 délka v bajtech, UTF-16LE (seřazené podle id)
         param.sfo: u8 délka + TITLE_18, u8 délka + STITLE_18 (UTF-8)
     text šablony: u32 otisk originálu, u16 délka, UTF-8
+    popisky kláves: u8 délka cesty, cesta, u32 počet, pak u32 id, u32 otisk původních uložených dat,
+        u16 délka, u32 velikost po rozbalení + GIM zabalený zlibem
     u32 CRC32 všeho předchozího
 """
 import json
@@ -26,6 +28,7 @@ import zlib
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cxml  # noqa: E402
 import names_inject  # noqa: E402
+import rco_textures  # noqa: E402
 from appdb_titles import fnv1a_bytes  # noqa: E402
 
 
@@ -80,7 +83,7 @@ def text8(text):
     return struct.pack("<B", len(data)) + data
 
 
-def build(rcos, names):
+def build(rcos, names, labels):
     entries = []
     for rel in sorted(list(rcos) + list(names["crc32"])):
         crc = rcos[rel]["crc32"] if rel in rcos else names["crc32"][rel]
@@ -93,10 +96,14 @@ def build(rcos, names):
         elif kind == 1:
             entry += b"".join(text8(t) for t in names["apps"][rel.split("/")[1]])
         entries.append(entry)
-    out = b"CZP1" + struct.pack("<II", len(entries), len(names["livearea"])) + b"".join(entries)
+    out = b"CZP2" + struct.pack("<II", len(entries), len(names["livearea"])) + b"".join(entries)
     for otisk, cs in names["livearea"].items():
         data = cs.encode("utf-8")
         out += struct.pack("<IH", int(otisk, 16), len(data)) + data
+    path, images = labels
+    out += text8(path) + struct.pack("<I", len(images))
+    for tid, otisk, size, packed in images:
+        out += struct.pack("<IIHI", int(tid, 16), otisk, len(packed) + 4, size) + packed
     return out + struct.pack("<I", zlib.crc32(out)), len(entries)
 
 
@@ -107,7 +114,7 @@ def main(json_root, out_path, src_root=None):
         rcos, names = from_originals(src_root, json_root)
     else:
         sys.exit("JSON nemá otisky, je potřeba i složka s originály")
-    out, count = build(rcos, names)
+    out, count = build(rcos, names, rco_textures.labels(os.path.join(json_root, "klavesnice.json")))
     os.makedirs(os.path.dirname(os.path.abspath(out_path)), exist_ok=True)
     with open(out_path, "wb") as f:
         f.write(out)

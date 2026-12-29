@@ -9,6 +9,9 @@ nechá původní text z en-gb.
 
 Mění se jen tabulka en-gb. Nový blok se přidá na konec tabulky souborů, původní
 zůstane na místě, takže nevadí, když ho sdílí jiný jazyk (docs/format-rco.md).
+
+Aplikace čtou společné texty (Zrušit, Odstranit...) z common_resource.rco mimo vshPatch,
+takže by zůstaly anglicky. Proto se přidají přímo do tabulek jejich souborů, tam mají přednost.
 """
 import json
 import os
@@ -20,6 +23,12 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cxml  # noqa: E402
 
 TARGET = "en-gb"
+COMMON = "data/external/common/common_resource.rco"
+
+
+def needs_common(rel):
+    """Shell vidí přeložený společný soubor i přes vshPatch, ostatní procesy ne."""
+    return rel != COMMON and not rel.startswith("vsh/shell/")
 
 
 def align16(n):
@@ -84,8 +93,41 @@ def build_rcsf(rcsf, translations):
     return bytes(out)
 
 
-def inject(rco, translations, locale_id=TARGET):
-    """Vrátí bytes celého RCO s přeloženou tabulkou locale_id."""
+def add_strings(data, strings):
+    """Přidá na konec tabulky řetězců ta {id: text}, která v ní ještě nejsou. Vrací bytes."""
+    rcsf = cxml.Cxml(data)
+    tables = {n: bytearray(data[rcsf.off(n):rcsf.off(n) + rcsf.size(n)]) for n in cxml.TABLES}
+    tree, ids, wstr = tables["tree"], tables["idhash"], tables["wstr"]
+    present = {string_id for string_id, _ in cxml.strings(rcsf)}
+    last = rcsf.element(0)["last"]
+    pattern = tree[last:last + 28 + 2 * 16]
+    for string_id, text in sorted(strings.items()):
+        if string_id in present:
+            continue
+        pos, element, raw = len(tree), bytearray(pattern), text.encode("utf-16-le")
+        struct.pack_into("<2i", element, 12, last, -1)  # předchozí a další sourozenec
+        for i in range(2):
+            at = 28 + 16 * i
+            if rcsf.cstr(struct.unpack_from("<i", element, at)[0]) == "src":
+                struct.pack_into("<2i", element, at + 8, len(wstr) // 2, len(raw))
+            else:
+                struct.pack_into("<i", element, at + 8, len(ids))
+        struct.pack_into("<i", tree, last + 16, pos)
+        struct.pack_into("<i", tree, 24, pos)  # poslední potomek kořene
+        tree += element
+        ids += struct.pack("<iI", pos, int(string_id, 16))
+        wstr += raw + b"\0\0"
+        last = pos
+    out = bytearray(data[:80])
+    for name in cxml.TABLES:
+        set_table(out, name, len(out), len(tables[name]))
+        out += tables[name]
+        out += bytes(align16(len(out)) - len(out))
+    return bytes(out)
+
+
+def inject(rco, translations, locale_id=TARGET, common=None):
+    """Vrátí bytes celého RCO s přeloženou tabulkou locale_id a doplněnými společnými texty."""
     file_off, file_size = rco.tables["file"]
     if file_off + file_size != len(rco.buf):
         raise ValueError("tabulka file není na konci souboru")
@@ -94,6 +136,8 @@ def inject(rco, translations, locale_id=TARGET):
         raise ValueError("čekám právě jednu tabulku %s, je jich %d" % (locale_id, len(found)))
     element, table = found[0]
     data = build_rcsf(table, translations)
+    if common:
+        data = add_strings(data, common)
     packed = zlib.compress(data, 9)
     out = bytearray(rco.buf)
     start = align16(file_size)
@@ -104,9 +148,21 @@ def inject(rco, translations, locale_id=TARGET):
     return bytes(out)
 
 
+def common_strings(src_root, json_root):
+    """Přeložené společné texty {id: text}, jen ty, které se od originálu liší."""
+    path = os.path.join(json_root, COMMON + ".json")
+    if not os.path.exists(path):
+        return {}
+    with open(path, encoding="utf-8") as f:
+        cs = {s["id"]: s["cs"] for s in json.load(f)["strings"] if s.get("cs")}
+    originals = cxml.locale_strings(os.path.join(src_root, COMMON))[TARGET]
+    return {i: cs[i] for i, text in originals if cs.get(i, text) != text}
+
+
 def main(src_root, json_root, out_root):
     if os.path.realpath(src_root) == os.path.realpath(out_root):
         sys.exit("výstupní složka nesmí být složka s originály")
+    common = common_strings(src_root, json_root)
     files = total = 0
     for directory, _, names in sorted(os.walk(json_root)):
         for name in sorted(names):
@@ -118,7 +174,8 @@ def main(src_root, json_root, out_root):
                 translations = {s["id"]: s["cs"] for s in json.load(f)["strings"] if s.get("cs")}
             if not translations:
                 continue
-            result = inject(cxml.load(os.path.join(src_root, rel)), translations)
+            result = inject(cxml.load(os.path.join(src_root, rel)), translations,
+                            common=common if needs_common(rel.replace(os.sep, "/")) else None)
             out_path = os.path.join(out_root, rel)
             os.makedirs(os.path.dirname(out_path), exist_ok=True)
             with open(out_path, "wb") as f:

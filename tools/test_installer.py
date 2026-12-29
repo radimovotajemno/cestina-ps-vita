@@ -14,6 +14,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import zlib
 from concurrent.futures import ThreadPoolExecutor
 from contextlib import redirect_stdout
 
@@ -22,6 +23,7 @@ import appdb_titles  # noqa: E402
 import cxml  # noqa: E402
 import names_inject  # noqa: E402
 import rco_inject  # noqa: E402
+import rco_textures  # noqa: E402
 
 PLUGIN = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "installer", "plugin", "vshPatch.skprx")
 LINE = b"ur0:tai/vshPatch.skprx"
@@ -48,6 +50,7 @@ def tree(root):
 class Tests:
     def __init__(self, originals, json_root, host, pack, appdb=None, config=None):
         self.originals, self.host, self.pack = originals, os.path.abspath(host), os.path.abspath(pack)
+        self.json_root = json_root
         self.config = read(config) if config else SAMPLE
         self.appdb = appdb
         self.tmp = tempfile.mkdtemp(prefix="vita-test-")
@@ -59,6 +62,9 @@ class Tests:
             if appdb:
                 appdb_titles.main(appdb, self.names, os.path.join(self.tmp, "cz.db"))
         self.expected = tree(self.python)
+        self.labels_path, labels = rco_textures.labels(os.path.join(json_root, "klavesnice.json"))
+        self.labels = {tid: (size, packed) for tid, _, size, packed in labels}
+        self.expected[self.labels_path] = rco_textures.replace(self.expected[self.labels_path], self.labels)
         self.db_en = appdb_titles.dump(appdb) if appdb else None
         self.db_cz = appdb_titles.dump(os.path.join(self.tmp, "cz.db")) if appdb else None
 
@@ -86,11 +92,17 @@ class Tests:
         a, b = cxml.Cxml(got), cxml.Cxml(want)
         ta, tb = ({lid: (e, t.buf) for lid, e, t in cxml.locales(x)} for x in (a, b))
         assert {k: v[1] for k, v in ta.items()} == {k: v[1] for k, v in tb.items()}, rel
-        # mimo hlavičku a atributy en-gb je původní soubor beze změny
-        element = ta["en-gb"][0]
-        size = 28 + 16 * len(element["attrs"])
-        at = a.off("tree") + element["off"]
-        assert got[80:at] == orig[80:at] and got[at + size:len(orig)] == orig[at + size:], rel
+        # mimo hlavičku a atributy en-gb (a vyměněných popisků) je původní soubor beze změny
+        changed = [ta["en-gb"][0]]
+        if rel == self.labels_path:
+            pictures, wanted = rco_textures.textures(a), rco_textures.textures(b)
+            assert {i: g for i, (_, g) in pictures.items()} == {i: g for i, (_, g) in wanted.items()}, rel
+            changed += [pictures[i][0] for i in self.labels]
+        rest, before = bytearray(got[80:len(orig)]), bytearray(orig[80:])
+        for element in changed:
+            at, size = a.off("tree") + element["off"] - 80, 28 + 16 * len(element["attrs"])
+            rest[at:at + size] = before[at:at + size] = bytes(size)
+        assert rest == before, rel
         assert got[:12 + 8 * 8] == orig[:12 + 8 * 8], rel
 
     def check_installed(self, root, extra=()):
@@ -235,6 +247,69 @@ class Tests:
             write(data, root, "vs0", rel)
         r = self.run(root, "install")
         assert r["ret"] == -1 and r["error"] and read(root, "ur0/tai/config.txt") == self.config, r
+
+    def test_popisky_klaves_na_jinem_firmwaru(self):
+        """Obrázek, který neznáme, zůstane původní, ostatní popisky se vymění."""
+        root = self.console("popisky")
+        rel, other = self.labels_path, sorted(self.labels)[0]
+        orig = read(self.originals, rel)
+        size, packed = self.labels[sorted(self.labels)[1]]
+        write(rco_textures.replace(orig, {other: (size, packed)}), root, "vs0", rel)
+        assert self.run(root, "install")["ret"] == 0
+        got = rco_textures.textures(cxml.load(os.path.join(root, "ux0/vshPatch", rel)))
+        for tid, (size, packed) in self.labels.items():
+            want = zlib.decompress(self.labels[sorted(self.labels)[1]][1] if tid == other else packed)
+            assert got[tid][1] == want, tid
+
+    def test_spolecne_texty_v_aplikacich(self):
+        """Aplikace čtou common_resource.rco mimo vshPatch, texty proto musí mít u sebe."""
+        root = self.console("spolecne")
+        assert self.run(root, "install")["ret"] == 0
+        want = {"072ac741": "Vybrat", "f1811d32": "Odstranit", "632b6733": "Čekejte prosím...", "adcd9adf": "Zrušit"}
+        seen = 0
+        for rel, data in tree(os.path.join(root, "ux0/vshPatch")).items():
+            if not rel.endswith(".rco"):
+                continue
+            for lid, _, table in cxml.locales(cxml.Cxml(data)):
+                got = cxml.strings(table)
+                before = cxml.locale_strings(os.path.join(self.originals, rel))[lid] if lid == "en-gb" else None
+                if lid != "en-gb":
+                    continue
+                assert len({i for i, _ in got}) == len(got), "dvojí id v " + rel
+                assert [i for i, _ in got[:len(before)]] == [i for i, _ in before], rel
+                # odkazy mezi elementy a tabulka id musí sedět
+                kids = list(table.children(table.element(0)))
+                assert [e["prev"] for e in kids] == [-1] + [e["off"] for e in kids[:-1]], rel
+                assert table.element(0)["last"] == kids[-1]["off"] and all(e["parent"] == 0 for e in kids), rel
+                for e in kids:
+                    at = table.off("idhash") + e["attrs"]["id"][1]
+                    assert int.from_bytes(table.buf[at:at + 4], "little") == e["off"], rel
+                if rel.startswith("vsh/shell/"):
+                    assert len(got) == len(before), rel
+                    continue
+                texts = dict(got)
+                assert all(i in texts and texts[i] != dict(before).get(i, "") for i in want), rel
+                if rel == "app/NPXS10015/theme_settings_plugin.rco":
+                    assert {i: texts[i] for i in want} == want, texts
+                seen += 1
+        assert seen > 80, seen
+
+    def test_aktualizace_ze_starsi_verze(self):
+        """Soubory z 1.0 a 1.1 (bez společných textů) jsou naše, ne cizí úprava."""
+        root = self.console("aktualizace")
+        old = os.path.join(self.tmp, "stara")
+        for rel in self.expected:
+            if rel.endswith(".rco"):
+                with open(os.path.join(self.json_root, rel + ".json"), encoding="utf-8") as f:
+                    cs = {s["id"]: s["cs"] for s in json.load(f)["strings"] if s.get("cs")}
+                write(rco_inject.inject(cxml.load(os.path.join(self.originals, rel)), cs), old, rel)
+        files = tree(old)
+        assert files["app/NPXS10015/theme_settings_plugin.rco"] != self.expected["app/NPXS10015/theme_settings_plugin.rco"]
+        for rel, data in files.items():
+            write(data, root, "ux0/vshPatch", rel)
+        r = self.run(root, "install", "overlay")
+        assert (r["ret"], r["files"], r["foreign"]) == (0, 140, 0), r
+        self.check_installed(root)
 
     def test_verze_systemu(self):
         """Verze se čte z hlavičky SELF, vadný nebo chybějící soubor nesmí vadit."""

@@ -19,6 +19,7 @@ Vitohlyad přepisuje přímo `vs0:`. Tady je zvolená bezpečnější cesta: `ux
 
 ## Na co si dát pozor
 
+- **Aplikace čtou společné texty mimo vshPatch.** „Zrušit“, „Odstranit“, „Čekejte prosím…“ a další jsou v `common_resource.rco`. Shell vidí přeloženou verzi, ale Nastavení čte originál, i když jeho vlastní soubory vshPatch podstrčí (ověřeno 2026-12-29 na Vitě 1000 zkušební značkou v tabulkách `en` a `en-gb`; proč, nevíme). Text ve vlastní tabulce aplikace má přednost, proto `add_common()` doplní chybějící společné texty do všech RCO mimo `vsh/shell/`.
 - **Běžící vshPatch podstrkuje přeložené soubory i při čtení z `vs0:`.** Proto se soubor v `ux0:vshPatch` před čtením originálu přejmenuje na `.cztmp`. Po přerušení se z něj při dalším spuštění obnoví.
 - **Text se přeloží, jen když sedí otisk (FNV-1a) anglického originálu.** Tím je ošetřený jiný firmware i už přeložený vstup.
 - **`config.txt` se vyměňuje přes druhý soubor**, takže po výpadku zůstane celý. `ux0:tai/config.txt` má přednost před `ur0:`.
@@ -26,6 +27,7 @@ Vitohlyad přepisuje přímo `vs0:`. Tady je zvolená bezpečnější cesta: `ux
 - **Texty v bublinách si shell ukládá do `app.db`** (`tbl_livearea_frame.item0_xml` až `item9_xml`, s entitami jako `&apos;`) a `template.xml` znovu čte jen občas, kdy přesně, nevíme. Verze 1.0 je neměnila, a tak v Nastavení zůstalo „User's Guide“. Od 1.1 je instalátor přepisuje a při odebrání vrací.
 - **`vita2d_load_PNG_file` na konzoli spadlo** (2026-12-29, Vita 1000): libpng ohlásila chybu a úklid ve vita2d pak uvolnil neplatnou adresu. Vlajka v záhlaví je proto uložená jako hotové pixely v `flag.rgba`.
 - **HENkaku umí předstírat jinou verzi systému** a `sceKernelGetSystemSwVersion` pak vrací třeba 3.74 místo 3.65. Skutečná verze se proto čte z hlavičky SELF modulu `vs0:sys/external/libpgf.suprx` (ověřeno na souborech z FW 3.65).
+- **Popisky kláves jsou obrázky** v `vsh/shell/ime_plugin.rco`. Vyměňuje se 10 kusů (angličtina a němčina) z `translations/klavesnice.json`, každý jen když sedí otisk původního obrázku. Kreslí je `tools/key_labels.py`, formát GIM je v `tools/rco_textures.py`. „Mezerník“ a „Hledat“ jsou ověřené na Vitě 1000 (1.2, 2026-12-29), „Přejít“, „Odeslat“ a „Nový řádek“ jen testy na PC.
 - Plugin se zapíná až po přeložení souborů, a jen když se jich povedla aspoň polovina.
 
 ## Neověřeno na konzoli

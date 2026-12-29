@@ -6,6 +6,7 @@
 #include <zlib.h>
 
 #define MAX_TABLE (16u << 20)
+#define COMMON_PATH "data/external/common/common_resource.rco"
 enum { TREE, IDTAB, IDHASH, STR, WSTR, HASH, IARR, FARR, FILES, NTAB };
 
 void buf_free(Buf *b) { free(b->p); b->p = NULL; b->n = 0; }
@@ -45,6 +46,7 @@ void pack_free(Pack *pack) {
 		for (uint32_t i = 0; i < pack->nfiles; i++) free(pack->files[i].strings);
 	free(pack->files);
 	free(pack->texts);
+	free(pack->labels);
 	buf_free(&pack->raw);
 	memset(pack, 0, sizeof(*pack));
 }
@@ -52,7 +54,7 @@ void pack_free(Pack *pack) {
 int pack_load(Pack *pack, Buf raw) {
 	memset(pack, 0, sizeof(*pack));
 	pack->raw = raw;
-	if (raw.n < 16 || memcmp(raw.p, "CZP1", 4) || crc32(0, raw.p, raw.n - 4) != rd32(raw.p + raw.n - 4)) goto bad;
+	if (raw.n < 16 || memcmp(raw.p, "CZP2", 4) || crc32(0, raw.p, raw.n - 4) != rd32(raw.p + raw.n - 4)) goto bad;
 	Reader r = { raw.p + 4, raw.p + raw.n - 4, 0 };
 	uint32_t nfiles = rd32(take(&r, 4)), ntexts = rd32(take(&r, 4));
 	if (nfiles > 1000 || ntexts > 1000) goto bad;
@@ -86,6 +88,18 @@ int pack_load(Pack *pack, Buf raw) {
 		s->orig = rd32(take(&r, 4));
 		s->len = rd16(take(&r, 2));
 		s->data = take(&r, s->len);
+	}
+	take_str(&r, pack->labels_path, sizeof(pack->labels_path));
+	uint32_t nlabels = rd32(take(&r, 4));
+	if (r.bad || nlabels > 1000 || !(pack->labels = calloc(nlabels + 1, sizeof(PackString)))) goto bad;
+	pack->nlabels = nlabels;
+	for (uint32_t i = 0; i < nlabels && !r.bad; i++) {
+		PackString *s = &pack->labels[i];
+		s->id = rd32(take(&r, 4));
+		s->orig = rd32(take(&r, 4));
+		s->len = rd16(take(&r, 2));
+		s->data = take(&r, s->len);
+		if (s->len < 5) goto bad;
 	}
 	if (!r.bad && r.p == r.end) return 0;
 bad:
@@ -205,6 +219,79 @@ bad:
 	return -1;
 }
 
+/* Aplikace čtou společné texty (Zrušit, Odstranit...) z common_resource.rco mimo vshPatch, takže by
+ * zůstaly anglicky. Přidáme je na konec jejich vlastní tabulky, ta má přednost. */
+static int add_common(const PackFile *common, Buf *t) {
+	Cxml c;
+	size_t extra = 0, last = 0, size[NTAB];
+	uint8_t *tab[NTAB] = { 0 }, *o = NULL, pattern[60];
+	int ret = -1;
+	if (cxml_open(&c, t->p, t->n, "RCSF") || c.size[TREE] < 28 || (c.size[IDHASH] & 7)) return -1;
+	last = rd32(c.p + c.off[TREE] + 24);
+	/* jiné uspořádání, než známe: soubor zůstane bez doplnění */
+	if (last < 28 || last >= c.size[TREE] || elem_size(&c, last) != 60 || c.size[TREE] - last != 60) return 0;
+	size_t src = find_attr(&c, last, "src"), id = find_attr(&c, last, "id");
+	if (!src || !id) return 0;
+	src -= c.off[TREE] + last;
+	id -= c.off[TREE] + last;
+	memcpy(pattern, c.p + c.off[TREE] + last, 60);
+	for (uint32_t i = 0; i < common->count; i++) extra += common->strings[i].len + 2;
+	for (int i = 0; i < NTAB; i++) {
+		size[i] = c.size[i];
+		if (!(tab[i] = malloc(size[i] + extra + common->count * 60u + 1))) goto end;
+		memcpy(tab[i], c.p + c.off[i], size[i]);
+	}
+	for (uint32_t i = 0; i < common->count; i++) {
+		const PackString *s = &common->strings[i];
+		size_t k = 0, pos = size[TREE];
+		while (k < c.size[IDHASH] && rd32(tab[IDHASH] + k + 4) != s->id) k += 8;
+		if (k < c.size[IDHASH]) continue;
+		uint8_t *e = tab[TREE] + pos;
+		memcpy(e, pattern, 60);
+		wr32(e + 12, last);
+		wr32(e + 16, 0xFFFFFFFFu);
+		wr32(e + src + 8, size[WSTR] / 2);
+		wr32(e + src + 12, s->len);
+		wr32(e + id + 8, size[IDHASH]);
+		wr32(tab[TREE] + last + 16, pos);
+		wr32(tab[TREE] + 24, pos);
+		size[TREE] += 60;
+		wr32(tab[IDHASH] + size[IDHASH], pos);
+		wr32(tab[IDHASH] + size[IDHASH] + 4, s->id);
+		size[IDHASH] += 8;
+		memcpy(tab[WSTR] + size[WSTR], s->data, s->len);
+		memset(tab[WSTR] + size[WSTR] + s->len, 0, 2);
+		size[WSTR] += s->len + 2;
+		last = pos;
+	}
+	size_t n = 80;
+	for (int i = 0; i < NTAB; i++) n = align16(n + size[i]);
+	if (n > MAX_TABLE || !(o = calloc(1, n))) goto end;
+	memcpy(o, t->p, 80);
+	n = 80;
+	for (int i = 0; i < NTAB; i++) {
+		wr32(o + 8 + 8 * i, n);
+		wr32(o + 12 + 8 * i, size[i]);
+		memcpy(o + n, tab[i], size[i]);
+		n = align16(n + size[i]);
+	}
+	free(t->p);
+	t->p = o;
+	t->n = n;
+	ret = 0;
+end:
+	for (int i = 0; i < NTAB; i++) free(tab[i]);
+	return ret;
+}
+
+/* Shell vidí přeložený společný soubor i přes vshPatch, ostatní procesy ne. */
+static const PackFile *common_for(const Pack *pack, const PackFile *f) {
+	if (!strcmp(f->path, COMMON_PATH) || !strncmp(f->path, "vsh/shell/", 10)) return NULL;
+	for (uint32_t i = 0; i < pack->nfiles; i++)
+		if (pack->files[i].kind == KIND_RCO && !strcmp(pack->files[i].path, COMMON_PATH)) return &pack->files[i];
+	return NULL;
+}
+
 static int inflate_exact(const uint8_t *p, size_t n, size_t size, Buf *out) {
 	uLongf len = size;
 	if (!size || size > MAX_TABLE || !(out->p = malloc(size))) return -1;
@@ -213,7 +300,47 @@ static int inflate_exact(const uint8_t *p, size_t n, size_t size, Buf *out) {
 	return 0;
 }
 
-static int patch_rco(const PackFile *f, const Buf *in, Buf *out, Stats *st) {
+/* Obrázky popisků kláves. Nový se přidá na konec, vymění se jen za známý originál.
+ * Co nesedí (jiná verze systému), zůstane původní. */
+static int patch_labels(const Pack *pack, Buf *b) {
+	Cxml c;
+	if (cxml_open(&c, b->p, b->n, "RCOF") || c.off[FILES] + (size_t)c.size[FILES] != b->n) return -1;
+	size_t extra = 0, end = c.size[FILES];
+	for (uint32_t i = 0; i < pack->nlabels; i++) extra += pack->labels[i].len + 16;
+	uint8_t *o = calloc(1, b->n + extra);
+	if (!o) return -1;
+	memcpy(o, b->p, b->n);
+	for (size_t pos = 0, s; pos < c.size[TREE]; pos += s) {
+		if (!(s = elem_size(&c, pos))) { free(o); return -1; }
+		if (!name_is(&c, rd32(c.p + c.off[TREE] + pos), "texture")) continue;
+		size_t src = find_attr(&c, pos, "src"), id = find_attr(&c, pos, "id"), osz = find_attr(&c, pos, "origsize");
+		if (!src || !id || !osz || rd32(c.p + src + 4) != 8 || rd32(c.p + id + 4) != 11 || rd32(c.p + osz + 4) != 1) continue;
+		uint32_t a = rd32(c.p + src + 8), len = rd32(c.p + src + 12), h = rd32(c.p + id + 8);
+		if (a > c.size[FILES] || len > c.size[FILES] - a || c.size[IDHASH] < 8 || h > c.size[IDHASH] - 8) continue;
+		uint32_t tid = rd32(c.p + c.off[IDHASH] + h + 4);
+		for (uint32_t i = 0; i < pack->nlabels; i++) {
+			const PackString *t = &pack->labels[i];
+			if (t->id != tid || t->orig != fnv1a(c.p + c.off[FILES] + a, len)) continue;
+			/* stejné id víckrát v poškozeném souboru by přeteklo vyhrazené místo */
+			if (align16(end) + t->len - 4 > c.size[FILES] + extra) break;
+			end = align16(end);
+			memcpy(o + c.off[FILES] + end, t->data + 4, t->len - 4);
+			wr32(o + src + 8, end);
+			wr32(o + src + 12, t->len - 4);
+			wr32(o + osz + 8, rd32(t->data));
+			end += t->len - 4;
+			break;
+		}
+	}
+	wr32(o + 12 + 8 * FILES, end);
+	size_t n = c.off[FILES] + end;
+	free(b->p);
+	b->p = o;
+	b->n = n;
+	return 0;
+}
+
+static int patch_rco(const PackFile *f, const PackFile *common, const Buf *in, Buf *out, Stats *st) {
 	Cxml c;
 	Buf table = { 0 }, fresh = { 0 }, check = { 0 };
 	uint8_t *packed = NULL;
@@ -238,6 +365,7 @@ static int patch_rco(const PackFile *f, const Buf *in, Buf *out, Stats *st) {
 	if (inflate_exact(c.p + c.off[FILES] + a, b, rd32(c.p + osz + 8), &table)) return -1;
 	if (patch_table(f, &table, out ? &fresh : NULL, st)) goto end;
 	if (!out || !st->applied) { ret = 0; goto end; }
+	if (common && add_common(common, &fresh)) goto end;
 
 	uLongf plen = compressBound(fresh.n);
 	size_t start = align16(c.size[FILES]);
@@ -401,7 +529,11 @@ int patch_file(const Pack *pack, const PackFile *f, const Buf *in, Buf *out, Sta
 	memset(st, 0, sizeof(*st));
 	if (out) memset(out, 0, sizeof(*out));
 	switch (f->kind) {
-	case KIND_RCO: return patch_rco(f, in, out, st);
+	case KIND_RCO:
+		if (patch_rco(f, common_for(pack, f), in, out, st)) return -1;
+		if (!out || !out->p || strcmp(f->path, pack->labels_path) || !patch_labels(pack, out)) return 0;
+		buf_free(out);
+		return -1;
 	case KIND_SFO: return patch_sfo(f, in, out, st);
 	default: return patch_template(pack, in, out, st);
 	}

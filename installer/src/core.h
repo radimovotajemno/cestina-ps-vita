@@ -20,9 +20,11 @@ typedef struct {
 } PackFile;
 typedef struct {
 	Buf raw;
-	uint32_t nfiles, ntexts;
+	uint32_t nfiles, ntexts, nlabels;
 	PackFile *files;
 	PackString *texts;       /* šablony, id se nepoužívá */
+	char labels_path[128];   /* RCO s obrázky popisků kláves */
+	PackString *labels;      /* data: u32 velikost po rozbalení + zlib */
 } Pack;
 
 /* applied: přeložené texty, same: texty, které už česky byly, other: neznámé originály */
